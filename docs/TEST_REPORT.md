@@ -7,7 +7,7 @@
 | Release gate | 12 productions, 25 claims, 13 sources, no problems | Local, GitHub |
 | Python: rules, connectors, schedule, exports, Studio | 74 passed | Local, GitHub |
 | TypeScript: calculations, helpers | 11 passed | Local, GitHub |
-| Browser and accessibility | 49 tests each in Chromium, Firefox and WebKit; the layout-shift test runs in Chromium only | GitHub |
+| Browser and accessibility | 49 tests in Chromium, 48 each in Firefox and WebKit | GitHub |
 | Live site | 92 checks: every page, film, caption file and outside link | GitHub, against the live address |
 | Real playback | Play, seek, change quality, captions | Chrome, locally and on the live site |
 
@@ -28,15 +28,15 @@ Median of three runs from a GitHub runner, default mobile throttling and a deskt
 | Page | Mobile performance | Desktop performance | Mobile LCP | Mobile CLS |
 |---|---|---|---|---|
 | Home | 100 | 100 | 0.92 s | 0 |
-| Film | 96 | 100 | 1.81 s | 0.122, fixed afterwards; see below |
+| Film | 100 | 100 | 1.81 s | 0 |
 | Demonstration | 100 | 100 | 0.91 s | 0 |
 | Data story | 100 | 100 | 0.91 s | 0.007 |
 | Archive | 100 | 100 | 0.91 s | 0 |
 | Research | 100 | 100 | 0.91 s | 0 |
 
-Accessibility, best practices and SEO scored 100 on every page. The film page's shift had two causes: the phone menu showing for an instant before it closed, and player controls arriving late. RERUN_NOTE
+Accessibility, best practices and SEO scored 100 on every page. The first live run gave the film page 96 with a shift of 0.122. It had two causes: the phone menu showed for an instant before it closed, and the player controls arrived late. Both were fixed, and the table shows the run after the fix.
 
-Interaction delay (INP) needs real visitors and was not measured. Total blocking time was at most 45 ms.
+Interaction delay (INP) needs real visitors and was not measured. Total blocking time was at most 8 ms.
 
 ## What the tests found
 

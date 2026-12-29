@@ -9,7 +9,7 @@
 - 17 fixed pages, 12 production pages, 3 research pages, 12 series pages, 13 subject pages, archive search, feeds, sitemap, public JSON
 - Player: play, seek, volume, speed, quality, captions, chapters, transcript search, resume, timed links, evidence line. Real playback was checked in Chrome and on the live site
 - Three short films (tall and wide), one original film, two stories, six interactive demonstrations, three research summaries
-- 25 claims, each with a source. 21 are numerical and are recomputed from raw data on every build
+- 25 claims, each with a source. 22 are numerical and are recomputed from raw data on every build
 - Discovery from Crossref, Europe PMC, arXiv, PubMed and OpenAlex, duplicate removal, ranking
 - Workflow states, release gate, Studio, calendar with ICS, social drafts, newsletter drafts
 - Research desk: all 11 jobs, started by hand on GitHub
