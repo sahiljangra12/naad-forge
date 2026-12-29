@@ -28,7 +28,9 @@ jobs:
       - run: npm run test:py
       - run: npm run test:unit
       - run: npm run build:site
-      - run: npx playwright install --with-deps chromium firefox webkit
+      - name: Install browsers, trying again if a download stalls
+        timeout-minutes: 14
+        run: for i in 1 2 3; do timeout -k 10 240 npx playwright install --with-deps chromium firefox webkit && exit 0; echo "Attempt $i stalled or failed"; sleep 5; done; exit 1
       - name: Browser and accessibility tests in Chromium, Firefox and WebKit
         run: npm run test:e2e
         env: { NF_ALL_BROWSERS: "1" }
