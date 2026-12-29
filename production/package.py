@@ -174,10 +174,11 @@ def social(slug):
             if r.nameID in (1, 4, 16):
                 r.string = "NaadForge Caption"
         f.save(fonts / "Archivo.ttf")
+    cs = cues(film, tm, 34)  # captions must not overlap, or the second is pushed down out of the clear area
     h = lambda t: f"{int(t // 3600)}:{int(t // 60 % 60):02d}:{t % 60:05.2f}"
     ass = ("[Script Info]\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
            "Style: C,NaadForge Caption,48,&H00EAF1F4,&H00080808,&H00080808,0,1,5,0,8,90,130,1418\n\n[Events]\nFormat: Layer, Start, End, Style, Text\n"
-           + "".join(f"Dialogue: 0,{h(a)},{h(b + 0.12)},C,{t.replace(chr(10), chr(92) + 'N')}\n" for a, b, t in cues(film, tm, 34)))
+           + "".join(f"Dialogue: 0,{h(a)},{h(min(b + 0.12, nxt - 0.01))},C,{t.replace(chr(10), chr(92) + 'N')}\n" for (a, b, t), nxt in zip(cs, [*(c[0] for c in cs[1:]), 9e3])))
     p = ROOT / f".cache/{slug}.ass"
     p.write_text(ass)
     out = ROOT / f"workspace/social/{slug}/{slug}-reel.mp4"
