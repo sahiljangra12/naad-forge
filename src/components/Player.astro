@@ -16,10 +16,9 @@ for (const c of ordered) { const x = 100 * Number(first(c.id)) / d, last = marks
 <section class="nf" data-player={JSON.stringify(config)} aria-label={`Film: ${p.title}`}>
   <div class="nf-stage">
     <video playsinline preload="none" poster={url(m.posters.landscape)} controls>
-      <source src={url(ld.at(-1)!.path)} type="video/mp4" />
       <track kind="captions" src={url(m.captions)} srclang="en" label="English" default />
-      <p>Your browser cannot play this film. <a href={url(ld[0].path)}>Download it</a> or <a href={url(m.transcript)}>read the transcript</a>.</p>
     </video>
+    <noscript><p class="nf-nojs"><a href={url(ld.at(-1)!.path)}>Play the film as a file</a> ({Math.round(ld.at(-1)!.bytes / 1e6)} MB). The transcript is below.</p></noscript>
     <button class="nf-big" type="button" data-act="play" hidden><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor" /></svg><span>Play film, {mmss(d)}</span></button>
     <p class="nf-msg" role="alert" hidden></p>
   </div>
@@ -65,6 +64,7 @@ for (const c of ordered) { const x = 100 * Number(first(c.id)) / d, last = marks
   .nf[data-now-shape="vertical"] video { aspect-ratio: 9/16; }
   video::cue { font: 500 .7em "Archivo Variable", sans-serif; background: #080808cc; color: #f4f1ea; }
   .nf-big { position: absolute; left: var(--gutter); bottom: var(--gutter); display: inline-flex; align-items: center; gap: .8rem; background: var(--orange); color: #080808; border: 0; border-radius: 2px; padding: .9rem 1.5rem .9rem 1.1rem; font-weight: 640; font-size: 1.1rem; } .nf-big[hidden], .nf-ui[hidden] { display: none; }
+  .nf-nojs { padding: 1rem var(--gutter); }
   .nf-msg { position: absolute; inset: auto 0 0; background: var(--orange); color: #080808; padding: .8rem var(--gutter); } .nf-msg[hidden] { display: none; }
   .nf-line { position: relative; height: 5.25rem; margin-top: .5rem; }
   .trace { position: absolute; inset: .3rem 0 auto; height: 3.4rem; } .clip { clip-path: inset(0 calc(100% - var(--p, 0%)) 0 0); }

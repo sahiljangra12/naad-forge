@@ -46,7 +46,7 @@ test.describe("player", () => {
     P.play = function () { g(this).p = false; this.dispatchEvent(new Event("play")); return Promise.resolve(); }; P.pause = function () { g(this).p = true; this.dispatchEvent(new Event("pause")); }; });
   test.beforeEach(async ({ page }) => { await fake(page); });
   test("play, pause, keys, speed, captions, quality and shape", async ({ page }) => {
-    await page.goto(film); await page.getByRole("button", { name: /Play film/ }).click(); const play = page.locator(".nf-play"); await expect(play).toHaveText("Pause"); await page.locator("body").press("k"); await expect(play).toHaveText("Play");
+    await page.goto(film); await page.getByRole("button", { name: /Play film/ }).click(); expect(await page.locator("video").evaluate((v: HTMLVideoElement) => v.src)).toContain("landscape-"); const play = page.locator(".nf-play"); await expect(play).toHaveText("Pause"); await page.locator("body").press("k"); await expect(play).toHaveText("Play");
     await page.locator("body").press("l"); expect(await time(page)).toBe(10); await page.locator("body").press("ArrowLeft"); expect(await time(page)).toBe(5);
     const cc = page.getByRole("button", { name: "Captions" }); await expect(cc).toHaveAttribute("aria-pressed", "true"); await page.locator("body").press("c"); await expect(cc).toHaveAttribute("aria-pressed", "false");
     await page.getByLabel("Speed").selectOption("1.5"); expect(await page.locator("video").evaluate((v: HTMLVideoElement) => v.playbackRate)).toBe(1.5);
@@ -89,4 +89,4 @@ test("feeds, sitemap and public data are valid and hold nothing private", async 
   for (const f of ["division", "productions", "series", "research", "status", "latest"]) { const t = await (await request.get(f + ".json")).text(); JSON.parse(t); expect(t).not.toMatch(/workspace|DR-\d|Drafting|Storyboarding|authorization/); }
   expect((await (await request.get("productions.json")).json()).items).toHaveLength(prod.length);
 });
-test("without JavaScript the words, films and tables remain", async ({ browser, baseURL }) => { const c = await browser.newContext({ javaScriptEnabled: false, baseURL }), p = await c.newPage(); await p.goto(film); await expect(p.locator(".ln").first()).toBeVisible(); await expect(p.locator("video")).toHaveAttribute("controls", ""); await p.goto("archive/"); await expect(p.locator(".al li").first()).toBeVisible(); await c.close(); });
+test("without JavaScript the words, films and tables remain", async ({ browser, baseURL }) => { const c = await browser.newContext({ javaScriptEnabled: false, baseURL }), p = await c.newPage(); await p.goto(film); await expect(p.locator(".ln").first()).toBeVisible(); await expect(p.getByRole("link", { name: "Play the film as a file" })).toBeVisible(); await p.goto("archive/"); await expect(p.locator(".al li").first()).toBeVisible(); await c.close(); });

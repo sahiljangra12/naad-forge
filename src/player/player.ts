@@ -20,11 +20,13 @@ function init(root: HTMLElement) {
   if (shape && innerWidth < 600 && innerHeight > innerWidth) shape.value = "vertical";
 
   let want: number | null = null; // where to start once the file is loaded
+  let path = "", attached = false; // the file is attached on first use: Safari fetches part of any film that has an address
+  const attach = () => { if (!attached) { attached = true; v.src = path; } };
   const load = (keep: boolean) => {
     const f = c.files.find((x) => x.format === (shape?.value ?? "landscape") && x.label === quality.value) ?? c.files[0], playing = !v.paused, t = v.currentTime;
     root.dataset.nowShape = f.format; v.poster = c.posters[f.format] ?? v.poster;
-    v.querySelector("source")?.remove(); v.src = f.path;
-    if (keep) { want = t; v.playbackRate = +speed.value; if (playing) void v.play(); }
+    path = f.path;
+    if (keep && attached) { v.src = path; want = t; v.playbackRate = +speed.value; if (playing) void v.play(); }
   };
   load(false);
   const linked = parseTime(new URLSearchParams(location.search).get("t"), c.duration), saved = parseTime(store.get(key), c.duration);
@@ -40,7 +42,7 @@ function init(root: HTMLElement) {
   if (want !== null) { paint(want); if (linked === null) { big.querySelector("span")!.textContent = `Resume at ${fmt(want)}`; } }
   const go = (t: number) => { t = Math.min(c.duration - 0.1, Math.max(0, t)); if (v.readyState >= 1) v.currentTime = t; else want = t; paint(t); };
   v.addEventListener("loadedmetadata", () => { if (want !== null) { v.currentTime = want; want = null; } v.playbackRate = +speed.value; });
-  const toggle = () => { msg.hidden = true; if (v.paused) v.play().catch((e) => { if (e.name !== "AbortError") fail(); }); else v.pause(); };
+  const toggle = () => { msg.hidden = true; attach(); if (v.paused) v.play().catch((e) => { if (e.name !== "AbortError") fail(); }); else v.pause(); };
   const fail = () => { msg.textContent = "This film did not load. Check your connection and press Play again, or read the transcript below."; msg.hidden = false; big.hidden = false; };
   v.addEventListener("error", fail);
   v.addEventListener("play", () => { big.hidden = true; $(".nf-play").textContent = "Pause"; });
@@ -59,10 +61,10 @@ function init(root: HTMLElement) {
   vol.addEventListener("input", () => { v.volume = +vol.value; v.muted = +vol.value === 0; });
   speed.addEventListener("change", () => (v.playbackRate = +speed.value)); quality.addEventListener("change", () => load(true)); shape?.addEventListener("change", () => load(true));
   const pip = $("[data-act=pip]"); pip.hidden = !document.pictureInPictureEnabled;
-  const full = () => { const s = $(".nf-stage"); if (document.fullscreenElement) void document.exitFullscreen(); else if (s.requestFullscreen) { v.controls = true; void s.requestFullscreen(); } else (v as any).webkitEnterFullscreen?.(); };
+  const full = () => { attach(); const s = $(".nf-stage"); if (document.fullscreenElement) void document.exitFullscreen(); else if (s.requestFullscreen) { v.controls = true; void s.requestFullscreen(); } else (v as any).webkitEnterFullscreen?.(); };
   document.addEventListener("fullscreenchange", () => (v.controls = !!document.fullscreenElement));
   const share = async () => { const u = new URL(location.href); u.search = `?t=${Math.floor(v.currentTime || want || 0)}`; u.hash = ""; try { await navigator.clipboard.writeText(u.href); say("Link copied"); $("[data-act=share]").textContent = "Link copied"; } catch { prompt("Copy this link", u.href); } setTimeout(() => ($("[data-act=share]").textContent = "Copy timed link"), 2500); };
-  const acts: Record<string, () => void> = { play: toggle, mute: () => (v.muted = !v.muted), cc: () => captions(cc.getAttribute("aria-pressed") !== "true"), pip: () => { document.pictureInPictureElement ? void document.exitPictureInPicture() : v.requestPictureInPicture().catch(() => say("Start the film first, then use picture in picture")); }, share: () => void share(), full };
+  const acts: Record<string, () => void> = { play: toggle, mute: () => (v.muted = !v.muted), cc: () => captions(cc.getAttribute("aria-pressed") !== "true"), pip: () => { attach(); document.pictureInPictureElement ? void document.exitPictureInPicture() : v.requestPictureInPicture().catch(() => say("Start the film first, then use picture in picture")); }, share: () => void share(), full };
   const bump = (d: number) => { speed.selectedIndex = Math.min(speed.options.length - 1, Math.max(0, speed.selectedIndex + d)); v.playbackRate = +speed.value; say(`Speed ${speed.value}`); };
   root.addEventListener("click", (e) => {
     const b = (e.target as HTMLElement).closest<HTMLElement>("button"); if (!b) return;
