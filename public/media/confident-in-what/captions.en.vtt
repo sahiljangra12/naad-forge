@@ -1,36 +1,37 @@
 WEBVTT
 
 1
-00:00:01.100 --> 00:00:05.998
-Researchers once showed 120 other
-researchers six statements about a
+00:00:01.100 --> 00:00:04.342
+Researchers once showed
+120 other researchers
 
 2
-00:00:05.998 --> 00:00:07.439
+00:00:04.342 --> 00:00:07.439
+six statements about a
 confidence interval.
 
 3
 00:00:07.859 --> 00:00:11.621
-All six were false. On average, people
-endorsed more than three.
+All six were false. On average,
+people endorsed more than three.
 
 4
-00:00:12.471 --> 00:00:17.479
-So here is what one really is. Suppose
-there is a true value. In real life, you
+00:00:12.471 --> 00:00:16.338
+So here is what one really is.
+Suppose there is a true value.
 
 5
-00:00:17.479 --> 00:00:18.303
-never see it.
+00:00:16.338 --> 00:00:18.303
+In real life, you never see it.
 
 6
-00:00:18.723 --> 00:00:23.073
-Take a sample, and build an interval
-around its average. This one caught the
+00:00:18.723 --> 00:00:21.928
+Take a sample, and build an
+interval around its average.
 
 7
-00:00:23.073 --> 00:00:23.416
-truth.
+00:00:21.928 --> 00:00:23.416
+This one caught the truth.
 
 8
 00:00:24.266 --> 00:00:28.998
@@ -39,24 +40,25 @@ The interval moves. The truth does not.
 
 9
 00:00:29.418 --> 00:00:34.442
-In this run of 100 simulated studies, 99
-caught it. A lucky run.
+In this run of 100 simulated
+studies, 99 caught it. A lucky run.
 
 10
 00:00:35.292 --> 00:00:42.517
-Run it 10,000 times, and 9,495 catch it.
-That is the 95 percent.
+Run it 10,000 times, and 9,495
+catch it. That is the 95 percent.
 
 11
 00:00:43.367 --> 00:00:46.702
-It describes the method, not the single
-interval in your hand.
+It describes the method, not the
+single interval in your hand.
 
 12
-00:00:47.122 --> 00:00:52.024
-From inside one study, a hit and a miss
-look the same. And all of it depends on
+00:00:47.122 --> 00:00:50.473
+From inside one study, a hit
+and a miss look the same.
 
 13
-00:00:52.024 --> 00:00:54.134
-the assumptions behind the method.
+00:00:50.473 --> 00:00:54.134
+And all of it depends on the
+assumptions behind the method.

@@ -37,13 +37,27 @@ def clock(t, sep="."):
     return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d}{sep}{ms % 1000:03d}"
 
 
+def split(text, width):
+    """Blocks of at most two rows, broken after punctuation where one falls near the middle."""
+    n = len(textwrap.wrap(text, width))
+    if n <= 2:  # the narrowest width that still fits gives two rows of similar length
+        w = next(w for w in range(max(12, len(text) // 2), width + 1) if len(textwrap.wrap(text, w)) == n and max(map(len, text.split())) <= w) if n == 2 else width
+        return ["\n".join(textwrap.wrap(text, w))]
+    w, best = text.split(), None
+    for i in range(1, len(w)):
+        a, b = " ".join(w[:i]), " ".join(w[i:])
+        cost = abs(len(a) - len(b)) - (45 if a[-1] in ".?!" else 28 if a[-1] in ",;:" else 0) + (200 if len(textwrap.wrap(a, width)) > 2 else 0)
+        if best is None or cost < best[0]:
+            best = (cost, a, b)
+    return split(best[1], width) + split(best[2], width)
+
+
 def cues(film, timing, width=42):
     """Two lines at most per caption; long lines split in proportion to their words."""
     cap = {ln["id"]: ln["caption"] for s in film["scenes"] for ln in s["lines"]}
     out = []
     for ln in timing["lines"]:
-        rows = textwrap.wrap(cap[ln["id"]], width)
-        blocks = ["\n".join(rows[i:i + 2]) for i in range(0, len(rows), 2)]
+        blocks = split(cap[ln["id"]], width)
         total, t = sum(map(len, blocks)), ln["start"]
         for b in blocks:
             d = (ln["end"] - ln["start"]) * len(b) / total
@@ -162,17 +176,24 @@ def social(slug):
         f.save(fonts / "Archivo.ttf")
     h = lambda t: f"{int(t // 3600)}:{int(t // 60 % 60):02d}:{t % 60:05.2f}"
     ass = ("[Script Info]\nPlayResX: 1080\nPlayResY: 1920\nWrapStyle: 2\n\n[V4+ Styles]\nFormat: Name, Fontname, Fontsize, PrimaryColour, OutlineColour, BackColour, Bold, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV\n"
-           "Style: C,NaadForge Caption,50,&H00EAF1F4,&H00080808,&H00080808,0,1,5,0,8,90,130,1500\n\n[Events]\nFormat: Layer, Start, End, Style, Text\n"
+           "Style: C,NaadForge Caption,48,&H00EAF1F4,&H00080808,&H00080808,0,1,5,0,8,90,130,1418\n\n[Events]\nFormat: Layer, Start, End, Style, Text\n"
            + "".join(f"Dialogue: 0,{h(a)},{h(b + 0.12)},C,{t.replace(chr(10), chr(92) + 'N')}\n" for a, b, t in cues(film, tm, 34)))
     p = ROOT / f".cache/{slug}.ass"
     p.write_text(ass)
     out = ROOT / f"workspace/social/{slug}/{slug}-reel.mp4"
-    ff("-i", MASTERS / f"{slug}-vertical.mp4", "-vf", f"ass={p}:fontsdir={fonts}", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out=out)
+    ff("-i", MASTERS / f"{slug}-reel.mp4", "-vf", f"ass={p}:fontsdir={fonts}", "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-pix_fmt", "yuv420p", "-c:a", "copy", "-movflags", "+faststart", out=out)
     print("wrote", out.relative_to(ROOT))
 
 
 if __name__ == "__main__":
     a = sys.argv[1:]
+    if a and a[0] == "--captions":  # rewrite caption files only
+        for s in SHORTS:
+            write_captions(s, cues(load(f"production/films/{s}.json"), load(f"production/timing/{s}.json")))
+        m = json.loads(MAN.read_text())["three-ways-to-be-misled"]
+        starts = [c["start"] for c in m["chapters"][1:4]]
+        write_captions("three-ways-to-be-misled", [(round(x + t0, 3), round(y + t0, 3), t) for s, t0 in zip(SHORTS, starts) for x, y, t in cues(load(f"production/films/{s}.json"), load(f"production/timing/{s}.json"))])
+        raise SystemExit
     if a and a[0] == "--social":
         for s in a[1:] or SHORTS:
             social(s)
