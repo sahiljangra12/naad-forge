@@ -9,7 +9,9 @@ const nav = [["Originals", "originals/"], ["Shorts", "shorts/"], ["Visuals", "vi
 const full = path === "" ? "NaadForge: scientific films and visual stories" : `${title} | NaadForge`;
 const graph = [...schema];
 if (crumbs) graph.push({ "@type": "BreadcrumbList", itemListElement: [["Home", ""], ...crumbs].map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: abs(p) })) });
-const csp = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'";
+// Runs before first paint so the phone menu never flashes open. If you edit it, update its hash in the policy below.
+const EARLY = 'document.documentElement.classList.add("js")';
+const csp = "default-src 'self'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH5bZE9SkX6gt6yeyKdYPv+U='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'";
 ---
 <!doctype html>
 <html lang="en">
@@ -17,6 +19,7 @@ const csp = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inl
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta http-equiv="Content-Security-Policy" content={csp} />
+    <script is:inline set:html={EARLY}></script>
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>{full}</title>
     <meta name="description" content={description} />
@@ -55,7 +58,6 @@ const csp = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inl
       </div>
     </footer>
     <script>
-      document.documentElement.classList.add("js");
       const b = document.querySelector<HTMLButtonElement>(".menu"), n = document.querySelector(".nav");
       const set = (o: boolean) => { n?.classList.toggle("open", o); b?.setAttribute("aria-expanded", String(o)); };
       b?.addEventListener("click", () => set(b.getAttribute("aria-expanded") !== "true"));

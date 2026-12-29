@@ -34,7 +34,7 @@ Median of three runs from a GitHub runner, default mobile throttling and a deskt
 | Archive | 100 | 100 | 0.91 s | 0 |
 | Research | 100 | 100 | 0.91 s | 0 |
 
-Accessibility, best practices and SEO scored 100 on every page. The film page's shift came from the player changing shape on phones. RERUN_NOTE
+Accessibility, best practices and SEO scored 100 on every page. The film page's shift had two causes: the phone menu showing for an instant before it closed, and player controls arriving late. RERUN_NOTE
 
 Interaction delay (INP) needs real visitors and was not measured. Total blocking time was at most 45 ms.
 
