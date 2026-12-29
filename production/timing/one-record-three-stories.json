@@ -1,0 +1,87 @@
+{
+ "slug": "one-record-three-stories",
+ "duration": 53.836,
+ "body": 50.236,
+ "scenes": [
+  {
+   "id": "earth",
+   "start": 0.0,
+   "end": 9.633
+  },
+  {
+   "id": "stretch",
+   "start": 9.633,
+   "end": 16.322
+  },
+  {
+   "id": "crop",
+   "start": 16.322,
+   "end": 22.553
+  },
+  {
+   "id": "frame",
+   "start": 22.553,
+   "end": 26.591
+  },
+  {
+   "id": "whole",
+   "start": 26.591,
+   "end": 42.819
+  },
+  {
+   "id": "takeaway",
+   "start": 42.819,
+   "end": 50.236
+  }
+ ],
+ "lines": [
+  {
+   "id": "a1",
+   "scene": "earth",
+   "start": 1.1,
+   "end": 6.765
+  },
+  {
+   "id": "a2",
+   "scene": "earth",
+   "start": 7.185,
+   "end": 9.209
+  },
+  {
+   "id": "b1",
+   "scene": "stretch",
+   "start": 10.059,
+   "end": 15.897
+  },
+  {
+   "id": "c1",
+   "scene": "crop",
+   "start": 16.747,
+   "end": 22.128
+  },
+  {
+   "id": "d1",
+   "scene": "frame",
+   "start": 22.978,
+   "end": 26.166
+  },
+  {
+   "id": "e1",
+   "scene": "whole",
+   "start": 27.016,
+   "end": 35.737
+  },
+  {
+   "id": "e2",
+   "scene": "whole",
+   "start": 36.157,
+   "end": 42.394
+  },
+  {
+   "id": "f1",
+   "scene": "takeaway",
+   "start": 43.244,
+   "end": 49.336
+  }
+ ]
+}

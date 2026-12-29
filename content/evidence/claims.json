@@ -1,0 +1,733 @@
+[
+ {
+  "id": "NF-0001-C1",
+  "production": "NF-0001",
+  "claim": "The record holds 272 eruptions, with an average wait of 71 minutes.",
+  "source": [
+   "r-faithful",
+   "azzalini-1990"
+  ],
+  "sourceLocation": "faithful.csv, column 'waiting', all 272 rows",
+  "evidence": "Mean of the column is 70.897 minutes, shown as 71.",
+  "calculation": "faithful.count_mean",
+  "expect": {
+   "n": 272,
+   "mean": [
+    70.9,
+    0.05
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "Historical record. Today's intervals differ."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "a2",
+   "b2"
+  ]
+ },
+ {
+  "id": "NF-0001-C2",
+  "production": "NF-0001",
+  "claim": "The waits form two groups, one near 54 minutes and one near 80.",
+  "source": [
+   "r-faithful"
+  ],
+  "sourceLocation": "faithful.csv, column 'waiting'",
+  "evidence": "A kernel density estimate (Gaussian, Scott's rule) has two peaks, at 53.7 and 79.9 minutes.",
+  "calculation": "faithful.modes",
+  "expect": {
+   "peaks": 2,
+   "first": [
+    54,
+    0.5
+   ],
+   "second": [
+    80,
+    0.5
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "The number of peaks depends on the smoothing width. Scott's rule was chosen in advance and not tuned."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "c1"
+  ]
+ },
+ {
+  "id": "NF-0001-C3",
+  "production": "NF-0001",
+  "claim": "The average falls between the two groups.",
+  "source": [
+   "r-faithful"
+  ],
+  "sourceLocation": "faithful.csv, column 'waiting'",
+  "evidence": "70.9 lies between both peaks, and the estimated density there is below both.",
+  "calculation": "faithful.mean_between_modes",
+  "expect": {
+   "between": true,
+   "below_first_peak": true,
+   "below_second_peak": true
+  },
+  "status": "verified",
+  "limitations": [
+   "The very lowest point between the peaks is near 65 minutes, not exactly at the average."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "c2"
+  ]
+ },
+ {
+  "id": "NF-0001-C4",
+  "production": "NF-0001",
+  "claim": "19 of the 272 waits fell between 69 and 73 minutes.",
+  "source": [
+   "r-faithful"
+  ],
+  "sourceLocation": "faithful.csv, rows with waiting from 69 to 73 inclusive",
+  "evidence": "Direct count: 19, or 7.0%.",
+  "calculation": "faithful.band",
+  "expect": {
+   "count": 19,
+   "total": 272
+  },
+  "status": "verified",
+  "limitations": [
+   "The band is a choice: two minutes either side of the rounded average, inclusive."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "c3"
+  ]
+ },
+ {
+  "id": "NF-0001-C5",
+  "production": "NF-0001",
+  "claim": "After an eruption under 3 minutes the next wait averaged 54 minutes; after a longer one, 80.",
+  "source": [
+   "r-faithful"
+  ],
+  "sourceLocation": "faithful.csv, split at eruptions < 3",
+  "evidence": "97 short eruptions, mean wait 54.49. 175 long eruptions, mean wait 79.99.",
+  "calculation": "faithful.split",
+  "expect": {
+   "short_n": 97,
+   "long_n": 175,
+   "short_mean": [
+    54.5,
+    0.05
+   ],
+   "long_mean": [
+    80,
+    0.05
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "Three minutes is a dividing line chosen because few eruptions fall near it.",
+   "An association in this record. The film does not explain its cause."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "d2"
+  ]
+ },
+ {
+  "id": "NF-0002-C1",
+  "production": "NF-0002",
+  "claim": "120 researchers were asked to judge six statements about a confidence interval.",
+  "source": [
+   "hoekstra-2014"
+  ],
+  "sourceLocation": "Abstract",
+  "evidence": "The abstract reports 120 researchers and 442 students, all in psychology, and six statements.",
+  "calculation": null,
+  "expect": {},
+  "status": "verified",
+  "limitations": [
+   "Abstract only. Researchers in one field."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Wording compared with the source text. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "text",
+  "impact": "standard",
+  "lines": [
+   "a1"
+  ]
+ },
+ {
+  "id": "NF-0002-C2",
+  "production": "NF-0002",
+  "claim": "All six statements were false, and on average people endorsed more than three.",
+  "source": [
+   "hoekstra-2014"
+  ],
+  "sourceLocation": "Abstract",
+  "evidence": "The abstract states that all six were false and that both groups endorsed more than three on average. The film shows a fourth string half lit because the abstract gives no exact figure.",
+  "calculation": null,
+  "expect": {},
+  "status": "verified",
+  "limitations": [
+   "The exact average is in the full text, which NaadForge has not read."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Wording compared with the source text. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "text",
+  "impact": "standard",
+  "lines": [
+   "a2"
+  ]
+ },
+ {
+  "id": "NF-0002-C3",
+  "production": "NF-0002",
+  "claim": "In this run of 100 simulated studies, 99 intervals contained the true value, including the first.",
+  "source": [
+   "naadforge-sim"
+  ],
+  "sourceLocation": "ci-simulation.json, 'intervals'",
+  "evidence": "Seed 2026 was fixed before the result was seen and was not changed after 99 came up.",
+  "calculation": "ci.hundred",
+  "expect": {
+   "hits": 99,
+   "studies": 100,
+   "first_matches": true
+  },
+  "status": "verified",
+  "limitations": [
+   "Simulated. Normal data, 50 measurements per study."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "b2",
+   "c2"
+  ]
+ },
+ {
+  "id": "NF-0002-C4",
+  "production": "NF-0002",
+  "claim": "Across 10,000 simulated studies, 9,495 intervals contained the true value.",
+  "source": [
+   "naadforge-sim"
+  ],
+  "sourceLocation": "ci-simulation.json, 'long_run'",
+  "evidence": "94.95%, regenerated as a single matrix from seed 2027.",
+  "calculation": "ci.long_run",
+  "expect": {
+   "hits": 9495,
+   "studies": 10000
+  },
+  "status": "verified",
+  "limitations": [
+   "The assumptions behind the interval hold here by construction."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "d1"
+  ]
+ },
+ {
+  "id": "NF-0002-C5",
+  "production": "NF-0002",
+  "claim": "The 95% describes how the method performs over repetitions, not the chance that one computed interval is right.",
+  "source": [
+   "greenland-2016"
+  ],
+  "sourceLocation": "Discussion of confidence interval misinterpretations",
+  "evidence": "The paper says 95% intervals calculated repeatedly in valid applications contain the true value 95% of the time on average, and lists the single-interval reading as a misinterpretation.",
+  "calculation": null,
+  "expect": {},
+  "status": "verified",
+  "limitations": [
+   "This is the frequentist reading. A Bayesian credible interval answers a different question."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Wording compared with the source text. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "text",
+  "impact": "standard",
+  "lines": [
+   "e1",
+   "e2"
+  ]
+ },
+ {
+  "id": "NF-0003-C1",
+  "production": "NF-0003",
+  "claim": "NASA's global record covers 146 complete years, 1880 to 2025.",
+  "source": [
+   "gistemp-v4"
+  ],
+  "sourceLocation": "GLB.Ts+dSST.csv, column 'J-D'",
+  "evidence": "Every calendar year from 1880 to 2025 has an annual mean. 2026 was incomplete when the file was downloaded.",
+  "calculation": "gistemp.span",
+  "expect": {
+   "years": 146,
+   "first": 1880,
+   "last": 2025,
+   "complete": true
+  },
+  "status": "verified",
+  "limitations": [
+   "Anomalies from the 1951-1980 average, not absolute temperatures."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "a1"
+  ]
+ },
+ {
+  "id": "NF-0003-C2",
+  "production": "NF-0003",
+  "claim": "The three charts use the same values; only the axis limits change.",
+  "source": [
+   "gistemp-v4"
+  ],
+  "sourceLocation": "one-record-three-stories.ts, the four numbers in 'f'",
+  "evidence": "The drawing code reads one array and changes only the axis limits. On an axis of -10 to +10 °C the whole record spans 1.76 °C, under a tenth of the height.",
+  "calculation": "gistemp.span",
+  "expect": {
+   "min": [
+    -0.48,
+    0.001
+   ],
+   "max": [
+    1.28,
+    0.001
+   ]
+  },
+  "status": "verified",
+  "limitations": [],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "b1",
+   "d1"
+  ]
+ },
+ {
+  "id": "NF-0003-C3",
+  "production": "NF-0003",
+  "claim": "From 2016 to 2022 the fitted trend points down.",
+  "source": [
+   "gistemp-v4"
+  ],
+  "sourceLocation": "Column 'J-D', 2016 to 2022",
+  "evidence": "Ordinary least squares slope: -0.12 °C per decade, seven points.",
+  "calculation": "gistemp.trend_2016_2022",
+  "expect": {
+   "slope": [
+    -0.118,
+    0.001
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "The window was chosen because it misleads. That is the film's point."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "c1"
+  ]
+ },
+ {
+  "id": "NF-0003-C4",
+  "production": "NF-0003",
+  "claim": "Since 1975 the trend is about 0.2 °C per decade.",
+  "source": [
+   "gistemp-v4"
+  ],
+  "sourceLocation": "Column 'J-D', 1975 to 2025",
+  "evidence": "Ordinary least squares slope: +0.21 °C per decade.",
+  "calculation": "gistemp.trend_1975",
+  "expect": {
+   "slope": [
+    0.207,
+    0.001
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "Annual values are correlated from year to year, so the simple standard error is somewhat too small. The slope itself is not affected much."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "e1"
+  ]
+ },
+ {
+  "id": "NF-0003-C5",
+  "production": "NF-0003",
+  "claim": "The uncertainty of the 2016 to 2022 trend runs from falling to rising.",
+  "source": [
+   "gistemp-v4",
+   "lenssen-2019"
+  ],
+  "sourceLocation": "Column 'J-D', 2016 to 2022",
+  "evidence": "95% interval: -0.46 to +0.22 °C per decade (Student t, 5 degrees of freedom).",
+  "calculation": "gistemp.trend_2016_2022",
+  "expect": {
+   "low": [
+    -0.46,
+    0.005
+   ],
+   "high": [
+    0.22,
+    0.005
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "Ignores year-to-year correlation and NASA's own measurement uncertainty of about 0.05 °C. Including them would widen the interval, not narrow it."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": [
+   "e2"
+  ]
+ },
+ {
+  "id": "NF-0005-C1",
+  "production": "NF-0005",
+  "claim": "In 2025 China emitted the most CO₂ of any country, 12,417 million tonnes, 31.8% of the world total.",
+  "source": [
+   "owid-co2"
+  ],
+  "sourceLocation": "Column 'co2', year 2025",
+  "evidence": "12,417 of 38,995 million tonnes.",
+  "calculation": "co2.values",
+  "expect": {
+   "chn_mt": [
+    12417,
+    1
+   ],
+   "chn_share": [
+    31.8,
+    0.05
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "Early estimate for 2025; usually revised."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ },
+ {
+  "id": "NF-0005-C2",
+  "production": "NF-0005",
+  "claim": "Per person, Qatar ranked first at 31.5 tonnes; the United States ranked 12th at 14.5, China 29th at 8.8 and India 131st at 2.2.",
+  "source": [
+   "owid-co2"
+  ],
+  "sourceLocation": "Column 'co2_per_capita', year 2025",
+  "evidence": "Values recomputed as emissions divided by population; ranks among the 218 countries and territories with data.",
+  "calculation": "co2.ranks",
+  "expect": {
+   "person_QAT": 1,
+   "person_USA": 12,
+   "person_CHN": 29,
+   "person_IND": 131,
+   "person_n": 218
+  },
+  "status": "verified",
+  "limitations": [
+   "Small populations can top a per-person list. The ranking includes territories."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ },
+ {
+  "id": "NF-0005-C3",
+  "production": "NF-0005",
+  "claim": "Added up since 1750, the United States is responsible for the largest share, 23.3%, ahead of China at 15.8%.",
+  "source": [
+   "owid-co2"
+  ],
+  "sourceLocation": "Column 'cumulative_co2', year 2025",
+  "evidence": "439,343 and 298,480 of 1,886,833 million tonnes.",
+  "calculation": "co2.values",
+  "expect": {
+   "usa_hist": [
+    23.3,
+    0.05
+   ],
+   "chn_hist": [
+    15.8,
+    0.05
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "Early years rest on historical fuel records and are less certain.",
+   "Counts emissions within present-day borders as reconstructed by the source."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ },
+ {
+  "id": "NF-0005-C4",
+  "production": "NF-0005",
+  "claim": "China ranks 1st, 29th and 2nd on the three measures; the United States 2nd, 12th and 1st; India 3rd, 131st and 7th; Qatar 41st, 1st and 63rd.",
+  "source": [
+   "owid-co2"
+  ],
+  "sourceLocation": "Three columns, year 2025",
+  "evidence": "Ranks recomputed from the raw file.",
+  "calculation": "co2.ranks",
+  "expect": {
+   "total_CHN": 1,
+   "person_CHN": 29,
+   "history_CHN": 2,
+   "total_USA": 2,
+   "person_USA": 12,
+   "history_USA": 1,
+   "total_IND": 3,
+   "person_IND": 131,
+   "history_IND": 7,
+   "total_QAT": 41,
+   "person_QAT": 1,
+   "history_QAT": 63
+  },
+  "status": "verified",
+  "limitations": [],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ },
+ {
+  "id": "NF-0005-C5",
+  "production": "NF-0005",
+  "claim": "Per person, the world average in 2025 was 4.7 tonnes.",
+  "source": [
+   "owid-co2"
+  ],
+  "sourceLocation": "World row, 'co2_per_capita', 2025",
+  "evidence": "4.737 tonnes.",
+  "calculation": "co2.values",
+  "expect": {
+   "world_pc": [
+    4.7,
+    0.05
+   ]
+  },
+  "status": "verified",
+  "limitations": [],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ },
+ {
+  "id": "NF-0102-C1",
+  "production": "NF-0102",
+  "claim": "Across the six largest departments, 45% of men and 30% of women were admitted, yet women had the higher rate in four of the six.",
+  "source": [
+   "r-ucb",
+   "bickel-1975"
+  ],
+  "sourceLocation": "UCBAdmissions, 24 cells",
+  "evidence": "44.5% and 30.4% of 4,526 applicants.",
+  "calculation": "ucb.rates",
+  "expect": {
+   "men": [
+    44.5,
+    0.05
+   ],
+   "women": [
+    30.4,
+    0.05
+   ],
+   "women_higher": 4,
+   "departments": 6,
+   "applicants": 4526
+  },
+  "status": "verified",
+  "limitations": [
+   "Counts alone cannot establish or rule out bias."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ },
+ {
+  "id": "NF-0103-C1",
+  "production": "NF-0103",
+  "claim": "In the Old Faithful record, each extra minute of eruption goes with about 10.7 more minutes of waiting.",
+  "source": [
+   "r-faithful"
+  ],
+  "sourceLocation": "faithful.csv, both columns",
+  "evidence": "Least squares slope 10.73, r = 0.90.",
+  "calculation": "faithful.regression",
+  "expect": {
+   "slope": [
+    10.73,
+    0.005
+   ],
+   "r": [
+    0.9,
+    0.005
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "Fits one line through two clusters."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ },
+ {
+  "id": "NF-0104-C1",
+  "production": "NF-0104",
+  "claim": "A straight line fitted to 1975-2000 put 21 of the next 25 years inside its 90% prediction interval.",
+  "source": [
+   "gistemp-v4"
+  ],
+  "sourceLocation": "Column 'J-D'",
+  "evidence": "21 of 25 is 84%, a little under the nominal 90%.",
+  "calculation": "gistemp.backtest_2000",
+  "expect": {
+   "inside": 21,
+   "years": 25
+  },
+  "status": "verified",
+  "limitations": [
+   "A straight line is a teaching model, not a climate model."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ },
+ {
+  "id": "NF-0006-C1",
+  "production": "NF-0006",
+  "claim": "With a true rate of 95%, a run of 100 studies gives 99 or more hits about 3.7% of the time, roughly 1 run in 27.",
+  "source": [
+   "naadforge-sim"
+  ],
+  "sourceLocation": "calc.py, 'ci.luck'",
+  "evidence": "Binomial probability of 99 or 100 successes in 100 trials at 0.95: 0.0371.",
+  "calculation": "ci.luck",
+  "expect": {
+   "p99": [
+    0.0371,
+    0.0001
+   ]
+  },
+  "status": "verified",
+  "limitations": [
+   "Assumes the true rate is exactly 95%, which holds for this simulation by construction."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ },
+ {
+  "id": "NF-0006-C2",
+  "production": "NF-0006",
+  "claim": "The run with seed 2026 gave 99 hits in 100, and 9,495 in 10,000 with seed 2027.",
+  "source": [
+   "naadforge-sim"
+  ],
+  "sourceLocation": "ci-simulation.json",
+  "evidence": "99 of 100 and 9,495 of 10,000.",
+  "calculation": "ci.long_run",
+  "expect": {
+   "hits": 9495,
+   "studies": 10000
+  },
+  "status": "verified",
+  "limitations": [
+   "Simulated. Normal data, 50 measurements per study."
+  ],
+  "reviewedAt": "2026-12-29T21:30:00Z",
+  "reviewMethod": "Automated recomputation from raw data by a second implementation, plus a check of the wording against the source. No external human reviewer yet.",
+  "reviewer": null,
+  "kind": "computed",
+  "impact": "standard",
+  "lines": []
+ }
+]

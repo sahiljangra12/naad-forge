@@ -1,0 +1,9 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import { url } from "../../lib/content";
+---
+<Base title="Conversations" description="Recorded conversations with researchers. None published yet." path="conversations/">
+  <Phead title="Conversations" lede="Unhurried talks with people who do the research." />
+  <div class="wrap section" style="padding-top:0"><div class="empty stack"><h2 style="font-size:var(--t-h3)">None published yet</h2><p>We have not recorded an interview, so there is nothing to show. When we do, each one will carry a full transcript, the guest's written consent and a list of the work they mention.</p><p>If you do research and would like to talk about it, <a href={url("contact/")}>get in touch</a>.</p></div></div>
+</Base>

@@ -1,0 +1,24 @@
+name: Weekly quality check
+on:
+  schedule: [{ cron: "7 17 * * 5", timezone: America/New_York }]
+  workflow_dispatch:
+permissions: { contents: read }
+concurrency: { group: quality, cancel-in-progress: true }
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Known vulnerabilities in what we ship
+        run: npm audit --omit=dev --audit-level=high
+      - name: Live links and media
+        run: node scripts/live-check.mjs https://sahillab.com/naad-forge/ --all
+      - name: Lighthouse on the live site
+        run: |
+          CHROME_PATH=$(which google-chrome) node scripts/lighthouse.mjs https://sahillab.com/naad-forge/ lighthouse.json
+          node -e 'const r=require("./lighthouse.json").rows;const f=require("fs");f.appendFileSync(process.env.GITHUB_STEP_SUMMARY,"| Page | Device | Perf | Access | Practice | SEO | LCP s | CLS |\n|---|---|---|---|---|---|---|---|\n"+r.map(x=>"| "+[x.page,x.form,x.performance,x.accessibility,x.bestPractices,x.seo,x.lcpSeconds,x.cls].join(" | ")+" |").join("\n")+"\n");const bad=r.filter(x=>x.performance<90||x.accessibility<95||x.seo<95||x.bestPractices<95);if(bad.length){console.error("Below target:",JSON.stringify(bad));process.exit(1)}'

@@ -1,0 +1,93 @@
+{
+ "series": "datawise-originals",
+ "title": "",
+ "question": "",
+ "format": "60 seconds",
+ "language": "en",
+ "scenes": [
+  {
+   "id": "scene-1",
+   "title": "The question from class",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Slow enough to take notes.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "a1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-2",
+   "title": "The picture",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Slow enough to take notes.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "b1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-3",
+   "title": "The worked example",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Slow enough to take notes.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "c1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-4",
+   "title": "Practise it",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Slow enough to take notes.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "d1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  }
+ ]
+}

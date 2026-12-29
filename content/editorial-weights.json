@@ -1,0 +1,4 @@
+{
+  "note": "Editorial priority, not scientific truth. Change the numbers freely; they must add to 100.",
+  "weights": { "credibility": 25, "education": 20, "relevance": 15, "originality": 15, "visual": 10, "evidence": 10, "timeliness": 5 }
+}

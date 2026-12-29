@@ -1,0 +1,165 @@
+{
+ "id": "NF-0001",
+ "slug": "the-average-wait",
+ "title": "The Wait That Almost Never Happens",
+ "voice": "af_heart",
+ "speed": 0.96,
+ "seed": 71,
+ "scenes": [
+  {
+   "id": "eruption",
+   "title": "A geyser at night",
+   "visual": "A particle geyser rises against a star field.",
+   "camera": "Slow push in",
+   "animation": "272 grains of light lift with the plume",
+   "transition": "Grains keep falling into the next scene",
+   "audio": "Low rumble building to a rush of air",
+   "accessibility": "The geyser is an illustration, described in the transcript.",
+   "assets": [],
+   "label": "Illustration",
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "a1",
+     "text": "How long will you wait to see Old Faithful erupt?",
+     "caption": "How long will you wait to see Old Faithful erupt?",
+     "claims": []
+    },
+    {
+     "id": "a2",
+     "text": "In a classic record of two hundred and seventy-two eruptions, the average wait was seventy-one minutes.",
+     "caption": "In a classic record of 272 eruptions, the average wait was 71 minutes.",
+     "claims": [
+      "NF-0001-C1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grains",
+   "title": "Every wait becomes a grain",
+   "visual": "Each grain lands on a line marked in minutes and stacks up.",
+   "camera": "Locked off",
+   "animation": "One grain per recorded wait, stacked by exact minute",
+   "transition": "Continuous",
+   "audio": "Soft struck tones as grains land, pitched by waiting time",
+   "accessibility": "The chart is available as a table on the page.",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": "Historical record, published 1990-91. Not a forecast for today's geyser.",
+   "lines": [
+    {
+     "id": "b1",
+     "text": "So, plan for seventy-one?",
+     "caption": "So, plan for 71?",
+     "claims": [
+      "NF-0001-C1"
+     ]
+    },
+    {
+     "id": "b2",
+     "text": "Here is every wait in that record. Each grain of light is one eruption.",
+     "caption": "Here is every wait in that record. Each grain of light is one eruption.",
+     "claims": [
+      "NF-0001-C1"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "valley",
+   "title": "The valley between",
+   "visual": "Two hills of light with a gap between them. A thin line marks the average, in the gap.",
+   "camera": "Slow push toward the gap",
+   "animation": "Two clusters brighten in turn, then the 69 to 73 band",
+   "transition": "Continuous",
+   "audio": "Two tones, then near silence at the gap",
+   "accessibility": "Colour is backed by labels on each group.",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "c1",
+     "text": "They fall into two groups. One near fifty-four minutes. One near eighty.",
+     "caption": "They fall into two groups. One near 54 minutes. One near 80.",
+     "claims": [
+      "NF-0001-C2"
+     ]
+    },
+    {
+     "id": "c2",
+     "text": "And the average lands in the valley between them.",
+     "caption": "And the average lands in the valley between them.",
+     "claims": [
+      "NF-0001-C3"
+     ]
+    },
+    {
+     "id": "c3",
+     "text": "Only nineteen of the two hundred and seventy-two waits fell between sixty-nine and seventy-three minutes.",
+     "caption": "Only 19 of the 272 waits fell between 69 and 73 minutes.",
+     "claims": [
+      "NF-0001-C4"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rhythm",
+   "title": "Two rhythms",
+   "visual": "The same grains lift and separate by eruption length: short on one side, long on the other.",
+   "camera": "Slight rise",
+   "animation": "Every grain moves to its own point: eruption length against wait",
+   "transition": "Grains travel, none are added or removed",
+   "audio": "The two tones alternate as a rhythm",
+   "accessibility": "Axes are labelled in minutes.",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": "Short: under 3 minutes (97). Long: 3 minutes or more (175).",
+   "lines": [
+    {
+     "id": "d1",
+     "text": "The geyser was keeping two rhythms.",
+     "caption": "The geyser was keeping two rhythms.",
+     "claims": []
+    },
+    {
+     "id": "d2",
+     "text": "After a short eruption, the next wait averaged fifty-four minutes. After a long one, eighty.",
+     "caption": "After a short eruption, the next wait averaged 54 minutes. After a long one, 80.",
+     "claims": [
+      "NF-0001-C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "takeaway",
+   "title": "Ask for the shape",
+   "visual": "The grains settle back into two hills. The average line fades.",
+   "camera": "Slow pull back",
+   "animation": "Settle",
+   "transition": "Fade to end card",
+   "audio": "Both tones resolve together",
+   "accessibility": "The closing line is spoken and shown.",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "e1",
+     "text": "The average was not wrong. It just could not show you the shape.",
+     "caption": "The average was not wrong. It just could not show you the shape.",
+     "claims": []
+    },
+    {
+     "id": "e2",
+     "text": "So before you trust an average, ask to see what it is averaging.",
+     "caption": "So before you trust an average, ask to see what it is averaging.",
+     "claims": []
+    }
+   ]
+  }
+ ]
+}

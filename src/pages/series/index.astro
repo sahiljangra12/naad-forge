@@ -1,0 +1,11 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import Motif from "../../components/Motif.astro";
+import { series, live, research, url } from "../../lib/content";
+const n = (s: string) => live.filter((p) => p.series === s).length + (s === "research-decoded" ? research.length : 0);
+---
+<Base title="Series" description="Twelve editorial series, each with its own question, evidence rules and visual mark." path="series/">
+  <Phead title="Twelve series" lede="Each one asks a different kind of question and has its own rules for evidence. The marks are plotted from equations." />
+  <div class="wrap section" style="padding-top:0"><h2 class="vh">All series</h2><ul class="rows">{series.map((s) => <li class="row"><a href={url(`series/${s.slug}/`)}><Motif kind={s.motif} /><div><h3>{s.name}</h3><p>{s.objective}</p></div><p class="meta">{n(s.slug) ? `${n(s.slug)} published` : "Nothing published yet"}</p></a></li>)}</ul></div>
+</Base>

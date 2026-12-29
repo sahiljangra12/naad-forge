@@ -1,0 +1,17 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import { url, REPO } from "../../lib/content";
+import log from "../../../content/corrections/log.json";
+---
+<Base title="Corrections" description="NaadForge corrections log and policy." path="corrections/" paper>
+  <Phead title="Corrections" />
+  <div class="wrap section" style="padding-top:0">
+
+    <div class="prose"><h2 style="margin-top:0">Log</h2>{log.length === 0 ? <p class="empty">No corrections yet. The launch collection was published on 29 December 2026.</p> : <ul>{log.map((c: any) => <li><strong>{c.date}, {c.id}:</strong> {c.note}</li>)}</ul>}
+      <h2>What happens when something is wrong</h2><ol><li>We flag the piece and the exact claim, with its time in the film.</li><li>We stop sharing it.</li><li>We keep the original record.</li><li>We check the claim again from the source.</li><li>We publish the correction on the page and here, with the date and what changed.</li></ol>
+      <p>Spelling fixes are not logged. Anything that changes a number, a source or a meaning is. If a piece cannot be repaired, it is withdrawn. Its page stays, with the reason.</p>
+      <h2>What we watch</h2><p>Every week, software checks whether the papers we cite have been corrected or retracted, whether links still work and whether the datasets have changed. A person decides what to do about it.</p>
+      <h2>Report an error</h2><p><a href={REPO + "/issues/new?title=Correction%3A%20"} rel="noopener">Open an issue on GitHub</a> with the page, the sentence and what you think is wrong. You need a free GitHub account, and reports are public.</p></div>
+  </div>
+</Base>

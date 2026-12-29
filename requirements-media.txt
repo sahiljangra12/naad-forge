@@ -1,0 +1,6 @@
+-r requirements.txt
+kokoro-onnx==0.7.0
+soundfile==0.14.0
+fonttools==4.67.0
+brotli==1.2.1
+CairoSVG==2.9.1

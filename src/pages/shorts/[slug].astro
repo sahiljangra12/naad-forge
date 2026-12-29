@@ -1,0 +1,22 @@
+---
+import Base from "../../layouts/Base.astro";
+import Player from "../../components/Player.astro";
+import Record from "../../components/Record.astro";
+import Rows from "../../components/Rows.astro";
+import { ofType, all, live, media, abs, url, link, day, mmss, series, KIND, DIR } from "../../lib/content";
+export function getStaticPaths() { return all.filter((p) => p.type === "short").map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+const { p } = Astro.props, m = media[p.slug], se = series.find((s) => s.slug === p.series)!;
+const rel = live.filter((x) => x !== p && (p.parts?.includes(x.slug) || x.parts?.includes(p.slug) || x.topics.some((t) => p.topics.includes(t)))).slice(0, 4);
+const file = m.files.find((f) => f.format === "landscape")!;
+const video = { "@type": "VideoObject", name: p.title, description: p.dek, thumbnailUrl: [abs(m.poster.replace(".webp", ".jpg"))], uploadDate: p.publishedAt, duration: `PT${Math.floor(m.duration / 60)}M${Math.round(m.duration % 60)}S`, contentUrl: abs(file.path), url: abs(link(p)), inLanguage: "en", transcript: m.lines.map((l) => l.text).join(" "), publisher: { "@id": abs("#org") },
+  hasPart: m.chapters.map((c, i) => ({ "@type": "Clip", name: c.title, startOffset: Math.round(c.start), endOffset: Math.round(m.chapters[i + 1]?.start ?? m.duration), url: `${abs(link(p))}?t=${Math.round(c.start)}` })) };
+---
+<Base title={p.title} description={p.dek} path={link(p)} type="video.other" image={m.poster.replace(".webp", ".jpg")} schema={[video]} crumbs={[["Shorts", DIR[p.type] + "/"], [p.title, link(p)]]}>
+  <div class="wrap">
+    <header class="fh"><h1 class={p.type === "original" ? "doc" : undefined}>{p.title}</h1><p class="lede">{p.dek}</p><p class="muted small">{KIND[p.type]}, {mmss(m.duration)}. {day(p.publishedAt)}. <a href={url(`series/${se.slug}/`)}>{se.name}</a></p></header>
+    {p.withdrawn ? <p class="empty">This film has been withdrawn. The record below explains why.</p> : <Player p={p} m={m} />}
+  </div>
+  <div style="padding-top:var(--s5)"><Record p={p} /></div>
+  <section class="wrap section" style="padding-top:0"><h2 style="font-size:var(--t-h3);margin-bottom:1rem">Related work</h2><Rows items={rel} /></section>
+</Base>
+<style>.fh { padding-block: clamp(2.5rem, 5vw, 4.5rem) var(--s4); } .fh .lede { margin: 1rem 0 .8rem; max-width: 52ch; } .doc { font: 400 clamp(3rem, 2rem + 5vw, 6.5rem)/.98 var(--serif); letter-spacing: -.02em; }</style>

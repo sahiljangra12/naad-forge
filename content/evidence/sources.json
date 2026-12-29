@@ -1,0 +1,231 @@
+[
+ {
+  "id": "azzalini-1990",
+  "type": "Peer-reviewed research",
+  "title": "A Look at Some Data on the Old Faithful Geyser",
+  "authors": [
+   "A. Azzalini",
+   "A. W. Bowman"
+  ],
+  "year": 1990,
+  "publisher": "Applied Statistics",
+  "doi": "10.2307/2347385",
+  "url": "https://doi.org/10.2307/2347385",
+  "status": "Published",
+  "access": "Metadata only. NaadForge did not read the full text; the paper is cited as the origin of the record.",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "r-faithful",
+  "type": "Dataset",
+  "title": "Old Faithful Geyser Data (faithful)",
+  "authors": [
+   "R Core Team",
+   "W. Härdle (source)"
+  ],
+  "year": 1991,
+  "publisher": "R datasets, mirrored by Rdatasets",
+  "doi": null,
+  "url": "https://vincentarelbundock.github.io/Rdatasets/doc/datasets/faithful.html",
+  "status": "Published dataset",
+  "access": "Full data and documentation read.",
+  "dataset": "faithful",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "bickel-1975",
+  "type": "Peer-reviewed research",
+  "title": "Sex Bias in Graduate Admissions: Data from Berkeley",
+  "authors": [
+   "P. J. Bickel",
+   "E. A. Hammel",
+   "J. W. O'Connell"
+  ],
+  "year": 1975,
+  "publisher": "Science",
+  "doi": "10.1126/science.187.4175.398",
+  "url": "https://doi.org/10.1126/science.187.4175.398",
+  "status": "Published",
+  "access": "Metadata only. NaadForge did not read the full text; it recomputed results from the published counts in R.",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "r-ucb",
+  "type": "Dataset",
+  "title": "Student Admissions at UC Berkeley (UCBAdmissions)",
+  "authors": [
+   "R Core Team"
+  ],
+  "year": 1975,
+  "publisher": "R datasets, mirrored by Rdatasets",
+  "doi": null,
+  "url": "https://vincentarelbundock.github.io/Rdatasets/doc/datasets/UCBAdmissions.html",
+  "status": "Published dataset",
+  "access": "Full data read.",
+  "dataset": "ucb",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "gistemp-v4",
+  "type": "Government statistics",
+  "title": "GISS Surface Temperature Analysis (GISTEMP), version 4",
+  "authors": [
+   "NASA Goddard Institute for Space Studies"
+  ],
+  "year": 2026,
+  "publisher": "NASA GISS",
+  "doi": null,
+  "url": "https://data.giss.nasa.gov/gistemp/",
+  "status": "Updated monthly",
+  "access": "Full global table read on 29 December 2026.",
+  "dataset": "gistemp",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "lenssen-2019",
+  "type": "Peer-reviewed research",
+  "title": "Improvements in the GISTEMP Uncertainty Model",
+  "authors": [
+   "N. Lenssen",
+   "G. Schmidt",
+   "J. Hansen",
+   "M. Menne",
+   "A. Persin",
+   "R. Ruedy",
+   "D. Zyss"
+  ],
+  "year": 2019,
+  "publisher": "Journal of Geophysical Research: Atmospheres",
+  "doi": "10.1029/2018JD029522",
+  "url": "https://doi.org/10.1029/2018JD029522",
+  "status": "Published",
+  "access": "Abstract read on NASA GISS's publication page.",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "hoekstra-2014",
+  "type": "Peer-reviewed research",
+  "title": "Robust misinterpretation of confidence intervals",
+  "authors": [
+   "R. Hoekstra",
+   "R. D. Morey",
+   "J. N. Rouder",
+   "E.-J. Wagenmakers"
+  ],
+  "year": 2014,
+  "publisher": "Psychonomic Bulletin & Review",
+  "doi": "10.3758/s13423-013-0572-3",
+  "url": "https://doi.org/10.3758/s13423-013-0572-3",
+  "status": "Published",
+  "access": "Abstract only, read through PubMed. NaadForge did not read the full text.",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "greenland-2016",
+  "type": "Peer-reviewed research",
+  "title": "Statistical tests, P values, confidence intervals, and power: a guide to misinterpretations",
+  "authors": [
+   "S. Greenland",
+   "S. J. Senn",
+   "K. J. Rothman",
+   "J. B. Carlin",
+   "C. Poole",
+   "S. N. Goodman",
+   "D. G. Altman"
+  ],
+  "year": 2016,
+  "publisher": "European Journal of Epidemiology",
+  "doi": "10.1007/s10654-016-0149-3",
+  "url": "https://doi.org/10.1007/s10654-016-0149-3",
+  "status": "Published, open access (CC BY 4.0)",
+  "access": "Open access through PubMed Central; the passages on confidence intervals were read, not the whole paper.",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "hunter-2026",
+  "type": "Peer-reviewed research",
+  "title": "Exploring the proper use of p-values and confidence intervals in leading epidemiology journals",
+  "authors": [
+   "M. K. Hunter",
+   "A. J. Russell",
+   "G. Maldonado",
+   "I. Burstyn"
+  ],
+  "year": 2026,
+  "publisher": "Global Epidemiology",
+  "doi": "10.1016/j.gloepi.2026.100247",
+  "url": "https://doi.org/10.1016/j.gloepi.2026.100247",
+  "status": "Published, open access (CC BY-NC-ND 4.0)",
+  "access": "Main text read through PubMed Central. Supplementary tables not read.",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "vanderbles-2020",
+  "type": "Peer-reviewed research",
+  "title": "The effects of communicating uncertainty on public trust in facts and numbers",
+  "authors": [
+   "A. M. van der Bles",
+   "S. van der Linden",
+   "A. L. J. Freeman",
+   "D. J. Spiegelhalter"
+  ],
+  "year": 2020,
+  "publisher": "Proceedings of the National Academy of Sciences",
+  "doi": "10.1073/pnas.1913678117",
+  "url": "https://doi.org/10.1073/pnas.1913678117",
+  "status": "Published, open access (CC BY 4.0)",
+  "access": "Abstract, results and limitations read through PubMed Central. Appendix not read.",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "owid-co2",
+  "type": "Institutional reports",
+  "title": "Data on CO₂ and greenhouse gas emissions",
+  "authors": [
+   "P. Rosado",
+   "H. Ritchie",
+   "M. Roser",
+   "E. Mathieu",
+   "B. Macdonald"
+  ],
+  "year": 2026,
+  "publisher": "Our World in Data, from the Global Carbon Budget (2026)",
+  "doi": null,
+  "url": "https://github.com/owid/co2-data",
+  "status": "Dataset; the GitHub copy was archived on 15 December 2026",
+  "access": "Full data file and codebook read.",
+  "dataset": "owid-co2",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "naadforge-sim",
+  "type": "Simulation",
+  "title": "NaadForge confidence interval simulation, seeds 2026 and 2027",
+  "authors": [
+   "NaadForge"
+  ],
+  "year": 2026,
+  "publisher": "NaadForge",
+  "doi": null,
+  "url": "https://github.com/sahiljangra12/naad-forge/blob/main/research/naad/build_data.py",
+  "status": "Simulated, not observed",
+  "access": "Own code.",
+  "dataset": "ci-simulation",
+  "checked": "2026-12-29"
+ },
+ {
+  "id": "nasa-pia18033",
+  "type": "Image",
+  "title": "Blue Marble Earth montage (PIA18033)",
+  "authors": [
+   "NASA"
+  ],
+  "year": 2012,
+  "publisher": "NASA",
+  "doi": null,
+  "url": "https://images.nasa.gov/details/PIA18033",
+  "status": "Public image",
+  "access": "Image and metadata read.",
+  "checked": "2026-12-29"
+ }
+]

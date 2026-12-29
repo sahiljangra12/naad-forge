@@ -1,0 +1,50 @@
+name: Research desk
+# Metadata only: public titles, identifiers and scores. It never writes to main, never
+# publishes and never touches drafts. Each run does whatever is due and has not run yet.
+on:
+  schedule:
+    - { cron: "33 5 * * *", timezone: America/New_York }   # discovery
+    - { cron: "33 7 * * *", timezone: America/New_York }   # duplicates, candidates; Monday planning
+    - { cron: "3 10 * * *", timezone: America/New_York }   # preparation check, validation; monthly review
+    - { cron: "3 12 * * 3", timezone: America/New_York }   # corrections and retractions
+    - { cron: "3 18 * * *", timezone: America/New_York }   # links; Friday checks; Sunday report
+  workflow_dispatch:
+    inputs:
+      jobs:
+        description: "Jobs to run now, separated by spaces. Empty runs whatever is due."
+        default: ""
+permissions: { contents: write }
+concurrency: { group: research-desk, cancel-in-progress: false }
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "3.13", cache: pip, cache-dependency-path: requirements.txt }
+      - run: pip install -r requirements.txt
+      - name: Fetch the last good state
+        run: |
+          if git ls-remote --exit-code origin research-data >/dev/null; then git fetch --depth 1 origin research-data && git worktree add ../state origin/research-data --detach
+          else git worktree add --detach --no-checkout ../state && git -C ../state checkout --orphan research-data && git -C ../state rm -rfq --cached . ; fi
+      - name: Run due jobs
+        id: run
+        continue-on-error: true
+        env: { JOBS: "${{ inputs.jobs }}", TRIGGER: "${{ github.event_name }}", PYTHONPATH: research }
+        run: |
+          set -o pipefail; read -ra J <<< "$JOBS"
+          for j in "${J[@]}"; do [[ "$j" =~ ^[a-z]+$ ]] || { echo "Unknown job name"; exit 2; }; done
+          if [ ${#J[@]} -gt 0 ]; then python3 -m naad scheduled --state ../state --trigger "$TRIGGER" --only "${J[@]}"; else python3 -m naad scheduled --state ../state --trigger "$TRIGGER"; fi | tee run.log
+      - name: Write the summary
+        if: always()
+        run: '{ echo "Finished $(date -u +%FT%TZ)"; echo; echo "```"; tail -c 60000 run.log; echo "```"; } >> "$GITHUB_STEP_SUMMARY"'
+      - name: Save state to its own branch
+        run: |
+          cd ../state; git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A; if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          # one commit, replaced each time, so the branch never grows
+          git commit -q -m "Research desk state [skip ci]"; T=$(git commit-tree "HEAD^{tree}" -m "Research desk state, $(date -u +%FT%TZ) [skip ci]")
+          git push -q --force origin "$T:refs/heads/research-data"
+      - if: steps.run.outcome == 'failure'
+        run: echo "At least one job failed. The last good data was kept, and the job will be tried again." && exit 1

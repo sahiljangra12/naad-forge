@@ -1,0 +1,31 @@
+---
+/** Thumbnails and series marks, each plotted from the equation it illustrates. */
+interface Props { kind: string; label?: string }
+const { kind, label } = Astro.props;
+const N = 160, W = 200, H = 100;
+const plot = (f: (x: number) => number, a = 0, b = 1, amp = 40, mid = 50) => "M" + Array.from({ length: N + 1 }, (_, i) => { const x = a + ((b - a) * i) / N; return `${((i / N) * W).toFixed(1)} ${(mid - amp * f(x)).toFixed(1)}`; }).join("L");
+const g = (x: number, m: number, s: number) => Math.exp(-0.5 * ((x - m) / s) ** 2), T = 2 * Math.PI;
+const K: Record<string, [string, boolean?][]> = {
+  horizon: [[plot((x) => 0.35 * Math.sin(7 * x) + 0.12 * Math.sin(31 * x) + 1.4 * x * x - 0.7, 0, 1), true], ["M0 88H200"]],
+  strings: [1, 2, 3].map((n) => [plot((x) => Math.sin(n * Math.PI * x), 0, 1, 11, n * 28 - 6), n === 1]),
+  steps: [[plot((x) => Math.floor(x * 6) / 3 - 0.85), true], [plot((x) => x * 2 - 1)]],
+  rays: [["M0 14L100 50L200 66", true], ["M0 50H200"], ["M100 4V96"]],
+  weave: [[plot((x) => (Math.sin(T * 5 * x) + Math.sin(T * 5.9 * x)) / 2), true]],
+  fan: [[plot((x) => (x < 0.4 ? 0.2 * Math.sin(18 * x) : 0.17 + 0.9 * Math.sqrt(x - 0.4)))], [plot((x) => (x < 0.4 ? 0.2 * Math.sin(18 * x) : 0.17 - 0.9 * Math.sqrt(x - 0.4)))], [plot((x) => 0.2 * Math.sin(18 * x) + 0.05 * Math.sin(60 * x)), true]],
+  twin: [[plot((x) => 0.6 * g(x, 0.28, 0.09) + g(x, 0.72, 0.09), 0, 1, 76, 90), true], ["M108 12V90"]],
+  lattice: [0, 1, 2, 3, 4].map((k) => [plot((x) => Math.sin(T * 2 * x) * Math.sin((k + 0.5) * 1.1), 0, 1, 12, 14 + k * 18), k === 2]),
+  beats: [[plot((x) => Math.sin(T * 12 * x) * Math.sin(T * x))], [plot((x) => Math.abs(Math.sin(T * x))), true]],
+  growth: [[plot((x) => 2 / (1 + Math.exp(-11 * (x - 0.5))) - 1), true], ["M0 10H200"]],
+  pulse: [[plot((x) => Math.exp(-3.5 * x) * Math.cos(T * 6 * x)), true], [plot((x) => Math.exp(-3.5 * x))], [plot((x) => -Math.exp(-3.5 * x))]],
+  bell: [[plot((x) => g(x, 0.5, 0.15), 0, 1, 76, 88), true], ["M0 88H200"]],
+  "central-limit-theorem": [[plot((x) => 0.55 * (g(x, 0.22, 0.07) + g(x, 0.78, 0.07)), 0, 1, 76, 90)], [plot((x) => g(x, 0.5, 0.1), 0, 1, 76, 90), true]],
+  "simpsons-paradox": [["M15 45L75 20"], ["M65 70L125 45"], ["M125 92L185 67"], ["M10 18L190 88", true]],
+  "regression-line": [["M8 80L192 24"], ["M8 62L192 50", true], ["M176 84a5 5 0 1 0 .1 0", true]],
+  "forecast-uncertainty": [["M0 72L14 64L28 70L42 56L56 60L70 46L84 50"], ["M84 50L200 4", true], ["M84 50L200 62", true], ["M84 50L200 32", true]],
+  "selection-bias": [["M30 6L194 92", true], ["M112 14a3 3 0 1 0 .1 0M140 34a3 3 0 1 0 .1 0M168 52a3 3 0 1 0 .1 0M150 18a3 3 0 1 0 .1 0", true], ["M30 60a3 3 0 1 0 .1 0M54 78a3 3 0 1 0 .1 0M78 58a3 3 0 1 0 .1 0M46 40a3 3 0 1 0 .1 0M96 84a3 3 0 1 0 .1 0"]],
+  "bayesian-updating": [[plot((x) => 0.5 * g(x, 0.18, 0.12), 0, 1, 76, 90)], [plot((x) => 0.72 * g(x, 0.45, 0.1), 0, 1, 76, 90)], [plot((x) => g(x, 0.76, 0.065), 0, 1, 76, 90), true]],
+  "three-ways-to-count-a-tonne": [["M10 90V14M22 90V58M34 90V70", true], ["M84 90V60M96 90V44M108 90V80"], ["M158 90V34M170 90V20M182 90V74"]],
+};
+const paths = K[kind] ?? K.strings;
+---
+<svg class="motif" viewBox={`0 0 ${W} ${H}`} preserveAspectRatio="none" role={label ? "img" : undefined} aria-label={label} aria-hidden={label ? undefined : "true"}>{paths.map(([d, hot]) => <path d={d} class={hot ? "hot" : undefined} />)}</svg>

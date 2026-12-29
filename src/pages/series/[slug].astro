@@ -1,0 +1,18 @@
+---
+import Base from "../../layouts/Base.astro";
+import Motif from "../../components/Motif.astro";
+import Rows from "../../components/Rows.astro";
+import { series, live, research, url } from "../../lib/content";
+export function getStaticPaths() { return series.map((s) => ({ params: { slug: s.slug }, props: { s } })); }
+const { s } = Astro.props, items = live.filter((p) => p.series === s.slug), path = `series/${s.slug}/`, rs = s.slug === "research-decoded" ? research : [];
+---
+<Base title={s.name} description={`${s.objective} ${s.intro}`} path={path} crumbs={[["Series", "series/"], [s.name, path]]}>
+  <header class="wrap sh"><div><h1>{s.name}</h1><p class="lede muted">{s.intro}</p></div><figure><Motif kind={s.motif} /><figcaption class="mono small muted">{s.equation}</figcaption></figure></header>
+  <div class="wrap section" style="padding-top:0"><h2 style="margin-bottom:1.5rem">Published</h2>
+    {items.length > 0 && <Rows items={items} />}
+    {rs.length > 0 && <ul class="rows">{rs.map((r) => <li class="row"><a href={url(`research/${r.slug}/`)}><Motif kind="rays" /><div><h3>{r.title}</h3><p>{r.summary}</p></div><p class="meta">{r.evidenceType}</p></a></li>)}</ul>}
+    {!items.length && !rs.length && <p class="empty">No episode has been finished yet. The format and evidence rules below are settled, and episodes will appear here once they pass our checks.</p>}
+  </div>
+  <div class="wrap section g" style="padding-top:0"><section><h2>How an episode runs</h2><ol>{s.structure.map((x) => <li>{x}</li>)}</ol></section><section><h2>Evidence rules</h2><p>{s.sourceRules}</p></section><section><h2>How it looks</h2><dl class="facts"><dt>Motion</dt><dd>{s.motion}</dd><dt>Thumbnail</dt><dd>{s.thumbnail}</dd><dt>Type</dt><dd>{s.typography}</dd></dl></section></div>
+</Base>
+<style>.sh { display: grid; grid-template-columns: 1.4fr 1fr; gap: var(--s4); align-items: end; padding-block: clamp(3rem, 6vw, 5.5rem) var(--s5); } .sh .lede { margin-top: 1.25rem; } .sh figure { margin: 0; } .sh :global(svg) { width: 100%; height: clamp(8rem, 16vw, 15rem); } figcaption { margin-top: 1rem; } .g { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--s4); } .g h2 { font-size: var(--t-h3); margin-bottom: .8rem; } ol { padding-left: 1.3rem; } @media (max-width: 60rem) { .sh, .g { grid-template-columns: 1fr; } }</style>

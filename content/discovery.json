@@ -1,0 +1,11 @@
+{
+  "queries": ["misinterpretation confidence intervals", "misleading graphs visualization", "selection bias machine learning evaluation", "forecast uncertainty communication", "large language model statistical reasoning", "Simpson's paradox"],
+  "perQuery": 8, "lookbackDays": 120, "maxItems": 300,
+  "sources": {
+    "crossref": { "enabled": true, "refreshHours": 20 },
+    "europepmc": { "enabled": true, "refreshHours": 20 },
+    "arxiv": { "enabled": true, "refreshHours": 20 },
+    "pubmed": { "enabled": true, "refreshHours": 20 },
+    "openalex": { "enabled": true, "refreshHours": 20 }
+  }
+}

@@ -1,0 +1,484 @@
+[
+ {
+  "id": "NF-0001",
+  "type": "short",
+  "slug": "the-average-wait",
+  "title": "The Wait That Almost Never Happens",
+  "dek": "On average, Old Faithful made visitors wait 71 minutes. Almost nobody waited 71 minutes.",
+  "series": "the-hidden-number",
+  "topics": [
+   "statistics",
+   "data-science"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "topicNo": 1,
+  "sources": [
+   "r-faithful",
+   "azzalini-1990"
+  ],
+  "accessibility": "Captions, transcript, visual descriptions, data table."
+ },
+ {
+  "id": "NF-0002",
+  "type": "short",
+  "slug": "confident-in-what",
+  "title": "Confident in What?",
+  "dek": "Researchers took a quiz on confidence intervals. Every statement was false, and they accepted more than half. Here is what the 95 percent describes.",
+  "series": "60-seconds-of-science",
+  "topics": [
+   "statistics",
+   "scientific-methodology"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "topicNo": 6,
+  "sources": [
+   "hoekstra-2014",
+   "greenland-2016",
+   "naadforge-sim"
+  ],
+  "accessibility": "Captions, transcript, visual descriptions, data table."
+ },
+ {
+  "id": "NF-0003",
+  "type": "short",
+  "slug": "one-record-three-stories",
+  "title": "One Record, Three Stories",
+  "dek": "NASA's temperature record, drawn three ways. No number changes. The story does.",
+  "series": "the-world-in-data",
+  "topics": [
+   "environment",
+   "data-science",
+   "statistics"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "topicNo": 7,
+  "sources": [
+   "gistemp-v4",
+   "lenssen-2019",
+   "nasa-pia18033"
+  ],
+  "accessibility": "Captions, transcript, visual descriptions, data table."
+ },
+ {
+  "id": "NF-0004",
+  "type": "original",
+  "slug": "three-ways-to-be-misled",
+  "title": "Three Ways to Be Misled",
+  "dek": "An average, an interval and a chart. Each one is correct. Each one can still fool you.",
+  "series": "the-hidden-number",
+  "topics": [
+   "statistics",
+   "data-science",
+   "scientific-methodology"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "parts": [
+   "the-average-wait",
+   "confident-in-what",
+   "one-record-three-stories"
+  ],
+  "sources": [
+   "r-faithful",
+   "azzalini-1990",
+   "hoekstra-2014",
+   "greenland-2016",
+   "naadforge-sim",
+   "gistemp-v4",
+   "lenssen-2019",
+   "nasa-pia18033"
+  ],
+  "accessibility": "Captions, transcript, visual descriptions."
+ },
+ {
+  "id": "NF-0005",
+  "type": "story",
+  "slug": "three-ways-to-count-a-tonne",
+  "title": "Three Ways to Count a Tonne",
+  "dek": "Who emits the most carbon dioxide? The same dataset gives three different answers, and all of them are true.",
+  "series": "one-dataset-one-discovery",
+  "topics": [
+   "environment",
+   "sustainability",
+   "economics",
+   "society"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "sources": [
+   "owid-co2"
+  ],
+  "accessibility": "Text alternative for every chart, full data table, keyboard controls."
+ },
+ {
+  "id": "NF-0006",
+  "type": "story",
+  "slug": "the-seed-came-up-99",
+  "title": "The Seed Came Up 99",
+  "dek": "We simulated 100 studies to show that 95 percent intervals work about 95 times in 100. We got 99. This is why we left it alone.",
+  "series": "inside-sahil-lab",
+  "topics": [
+   "scientific-methodology",
+   "statistics"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "sources": [
+   "naadforge-sim"
+  ],
+  "accessibility": "Text article with one described figure."
+ },
+ {
+  "id": "NF-0101",
+  "type": "visual",
+  "slug": "central-limit-theorem",
+  "title": "Explore the Central Limit Theorem",
+  "dek": "Average enough numbers from almost any shape and a bell appears. Watch it form, then find a case where it refuses.",
+  "series": "60-seconds-of-science",
+  "topics": [
+   "mathematics",
+   "statistics"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "sources": [],
+  "simulated": true,
+  "accessibility": "Keyboard controls, live text summary, data table."
+ },
+ {
+  "id": "NF-0102",
+  "type": "visual",
+  "slug": "simpsons-paradox",
+  "title": "Experience Simpson's Paradox",
+  "dek": "Berkeley's 1973 admissions figures point one way overall and the other way in most departments. Move the applicants and watch the gap flip.",
+  "series": "one-dataset-one-discovery",
+  "topics": [
+   "statistics",
+   "society"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "sources": [
+   "r-ucb",
+   "bickel-1975"
+  ],
+  "simulated": false,
+  "accessibility": "Keyboard controls, live text summary, data table."
+ },
+ {
+  "id": "NF-0103",
+  "type": "visual",
+  "slug": "regression-line",
+  "title": "Change a Regression Line",
+  "dek": "Add one point to a real record, drag it, and see how far a single observation can pull a line.",
+  "series": "the-hidden-number",
+  "topics": [
+   "statistics",
+   "data-science"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "sources": [
+   "r-faithful"
+  ],
+  "simulated": false,
+  "accessibility": "Keyboard controls, live text summary, data table."
+ },
+ {
+  "id": "NF-0104",
+  "type": "visual",
+  "slug": "forecast-uncertainty",
+  "title": "Understand Forecast Uncertainty",
+  "dek": "Pick a year, forecast NASA's temperature record from there, then reveal what happened.",
+  "series": "can-we-predict-it",
+  "topics": [
+   "statistics",
+   "environment"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "sources": [
+   "gistemp-v4",
+   "lenssen-2019"
+  ],
+  "simulated": false,
+  "accessibility": "Keyboard controls, live text summary, data table."
+ },
+ {
+  "id": "NF-0105",
+  "type": "visual",
+  "slug": "selection-bias",
+  "title": "Investigate Selection Bias",
+  "dek": "Two unrelated qualities become linked the moment you only look at the people who got in.",
+  "series": "science-or-hype",
+  "topics": [
+   "scientific-methodology",
+   "statistics"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "sources": [],
+  "simulated": true,
+  "accessibility": "Keyboard controls, live text summary, data table."
+ },
+ {
+  "id": "NF-0106",
+  "type": "visual",
+  "slug": "bayesian-updating",
+  "title": "Explore Bayesian Updating",
+  "dek": "An alarm goes off. How worried should you be? Count the cases and watch belief move.",
+  "series": "60-seconds-of-science",
+  "topics": [
+   "mathematics",
+   "statistics"
+  ],
+  "state": "Published",
+  "publishedAt": "2026-12-29",
+  "verifiedAt": "2026-12-29",
+  "versions": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "First publication."
+   }
+  ],
+  "corrections": [],
+  "withdrawn": false,
+  "review": {
+   "evidence": "automated",
+   "computation": "automated",
+   "human": null
+  },
+  "authorization": {
+   "by": "Sahil",
+   "basis": "Owner's project brief of 29 December 2026: produce, validate and deploy the launch collection once release gates pass.",
+   "scope": "Release authorization only. It is not a scientific review."
+  },
+  "sources": [],
+  "simulated": true,
+  "accessibility": "Keyboard controls, live text summary, data table."
+ }
+]

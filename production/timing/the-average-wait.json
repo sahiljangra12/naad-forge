@@ -1,0 +1,100 @@
+{
+ "slug": "the-average-wait",
+ "duration": 52.806,
+ "body": 49.206,
+ "scenes": [
+  {
+   "id": "eruption",
+   "start": 0.0,
+   "end": 10.294
+  },
+  {
+   "id": "grains",
+   "start": 10.294,
+   "end": 17.364
+  },
+  {
+   "id": "valley",
+   "start": 17.364,
+   "end": 31.869
+  },
+  {
+   "id": "rhythm",
+   "start": 31.869,
+   "end": 40.499
+  },
+  {
+   "id": "takeaway",
+   "start": 40.499,
+   "end": 49.206
+  }
+ ],
+ "lines": [
+  {
+   "id": "a1",
+   "scene": "eruption",
+   "start": 1.1,
+   "end": 3.619
+  },
+  {
+   "id": "a2",
+   "scene": "eruption",
+   "start": 4.039,
+   "end": 9.869
+  },
+  {
+   "id": "b1",
+   "scene": "grains",
+   "start": 10.719,
+   "end": 12.429
+  },
+  {
+   "id": "b2",
+   "scene": "grains",
+   "start": 12.849,
+   "end": 16.939
+  },
+  {
+   "id": "c1",
+   "scene": "valley",
+   "start": 17.789,
+   "end": 21.948
+  },
+  {
+   "id": "c2",
+   "scene": "valley",
+   "start": 22.368,
+   "end": 24.652
+  },
+  {
+   "id": "c3",
+   "scene": "valley",
+   "start": 25.072,
+   "end": 31.444
+  },
+  {
+   "id": "d1",
+   "scene": "rhythm",
+   "start": 32.294,
+   "end": 34.2
+  },
+  {
+   "id": "d2",
+   "scene": "rhythm",
+   "start": 34.62,
+   "end": 40.074
+  },
+  {
+   "id": "e1",
+   "scene": "takeaway",
+   "start": 40.924,
+   "end": 44.259
+  },
+  {
+   "id": "e2",
+   "scene": "takeaway",
+   "start": 44.679,
+   "end": 48.306
+  }
+ ]
+}

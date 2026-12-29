@@ -1,0 +1,65 @@
+---
+import "../styles/global.css";
+import "../styles/demo.css";
+import archivo from "@fontsource-variable/archivo/files/archivo-latin-standard-normal.woff2?url";
+import { url, abs } from "../lib/content";
+interface Props { title: string; description: string; path?: string; image?: string; paper?: boolean; over?: boolean; type?: string; schema?: object[]; noindex?: boolean; crumbs?: [string, string][] }
+const { title, description, path = "", image = "brand/og-default.png", paper = false, over = false, type = "website", schema = [], noindex = false, crumbs } = Astro.props;
+const nav = [["Originals", "originals/"], ["Shorts", "shorts/"], ["Visuals", "visuals/"], ["Stories", "stories/"], ["Research", "research/"], ["Series", "series/"], ["Archive", "archive/"], ["About", "about/"]];
+const full = path === "" ? "NaadForge: scientific films and visual stories" : `${title} | NaadForge`;
+const graph = [...schema];
+if (crumbs) graph.push({ "@type": "BreadcrumbList", itemListElement: [["Home", ""], ...crumbs].map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: abs(p) })) });
+const csp = "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; media-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'";
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Content-Security-Policy" content={csp} />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={abs(path)} />}
+    <meta property="og:site_name" content="NaadForge" /><meta property="og:type" content={type} /><meta property="og:title" content={title} /><meta property="og:description" content={description} />
+    <meta property="og:url" content={abs(path)} /><meta property="og:image" content={abs(image)} /><meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content={paper ? "#f4f1ea" : "#080808"} />
+    <link rel="icon" href={url("favicon.svg")} type="image/svg+xml" /><link rel="icon" href={url("favicon-32.png")} sizes="32x32" type="image/png" /><link rel="apple-touch-icon" href={url("apple-touch-icon.png")} />
+    <link rel="alternate" type="application/rss+xml" title="NaadForge" href={url("feed.xml")} /><link rel="alternate" type="application/atom+xml" title="NaadForge" href={url("atom.xml")} />
+    <link rel="preload" href={archivo} as="font" type="font/woff2" crossorigin />
+    <slot name="head" />
+    {graph.length > 0 && <script is:inline type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c")} />}
+  </head>
+  <body class={paper ? "paper" : undefined}>
+    <a class="skip" href="#main">Skip to content</a>
+    <header class:list={["top", { over }]}>
+      <div class="wrap">
+        <a class="brand" href={url()} aria-label="NaadForge home"><img src={url(`brand/logo-horizontal-${paper ? "on-light" : "on-dark"}.svg`)} alt="" width="190" height="37" /></a>
+        <button class="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+        <nav class="nav" id="nav" aria-label="Main"><ul>{nav.map(([n, p]) => <li><a href={url(p)} aria-current={path.startsWith(p) ? "page" : undefined}>{n}</a></li>)}</ul></nav>
+      </div>
+    </header>
+    <main id="main" tabindex="-1">
+      {crumbs && crumbs.length > 1 && <nav class="crumbs wrap" aria-label="Breadcrumb" style="padding-top:1.75rem;margin-bottom:-1.5rem"><ol><li><a href={url()}>Home</a></li>{crumbs.map(([n, p], i) => <li>{i === crumbs.length - 1 ? <span aria-current="page">{n}</span> : <a href={url(p)}>{n}</a>}</li>)}</ol></nav>}
+      <slot />
+    </main>
+    <footer class="foot">
+      <div class="wrap">
+        <div class="cols">
+          <div><img src={url("brand/logo-primary-on-dark.svg")} alt="NaadForge. Engineering the art of storytelling." width="260" height="60" loading="lazy" /><p class="muted">A Sahil Lab Company</p></div>
+          <div><h2 style="font-size:1rem">Watch and read</h2><ul>{[["Originals", "originals/"], ["Shorts", "shorts/"], ["Visuals", "visuals/"], ["Stories", "stories/"], ["Conversations", "conversations/"], ["Dispatch", "dispatch/"]].map(([n, p]) => <li><a href={url(p)}>{n}</a></li>)}</ul></div>
+          <div><h2 style="font-size:1rem">Check our work</h2><ul>{[["Methodology", "methodology/"], ["Sources", "sources/"], ["Corrections", "corrections/"], ["Research", "research/"]].map(([n, p]) => <li><a href={url(p)}>{n}</a></li>)}</ul></div>
+          <div><h2 style="font-size:1rem">NaadForge</h2><ul>{[["About", "about/"], ["Contact", "contact/"], ["Accessibility", "accessibility/"], ["Privacy", "privacy/"], ["RSS feed", "feed.xml"]].map(([n, p]) => <li><a href={url(p)}>{n}</a></li>)}</ul></div>
+        </div>
+        <p class="legal">Films, words, charts and scores by NaadForge are free to reuse with credit under CC BY 4.0. The NaadForge name and logo are not included. NaadForge is not affiliated with NASA or any other source it cites.</p>
+      </div>
+    </footer>
+    <script>
+      document.documentElement.classList.add("js");
+      const b = document.querySelector<HTMLButtonElement>(".menu"), n = document.querySelector(".nav");
+      const set = (o: boolean) => { n?.classList.toggle("open", o); b?.setAttribute("aria-expanded", String(o)); };
+      b?.addEventListener("click", () => set(b.getAttribute("aria-expanded") !== "true"));
+      document.addEventListener("keydown", (e) => { if (e.key === "Escape" && b?.getAttribute("aria-expanded") === "true") { set(false); b.focus(); } });
+    </script>
+  </body>
+</html>

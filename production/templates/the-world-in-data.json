@@ -1,0 +1,114 @@
+{
+ "series": "the-world-in-data",
+ "title": "",
+ "question": "",
+ "format": "60 seconds",
+ "language": "en",
+ "scenes": [
+  {
+   "id": "scene-1",
+   "title": "One record, shown whole",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "The data stays still; the frame moves.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "a1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-2",
+   "title": "What it measures and leaves out",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "The data stays still; the frame moves.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "b1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-3",
+   "title": "The change that matters",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "The data stays still; the frame moves.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "c1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-4",
+   "title": "How sure we are",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "The data stays still; the frame moves.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "d1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-5",
+   "title": "What to take away",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "The data stays still; the frame moves.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "e1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  }
+ ]
+}

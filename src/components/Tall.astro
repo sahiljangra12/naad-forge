@@ -1,0 +1,6 @@
+---
+import { url, link, media, mmss, type Production } from "../lib/content";
+interface Props { p: Production }
+const { p } = Astro.props, m = media[p.slug];
+---
+<article class="tall"><a href={url(link(p))}><img src={url(m.posters.vertical!)} alt="" width="1080" height="1920" loading="lazy" decoding="async" /><h3>{p.title}</h3><p>{mmss(m.duration)}. {p.dek}</p></a></article>

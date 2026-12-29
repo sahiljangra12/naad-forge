@@ -1,0 +1,162 @@
+{
+ "id": "NF-0003",
+ "slug": "one-record-three-stories",
+ "title": "One Record, Three Stories",
+ "voice": "af_heart",
+ "speed": 0.96,
+ "seed": 146,
+ "scenes": [
+  {
+   "id": "earth",
+   "title": "A planet and a line",
+   "visual": "NASA's composite view of Earth. A line of light traces the temperature record beneath it.",
+   "camera": "Slow drift",
+   "animation": "The line draws from 1880 to 2025",
+   "transition": "Earth falls away behind the line",
+   "audio": "The record as rising and falling tones",
+   "accessibility": "The Earth image is described and credited on the page.",
+   "assets": [
+    "AST-0003"
+   ],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "a1",
+     "text": "This is NASA's record of global temperature. One hundred and forty-six years, one line.",
+     "caption": "This is NASA's record of global temperature. 146 years, one line.",
+     "claims": [
+      "NF-0003-C1"
+     ]
+    },
+    {
+     "id": "a2",
+     "text": "Watch it tell you three different stories.",
+     "caption": "Watch it tell you three different stories.",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "stretch",
+   "title": "Story one",
+   "visual": "The axis stretches to plus and minus ten degrees and the line goes flat.",
+   "camera": "Locked off",
+   "animation": "Axis labels slide; the data values never change",
+   "transition": "The frame moves, the data does not",
+   "audio": "The melody collapses to a single tone",
+   "accessibility": "Axis limits are shown throughout.",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "b1",
+     "text": "Story one. Stretch the axis to plus and minus ten degrees, and it looks as if nothing happened.",
+     "caption": "Story one. Stretch the axis to plus and minus ten degrees, and it looks as if nothing happened.",
+     "claims": [
+      "NF-0003-C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crop",
+   "title": "Story two",
+   "visual": "The frame closes on 2016 to 2022 and a falling trend line appears.",
+   "camera": "Push in on seven points",
+   "animation": "Years outside the frame slide away",
+   "transition": "The frame moves, the data does not",
+   "audio": "Seven descending notes",
+   "accessibility": "The seven years are labelled.",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "c1",
+     "text": "Story two. Keep only twenty sixteen to twenty twenty-two, and the trend points down.",
+     "caption": "Story two. Keep only 2016 to 2022, and the trend points down.",
+     "claims": [
+      "NF-0003-C3"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "frame",
+   "title": "Only the frame",
+   "visual": "The frame itself glows. Seven points sit inside it, the rest wait outside.",
+   "camera": "Pull back",
+   "animation": "The hidden years return at the edges",
+   "transition": "The frame opens",
+   "audio": "Silence, then the full chord",
+   "accessibility": "The point is spoken.",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "d1",
+     "text": "Not one number was changed. Only the frame around them.",
+     "caption": "Not one number was changed. Only the frame around them.",
+     "claims": [
+      "NF-0003-C2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "whole",
+   "title": "The whole record",
+   "visual": "All 146 years on an axis that fits, with NASA's uncertainty range and the 1975 to 2025 trend.",
+   "camera": "Locked off",
+   "animation": "Trend line draws; the seven-year uncertainty fan opens and closes",
+   "transition": "Continuous",
+   "audio": "The full melody",
+   "accessibility": "Trend values are shown as text.",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": "Trends: ordinary least squares on annual means.",
+   "lines": [
+    {
+     "id": "e1",
+     "text": "Now the whole record, on an axis that fits it. Since nineteen seventy-five, the trend is about two tenths of a degree Celsius per decade.",
+     "caption": "Now the whole record, on an axis that fits it. Since 1975, the trend is about 0.2 °C per decade.",
+     "claims": [
+      "NF-0003-C4"
+     ]
+    },
+    {
+     "id": "e2",
+     "text": "And that seven-year dip? Its uncertainty runs from falling to rising. Too wide to call a direction.",
+     "caption": "And that seven-year dip? Its uncertainty runs from falling to rising. Too wide to call a direction.",
+     "claims": [
+      "NF-0003-C5"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "takeaway",
+   "title": "Three checks",
+   "visual": "Three marks light up on the chart: the axis end, the missing years, the source.",
+   "camera": "Slow pull back",
+   "animation": "Each mark lights as it is named",
+   "transition": "Fade to end card",
+   "audio": "Three notes, one per check",
+   "accessibility": "The three checks are spoken and shown.",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "f1",
+     "text": "So when a graph surprises you, check where the axis ends, which years are missing, and where the data came from.",
+     "caption": "So when a graph surprises you, check where the axis ends, which years are missing, and where the data came from.",
+     "claims": []
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,15 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import { url, REPO } from "../../lib/content";
+import issues from "../../../content/dispatch/issues.json";
+---
+<Base title="Naad Dispatch" description="A weekly letter on one discovery, one chart and one limitation. Follow by RSS or Atom." path="dispatch/" paper>
+  <Phead title="Naad Dispatch" lede="A short weekly letter: one discovery, one chart, one idea and one limitation." />
+  <div class="wrap section" style="padding-top:0">
+
+    <div class="prose"><h2 style="margin-top:0">Issues</h2>{issues.length ? <ul>{issues.map((i: any) => <li>{i.title}</li>)}</ul> : <p class="empty">The first issue is still being edited. Issues appear here once an editor approves them.</p>}
+      <h2>How to follow</h2><p>We do not have a mailing list, so there is no sign-up box to fill in. A feed reader will bring you everything new.</p><div class="btns"><a class="btn" href={url("feed.xml")}>RSS feed</a><a class="btn quiet" href={url("atom.xml")}>Atom feed</a></div>
+      <h2>What is in an issue</h2><ul><li>A research discovery, with how sure we are</li><li>One chart worth your time</li><li>One idea explained</li><li>One limitation people tend to miss</li><li>New films and stories</li><li>Something to read</li></ul></div>
+  </div>
+</Base>

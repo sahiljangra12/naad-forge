@@ -1,0 +1,12 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import { ofType, media, url, link, spoken, day, claimsFor } from "../../lib/content";
+---
+<Base title="Originals" description="Longer NaadForge films, with chapters, transcripts and evidence for every claim." path="originals/">
+  <Phead title="Original films" lede="Longer work, built from research we can show you." />
+  <div class="wrap section stack-l" style="padding-top:0">
+    {ofType("original").map((p) => { const m = media[p.slug]; return <article class="wide"><a href={url(link(p))} tabindex="-1" aria-hidden="true"><img src={url(m.posters.landscape)} alt="" width="1600" height="900" /></a><div class="stack"><h2 style="font:400 clamp(2.4rem,1.5rem + 3vw,4.4rem)/1 var(--serif)"><a href={url(link(p))} style="text-decoration:none">{p.title}</a></h2><p class="lede">{p.dek}</p><p class="muted">{spoken(m.duration)}. {day(p.publishedAt)}. {claimsFor(p).length} checked claims.</p><a class="btn" href={url(link(p))}>Watch the film</a></div></article>; })}
+    <div class="empty"><h2 style="font-size:var(--t-h3)">In research</h2><p style="margin-top:.6rem">Longer documentaries on forecasting, global statistics, machine learning and misleading data are being researched. They will appear here when they are finished and checked, not before.</p></div>
+  </div>
+</Base>

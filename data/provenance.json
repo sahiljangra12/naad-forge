@@ -1,0 +1,57 @@
+{
+  "faithful": {
+    "file": "data/raw/faithful.csv",
+    "title": "Old Faithful Geyser Data (R dataset 'faithful')",
+    "creator": "W. Härdle (1991); see also A. Azzalini and A. W. Bowman (1990)",
+    "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/faithful.csv",
+    "landing": "https://vincentarelbundock.github.io/Rdatasets/doc/datasets/faithful.html",
+    "reference": "azzalini-1990",
+    "license": "Distributed with R and Rdatasets. Rdatasets states it found no definitive licence for the rows and understands them to be free to redistribute.",
+    "retrieved": "2026-12-29",
+    "limitations": ["272 eruptions from one historical record; the geyser's typical interval has not been constant since.", "Eruption durations are rounded, with multiples of five seconds over-represented.", "Azzalini and Bowman (1990) used a more complete version of the record."]
+  },
+  "ucb": {
+    "file": "data/raw/ucb-admissions.csv",
+    "title": "Student Admissions at UC Berkeley, fall 1973, six largest departments (R dataset 'UCBAdmissions')",
+    "creator": "P. J. Bickel, E. A. Hammel and J. W. O'Connell (1975)",
+    "url": "https://raw.githubusercontent.com/vincentarelbundock/Rdatasets/master/csv/datasets/UCBAdmissions.csv",
+    "landing": "https://vincentarelbundock.github.io/Rdatasets/doc/datasets/UCBAdmissions.html",
+    "reference": "bickel-1975",
+    "license": "Distributed with R and Rdatasets. Rdatasets states it found no definitive licence for the rows and understands them to be free to redistribute.",
+    "retrieved": "2026-12-29",
+    "limitations": ["Six departments only, one year, recorded in two gender categories.", "Admission counts alone cannot show why applicants chose departments, or rule bias in or out."]
+  },
+  "gistemp": {
+    "file": "data/raw/gistemp-v4-global.csv",
+    "title": "GISS Surface Temperature Analysis (GISTEMP v4), global land-ocean temperature index",
+    "creator": "NASA Goddard Institute for Space Studies",
+    "url": "https://data.giss.nasa.gov/gistemp/tabledata_v4/GLB.Ts+dSST.csv",
+    "landing": "https://data.giss.nasa.gov/gistemp/",
+    "reference": "lenssen-2019",
+    "license": "U.S. government work; NASA asks to be cited with the date of access.",
+    "retrieved": "2026-12-29",
+    "limitations": ["Anomalies relative to the 1951-1980 mean, not absolute temperatures.", "Values are revised monthly as station reports arrive, so later downloads can differ slightly.", "NASA's published 95% uncertainty is about 0.05 °C for recent annual means and about 0.15 °C near 1880."]
+  },
+  "owid-co2": {
+    "file": "data/raw/owid-co2-subset.csv",
+    "title": "Data on CO₂ and greenhouse gas emissions (countries and World, 1950-2025, six columns)",
+    "creator": "Our World in Data, from the Global Carbon Budget (2026) and population data",
+    "url": "https://raw.githubusercontent.com/owid/co2-data/master/owid-co2-data.csv",
+    "landing": "https://github.com/owid/co2-data",
+    "reference": "owid-co2",
+    "license": "CC BY 4.0 for Our World in Data's work; original providers' terms apply to third-party data.",
+    "retrieved": "2026-12-29",
+    "limitations": ["Territorial emissions from fossil fuels and industry; land-use change is excluded.", "Emissions are counted where goods are made, not where they are used.", "The latest year is an early estimate and is usually revised.", "The GitHub repository was archived on 2026-12-15; Our World in Data now publishes the dataset on its own site."]
+  },
+  "ci-simulation": {
+    "file": "data/derived/ci-simulation.json",
+    "title": "NaadForge confidence interval simulation",
+    "creator": "NaadForge",
+    "url": "https://github.com/sahiljangra12/naad-forge/blob/main/research/naad/build_data.py",
+    "landing": "https://github.com/sahiljangra12/naad-forge/blob/main/research/naad/build_data.py",
+    "reference": null,
+    "license": "CC BY 4.0",
+    "retrieved": "2026-12-29",
+    "limitations": ["Simulated, not observed.", "Samples are independent draws from a normal population, so the interval's assumptions hold by construction. Real studies rarely offer that guarantee."]
+  }
+}
