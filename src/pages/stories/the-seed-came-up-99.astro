@@ -6,7 +6,7 @@ import { all, abs, url, link, claimsFor, day, REPO } from "../../lib/content";
 import sim from "../../../data/derived/ci-simulation.json";
 const p = all.find((x) => x.slug === "the-seed-came-up-99")!, iv = sim.intervals as number[][], X = (m: number) => 500 + (m - sim.mu) * 62;
 ---
-<Base title={p.title} description={p.dek} path={link(p)} paper type="article" schema={[{ "@type": "Article", headline: p.title, description: p.dek, datePublished: p.publishedAt, author: { "@type": "Organization", name: "NaadForge" }, publisher: { "@type": "Organization", name: "NaadForge" }, mainEntityOfPage: abs(link(p)) }]} crumbs={[["Stories", "stories/"], [p.title, link(p)]]}>
+<Base title={p.title} description={p.dek} path={link(p)} type="article" schema={[{ "@type": "Article", headline: p.title, description: p.dek, datePublished: p.publishedAt, author: { "@type": "Organization", name: "NaadForge" }, publisher: { "@type": "Organization", name: "NaadForge" }, mainEntityOfPage: abs(link(p)) }]} crumbs={[["Stories", "stories/"], [p.title, link(p)]]}>
   <article class="wrap" style="padding-block:clamp(3rem,7vw,6rem) var(--s5)">
     <h1 style="font:400 clamp(3rem,1.8rem + 5.4vw,6.6rem)/.98 var(--serif);letter-spacing:-.02em;max-width:12ch">{p.title}</h1><p class="lede" style="margin-top:1.25rem">{p.dek}</p><p class="muted small" style="margin-top:1rem">NaadForge, {day(p.publishedAt)}</p>
     <div class="essay prose" style="margin-top:var(--s4)">
@@ -14,7 +14,7 @@ const p = all.find((x) => x.slug === "the-seed-came-up-99")!, iv = sim.intervals
       <p>So we wrote a simulation of 100 studies. A simulation needs a seed, a number that starts its random generator. We typed 2026, for the year, and wrote it into the code before we ran anything.</p>
       <p>It came back with 99.</p>
     </div>
-    <figure style="margin:var(--s4) 0"><svg viewBox="0 0 1000 420" role="img" aria-label="One hundred horizontal intervals around a vertical line marking the true value. Ninety-nine cross the line. One, in orange, stops short of it."><line x1="500" x2="500" y1="0" y2="420" stroke="#6f6a60" stroke-width="1.5" />{iv.map(([, lo, hi], i) => { const ok = lo <= sim.mu && sim.mu <= hi; return <line x1={X(lo)} x2={X(hi)} y1={8 + i * 4.08} y2={8 + i * 4.08} stroke={ok ? "#12110f" : "#b93605"} stroke-width={ok ? 1.4 : 4} />; })}</svg><figcaption class="small muted" style="margin-top:.8rem">Simulated. Each line is one study's interval; the vertical line is the true value. One study, in orange, misses.</figcaption></figure>
+    <figure style="margin:var(--s4) 0"><svg viewBox="0 0 1000 420" role="img" aria-label="One hundred horizontal intervals around a vertical line marking the true value. Ninety-nine cross the line. One, in orange, stops short of it."><line x1="500" x2="500" y1="0" y2="420" stroke="var(--viz-grey)" stroke-width="1.5" />{iv.map(([, lo, hi], i) => { const ok = lo <= sim.mu && sim.mu <= hi; return <line x1={X(lo)} x2={X(hi)} y1={8 + i * 4.08} y2={8 + i * 4.08} stroke={ok ? "var(--viz-ink)" : "var(--viz-hot)"} stroke-width={ok ? 1.4 : 4} />; })}</svg><figcaption class="small muted" style="margin-top:.8rem">Simulated. Each line is one study's interval; the vertical line is the true value. One study, in orange, misses.</figcaption></figure>
     <div class="essay prose">
       <h2>The easy fix</h2>
       <p>Changing 2026 to 2028 would have taken a second. Some seed gives exactly 95, and the film would have looked tidier. Nobody would have known.</p>

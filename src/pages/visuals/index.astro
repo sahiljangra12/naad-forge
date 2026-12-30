@@ -4,7 +4,7 @@ import Phead from "../../components/Phead.astro";
 import Rows from "../../components/Rows.astro";
 import { ofType } from "../../lib/content";
 ---
-<Base title="Interactive visuals" description="Six interactive demonstrations of statistical ideas, with real data where it exists and clear labels where it is simulated." path="visuals/" paper>
+<Base title="Interactive visuals" description="Six interactive demonstrations of statistical ideas, with real data where it exists and clear labels where it is simulated." path="visuals/">
   <Phead title="Move it and see" lede="Six ideas that are easier to feel than to read about. Each one says whether its data are real or simulated." />
   <div class="wrap section" style="padding-top:0"><h2 class="vh">All interactive visuals</h2><Rows items={ofType("visual")} /></div>
 </Base>

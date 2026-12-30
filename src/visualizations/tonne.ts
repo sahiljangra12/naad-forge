@@ -12,7 +12,7 @@ export const MEASURE: Record<M, { title: string; unit: string; bins: number[]; f
   pc: { title: "Per person", unit: "tonnes per person", bins: [1, 2.5, 5, 10, 20], f: (v) => v.toFixed(1), label: String },
   cum: { title: "Added up since 1750", unit: "billion tonnes", bins: [0.5, 2, 10, 50, 200], f: (v) => (v / 1000).toFixed(1), label: String },
 };
-const RAMP = ["#efe3d3", "#f3c9a4", "#ee9f6b", "#dd6b33", "#b93605", "#6f1d00"];
+const RAMP = ["var(--r0)", "var(--r1)", "var(--r2)", "var(--r3)", "var(--r4)", "var(--r5)"];
 const scaled = (m: M, v: number) => (m === "cum" ? v / 1000 : v);
 const color = (m: M, v: number) => RAMP[MEASURE[m].bins.filter((b) => scaled(m, v) >= b).length];
 
@@ -22,14 +22,14 @@ async function start(root: HTMLElement) {
   try { const r = await fetch(root.dataset.src!); if (!r.ok) throw new Error(String(r.status)); d = await r.json(); } catch { root.querySelector<HTMLElement>("[data-err]")!.hidden = false; return; }
   const by = new Map(d.countries.map((c) => [c.iso, c])), last = d.years.length - 1, geo: any = feature(topo as any, (topo as any).objects.countries);
   const proj = geoEqualEarth().fitSize([900, 438], { type: "Sphere" } as any), path = geoPath(proj);
-  map.innerHTML = geo.features.map((f: any) => { const i = (iso as Record<string, string>)[f.id]; return `<path d="${path(f)}" data-iso="${i ?? ""}" stroke="#f4f1ea" stroke-width=".6"/>`; }).join("");
+  map.innerHTML = geo.features.map((f: any) => { const i = (iso as Record<string, string>)[f.id]; return `<path d="${path(f)}" data-iso="${i ?? ""}" stroke="var(--ground)" stroke-width=".6"/>`; }).join("");
   const ranked = (m: M) => d.countries.filter((c) => c[m][last] !== null).sort((a, b) => b[m][last]! - a[m][last]!);
   let cur: M = "co2";
   const show = (m: M) => {
     cur = m; const R = ranked(m), M_ = MEASURE[m]; head.textContent = `${M_.title}, ${d.latest} (${M_.unit})`;
-    map.querySelectorAll<SVGPathElement>("path").forEach((p) => { const c = by.get(p.dataset.iso!), v = c?.[m][last]; p.setAttribute("fill", v == null ? "#d8d2c5" : color(m, v)); });
+    map.querySelectorAll<SVGPathElement>("path").forEach((p) => { const c = by.get(p.dataset.iso!), v = c?.[m][last]; p.setAttribute("fill", v == null ? "var(--viz-soft)" : color(m, v)); });
     map.setAttribute("aria-label", `World map shaded by ${M_.title.toLowerCase()}. Highest: ${R.slice(0, 3).map((c) => c.name).join(", ")}.`);
-    leg.innerHTML = RAMP.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? `under ${M_.label(M_.bins[0])}` : i === 5 ? `${M_.label(M_.bins[4])} or more` : `${M_.label(M_.bins[i - 1])} to ${M_.label(M_.bins[i])}`}</span>`).join("") + `<span><i style="background:#d8d2c5"></i>no data</span>`;
+    leg.innerHTML = RAMP.map((c, i) => `<span><i style="background:${c}"></i>${i === 0 ? `under ${M_.label(M_.bins[0])}` : i === 5 ? `${M_.label(M_.bins[4])} or more` : `${M_.label(M_.bins[i - 1])} to ${M_.label(M_.bins[i])}`}</span>`).join("") + `<span><i style="background:var(--viz-soft)"></i>no data</span>`;
     const watch = ["CHN", "USA", "IND", "QAT"], picks = [...R.slice(0, 5), ...R.filter((c, i) => i >= 5 && watch.includes(c.iso))], mx = R[0][m][last]!;
     list.innerHTML = picks.map((c) => `<li${watch.includes(c.iso) ? ' class="w"' : ""}><span class="mono">${R.indexOf(c) + 1}</span><b>${esc(c.name)}</b><span class="mono v">${M_.f(c[m][last]!)}</span><i style="width:${((c[m][last]! / mx) * 100).toFixed(1)}%"></i></li>`).join("");
     root.querySelectorAll<HTMLButtonElement>("[data-m]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.m === m)));

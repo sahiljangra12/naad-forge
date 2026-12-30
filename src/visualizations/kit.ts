@@ -7,7 +7,7 @@ export type Ctl =
 export type State = Record<string, any>;
 export type Out = { summary: string; head?: string[]; rows?: (string | number)[][]; caption?: string };
 export type Ui = { svg: SVGSVGElement; W: number; H: number; root: HTMLElement; redraw: () => void; set: (k: string, v: any) => void };
-export const INK = "#12110f", EMBER = "#b93605", GREY = "#6f6a60", SOFT = "#cbc4b5", PALE = "#e9e4d9";
+export const INK = "var(--viz-ink)", EMBER = "var(--viz-hot)", GREY = "var(--viz-grey)", SOFT = "var(--viz-soft)", PALE = "var(--viz-pale)", MUTE = "var(--viz-mute)";
 export const esc = (s: unknown) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!);
 export const n1 = (v: number) => (Number.isFinite(v) ? v.toFixed(1) : "0");
 export const pct = (v: number, d = 0) => (v * 100).toFixed(d) + "%";
@@ -17,10 +17,10 @@ export const ln = (x1: number, y1: number, x2: number, y2: number, c = INK, w = 
 export const poly = (p: [number, number][], c = INK, w = 2, fill = "none", o = 1) => `<path d="M${p.map(([x, y]) => `${n1(x)} ${n1(y)}`).join("L")}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" opacity="${o}"/>`;
 export const dot = (x: number, y: number, r: number, c = INK, o = 1) => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${r}" fill="${c}" opacity="${o}"/>`;
 export function xAxis(s: ReturnType<typeof scaleLinear<number, number>>, y: number, label: string, ticks = 6, fmt: (v: number) => string = String) {
-  const [a, b] = s.range(); return ln(a, y, b, y, GREY) + s.ticks(ticks).map((t) => ln(s(t), y, s(t), y + 6, GREY) + txt(s(t), y + 23, fmt(t), { a: "middle", c: "#57534b", size: 13, mono: true })).join("") + txt((a + b) / 2, y + 46, label, { a: "middle", c: "#57534b", size: 14 });
+  const [a, b] = s.range(); return ln(a, y, b, y, GREY) + s.ticks(ticks).map((t) => ln(s(t), y, s(t), y + 6, GREY) + txt(s(t), y + 23, fmt(t), { a: "middle", c: MUTE, size: 13, mono: true })).join("") + txt((a + b) / 2, y + 46, label, { a: "middle", c: MUTE, size: 14 });
 }
 export function yAxis(s: ReturnType<typeof scaleLinear<number, number>>, x0: number, x1: number, label: string, ticks = 5, fmt: (v: number) => string = String) {
-  return s.ticks(ticks).map((t) => ln(x0, s(t), x1, s(t), SOFT) + txt(x0 - 8, s(t) + 4, fmt(t), { a: "end", c: "#57534b", size: 13, mono: true })).join("") + txt(x0, Math.min(...s.range()) - 14, label, { c: "#57534b", size: 14 });
+  return s.ticks(ticks).map((t) => ln(x0, s(t), x1, s(t), SOFT) + txt(x0 - 8, s(t) + 4, fmt(t), { a: "end", c: MUTE, size: 13, mono: true })).join("") + txt(x0, Math.min(...s.range()) - 14, label, { c: MUTE, size: 14 });
 }
 export { scaleLinear };
 

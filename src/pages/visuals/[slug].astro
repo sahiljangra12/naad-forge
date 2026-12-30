@@ -7,7 +7,7 @@ import V from "../../../content/visuals.json";
 export function getStaticPaths() { return all.filter((p) => p.type === "visual").map((p) => ({ params: { slug: p.slug }, props: { p } })); }
 const { p } = Astro.props as { p: Production }, v = (V as any)[p.slug], claims = claimsFor(p);
 ---
-<Base title={p.title} description={p.dek} path={link(p)} paper type="article" schema={[{ "@type": "LearningResource", name: p.title, description: p.dek, url: abs(link(p)), datePublished: p.publishedAt, learningResourceType: "Interactive demonstration", inLanguage: "en", publisher: { "@type": "Organization", name: "NaadForge" } }]} crumbs={[["Visuals", "visuals/"], [p.title, link(p)]]}>
+<Base title={p.title} description={p.dek} path={link(p)} type="article" schema={[{ "@type": "LearningResource", name: p.title, description: p.dek, url: abs(link(p)), datePublished: p.publishedAt, learningResourceType: "Interactive demonstration", inLanguage: "en", publisher: { "@type": "Organization", name: "NaadForge" } }]} crumbs={[["Visuals", "visuals/"], [p.title, link(p)]]}>
   <div class="wrap">
     <header style="padding-block:clamp(2.5rem,5vw,4.5rem) var(--s3)"><h1 style="max-width:20ch;font-size:clamp(2rem,1.3rem + 3vw,4rem)">{p.title}</h1><p class="lede muted" style="margin-top:1rem;max-width:56ch">{p.dek}</p><p style="margin-top:1rem;font-weight:600">{p.simulated ? "Simulated data" : "Real data"}</p></header>
     <div data-demo={p.slug} id="d" class="demo" style="min-height:46rem"><noscript><p class="empty">This demonstration needs JavaScript. The explanation below covers the same idea.</p></noscript></div>

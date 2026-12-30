@@ -6,8 +6,8 @@ import mona from "../family/fonts/mona-latin.woff2?url";
 import Header from "../family/Header.astro";
 import Footer from "../family/Footer.astro";
 import { url, abs } from "../lib/content";
-interface Props { title: string; description: string; path?: string; image?: string; paper?: boolean; over?: boolean; type?: string; schema?: object[]; noindex?: boolean; crumbs?: [string, string][] }
-const { title, description, path = "", image = "brand/og-default.png", paper = false, over = false, type = "website", schema = [], noindex = false, crumbs } = Astro.props;
+interface Props { title: string; description: string; path?: string; image?: string; over?: boolean; type?: string; schema?: object[]; noindex?: boolean; crumbs?: [string, string][] }
+const { title, description, path = "", image = "brand/og-default.png", over = false, type = "website", schema = [], noindex = false, crumbs } = Astro.props;
 const nav = [["Originals", "originals/"], ["Shorts", "shorts/"], ["Visuals", "visuals/"], ["Stories", "stories/"], ["Research", "research/"], ["Series", "series/"], ["Archive", "archive/"], ["About", "about/"]];
 const full = path === "" ? "NaadForge: scientific films and visual stories" : `${title} | NaadForge`;
 const L = (l: string[][]) => l.map(([n, p]) => [n!, url(p!), !!p && path.startsWith(p)] as const);
@@ -25,6 +25,7 @@ const csp = "default-src 'self'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta http-equiv="Content-Security-Policy" content={csp} />
     <script is:inline set:html={EARLY}></script>
+    <script is:inline src={url("theme.js")}></script>
     <meta name="referrer" content="strict-origin-when-cross-origin" />
     <title>{full}</title>
     <meta name="description" content={description} />
@@ -38,13 +39,13 @@ const csp = "default-src 'self'; script-src 'self' 'sha256-qOhFsq0QMV2REqNwk5hGH
     <slot name="head" />
     {graph.length > 0 && <script is:inline type="application/ld+json" set:html={JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replaceAll("<", "\\u003c")} />}
   </head>
-  <body class={paper ? "paper" : undefined}>
+  <body>
     <a class="skip" href="#main">Skip to content</a>
-    <Header lab="naad-forge" home={url()} nav={L(nav)} groups={[["Watch and read", L(watch)], ["Check our work", L(check)], ["NaadForge", L(own)]]} over={over} photo={over} search={url("archive/")} searchLabel="Search the archive" />
+    <Header lab="naad-forge" home={url()} nav={L(nav)} groups={[["Watch and read", L(watch)], ["Check our work", L(check)], ["NaadForge", L(own)]]} over={over} photo={over} search={url("archive/")} searchLabel="Search NaadForge" find="Search NaadForge" themeKey="nf-theme" />
     <main id="main" tabindex="-1">
       {crumbs && crumbs.length > 1 && <nav class="crumbs wrap" aria-label="Breadcrumb" style="padding-top:1.75rem;margin-bottom:-1.5rem"><ol><li><a href={url()}>Home</a></li>{crumbs.map(([n, p], i) => <li>{i === crumbs.length - 1 ? <span aria-current="page">{n}</span> : <a href={url(p)}>{n}</a>}</li>)}</ol></nav>}
       <slot />
     </main>
-    <Footer lab="naad-forge" about="Engineering the art of storytelling." groups={[["Watch and read", L(watch)], ["Check our work", L(check)], ["NaadForge", L(own)]]}>Films, words, charts and scores by NaadForge are free to reuse with credit under CC BY 4.0. The NaadForge name and logo are not included. NaadForge is not affiliated with NASA or any other source it cites.</Footer>
+    <Footer lab="naad-forge" themeId="theme" about="Engineering the art of storytelling." groups={[["Watch and read", L(watch)], ["Check our work", L(check)], ["NaadForge", L(own)]]}>Films, words, charts and scores by NaadForge are free to reuse with credit under CC BY 4.0. The NaadForge name and logo are not included. NaadForge is not affiliated with NASA or any other source it cites.</Footer>
   </body>
 </html>

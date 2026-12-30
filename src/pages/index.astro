@@ -10,7 +10,7 @@ const count = (t: string) => live.filter((p) => p.topics.includes(t)).length + r
 const org = { "@type": "Organization", "@id": abs("#org"), name: "NaadForge", url: abs(), logo: abs("brand/social-icon.png"), slogan: "Engineering the art of storytelling.", parentOrganization: { "@type": "Organization", name: "Sahil Lab" }, publishingPrinciples: abs("methodology/"), correctionsPolicy: abs("corrections/"), sameAs: ["https://www.instagram.com/research.sahil/"] };
 ---
 <Base title="NaadForge" description="Original films, visual stories and scientific discoveries from Sahil Lab, with the evidence behind every claim." over image={m.poster.replace(".webp", ".jpg")} schema={[org, { "@type": "WebSite", name: "NaadForge", url: abs(), publisher: { "@id": abs("#org") } }]}>
-  <section class="hero" aria-labelledby="h">
+  <section class="hero keep-dark" aria-labelledby="h">
     <video class="hv" muted loop playsinline preload="none" poster={url("media/hero/geyser.webp")} data-hero={url("media/hero/geyser.mp4")} aria-hidden="true" tabindex="-1"></video>
     <div class="wrap hc">
       <h1 class="fam-h" id="h">The world is more interesting when you understand it.</h1>
@@ -32,7 +32,7 @@ const org = { "@type": "Organization", "@id": abs("#org"), name: "NaadForge", ur
 
   <section class="section wrap" aria-labelledby="s"><div class="head"><h2 id="s">Science in 60 seconds</h2><p>One idea at a time, made tall for a phone. <a href={url("shorts/")}>All short films</a></p></div><div class="reel" tabindex="0" role="region" aria-label="Short films">{shorts.map((p) => <Tall p={p} />)}</div></section>
 
-  <section class="paper section" aria-labelledby="v"><div class="wrap"><div class="head"><h2 id="v">Interactive visual stories</h2><p>Move something and see what changes. This one runs on the real Old Faithful record.</p></div>
+  <section class="section" aria-labelledby="v"><div class="wrap"><div class="head"><h2 id="v">Interactive visual stories</h2><p>Move something and see what changes. This one runs on the real Old Faithful record.</p></div>
     <div data-demo="regression-line" data-compact id="home-demo" class="demo" style="min-height:44rem"></div>
     <p style="margin:1.5rem 0 3rem"><a href={url("visuals/regression-line/")}>Open the full version with its method and sources</a></p>
     <Rows items={[...ofType("story").filter((p) => p !== inside), ...ofType("visual").filter((p) => p.slug !== "regression-line")]} /></div></section>
@@ -42,7 +42,7 @@ const org = { "@type": "Organization", "@id": abs("#org"), name: "NaadForge", ur
   <section class="section wrap two" aria-labelledby="l"><div class="stack"><h2 id="l">Latest discoveries</h2><p class="muted">Published studies, explained with their limits. Each page says how much of the paper we read.</p><p><a href={url("research/")}>All research summaries</a></p></div>
     <ul class="rl">{research.map((r) => <li><a href={url(`research/${r.slug}/`)}><h3>{r.title}</h3></a><p>{r.summary}</p><p class="small muted">{source(r.source).publisher}, {source(r.source).year}. {r.evidenceType}. {r.access}</p></li>)}</ul></section>
 
-  <section class="section wrap two" aria-labelledby="t"><h2 id="t">Explore by subject</h2><ul class="tl">{topics.map((t) => <li><a href={url(`topics/${t.slug}/`)}>{t.name}</a> <span class="mono muted">{count(t.slug)}</span></li>)}</ul></section>
+  <section class="section wrap two" aria-labelledby="t"><h2 id="t">Explore by subject</h2><ul class="tl">{topics.filter((t) => count(t.slug) > 0).map((t) => <li><a href={url(`topics/${t.slug}/`)}>{t.name}</a> <span class="mono muted">{count(t.slug)}</span></li>)}</ul></section>
 
   <section class="section wrap two" aria-labelledby="a"><h2 id="a">About NaadForge</h2><div class="stack lg"><p class="lede" style="max-width:52ch">NaadForge is a scientific media studio and a Sahil Labs company. We make films and interactive stories that let you see the evidence while you watch.</p><p>We choose our own subjects. Nobody pays for coverage. Every claim is logged with its source, its calculation and its limits, and numbers are recomputed from raw data before release. When we get something wrong, we say so on the page and in the <a href={url("corrections/")}>corrections log</a>.</p><p>{series.length} series are planned. Read <a href={url("methodology/")}>how we check our work</a>.</p></div></section>
 

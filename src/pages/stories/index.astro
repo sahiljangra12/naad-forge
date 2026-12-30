@@ -4,7 +4,7 @@ import Phead from "../../components/Phead.astro";
 import Rows from "../../components/Rows.astro";
 import { ofType } from "../../lib/content";
 ---
-<Base title="Visual stories" description="Visual essays built on open data, and accounts of how the work was made." path="stories/" paper>
+<Base title="Visual stories" description="Visual essays built on open data, and accounts of how the work was made." path="stories/">
   <Phead title="Stories told with data" lede="Visual essays built on open datasets, and honest accounts of how we work." />
   <div class="wrap section" style="padding-top:0"><h2 class="vh">All stories</h2><Rows items={ofType("story")} /></div>
 </Base>
