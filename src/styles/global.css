@@ -78,4 +78,4 @@ details { border-top: 1px solid var(--rule); } details:last-of-type { border-bot
 @media print {.top{ display: none; } body { background: #fff; color: #000; } }
 @media (forced-colors: active) { .btn { border-color: ButtonText; } }
 
-dd a, dt a { display: inline-block; padding-block: 2px; }
+dd a, dt a { display: inline-block; padding-block: 5px; min-height: 28px; min-width: 28px; }
