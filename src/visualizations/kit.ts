@@ -12,7 +12,7 @@ export const esc = (s: unknown) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "
 export const n1 = (v: number) => (Number.isFinite(v) ? v.toFixed(1) : "0");
 export const pct = (v: number, d = 0) => (v * 100).toFixed(d) + "%";
 export const signed = (v: number, d = 2) => (v < 0 ? "−" : "+") + Math.abs(v).toFixed(d);
-export const txt = (x: number, y: number, s: unknown, o: { a?: string; c?: string; size?: number; w?: number; mono?: boolean } = {}) => `<text x="${n1(x)}" y="${n1(y)}" text-anchor="${o.a ?? "start"}" fill="${o.c ?? INK}" font-size="${o.size ?? 15}" font-weight="${o.w ?? 450}"${o.mono ? ' font-family="Spline Sans Mono Variable, monospace"' : ""}>${esc(s)}</text>`;
+export const txt = (x: number, y: number, s: unknown, o: { a?: string; c?: string; size?: number; w?: number; mono?: boolean } = {}) => `<text x="${n1(x)}" y="${n1(y)}" text-anchor="${o.a ?? "start"}" fill="${o.c ?? INK}" font-size="${o.size ?? 15}" font-weight="${o.w ?? 450}"${o.mono ? ' font-family="Mona Sans, monospace"' : ""}>${esc(s)}</text>`;
 export const ln = (x1: number, y1: number, x2: number, y2: number, c = INK, w = 1, dash = "") => `<line x1="${n1(x1)}" y1="${n1(y1)}" x2="${n1(x2)}" y2="${n1(y2)}" stroke="${c}" stroke-width="${w}"${dash ? ` stroke-dasharray="${dash}"` : ""}/>`;
 export const poly = (p: [number, number][], c = INK, w = 2, fill = "none", o = 1) => `<path d="M${p.map(([x, y]) => `${n1(x)} ${n1(y)}`).join("L")}" fill="${fill}" stroke="${c}" stroke-width="${w}" stroke-linejoin="round" opacity="${o}"/>`;
 export const dot = (x: number, y: number, r: number, c = INK, o = 1) => `<circle cx="${n1(x)}" cy="${n1(y)}" r="${r}" fill="${c}" opacity="${o}"/>`;

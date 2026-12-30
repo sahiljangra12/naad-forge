@@ -26,7 +26,6 @@
     "calendar": "PYTHONPATH=research python3 -m naad calendar",
     "dispatch": "PYTHONPATH=research python3 -m naad dispatch",
     "recover": "PYTHONPATH=research python3 -m naad recover",
-    "brand": "python3 brand/build.py",
     "film:setup": "bash scripts/get-voice.sh",
     "film:narrate": "python3 production/audio/narrate.py",
     "film:score": "python3 production/audio/score.py",

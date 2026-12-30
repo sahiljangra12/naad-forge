@@ -19,7 +19,7 @@ test("no internal link, image, script or feed is broken", async ({ page, request
   test.setTimeout(240_000); const seen = new Set<string>();
   for (const r of ROUTES) { await page.goto(r); for (const h of await page.$$eval("a[href],link[href],img[src],script[src],source[src],track[src]", (e) => e.map((x: any) => x.href || x.src))) seen.add(h.split("#")[0]); }
   const own = new URL(baseURL!); const bad: string[] = [];
-  for (const h of seen) { const u = new URL(h.replace("https://sahillab.com", own.origin)); if (u.origin !== own.origin) continue; const x = await request.head(u.href); if (x.status() !== 200) bad.push(`${x.status()} ${u.href}`); }
+  for (const h of seen) { const u = new URL(h.replace("https://sahillab.com", own.origin)); if (u.origin !== own.origin || !u.pathname.startsWith(own.pathname)) continue; /* the other labs have their own sites */ const x = await request.head(u.href); if (x.status() !== 200) bad.push(`${x.status()} ${u.href}`); }
   expect(bad).toEqual([]);
 });
 test("unknown addresses get the not-found page", async ({ page }) => { const r = await page.goto("nothing/here/"); expect(r!.status()).toBe(404); await expect(page.locator("h1")).toContainText("no page"); });
@@ -28,7 +28,7 @@ for (const w of [320, 375, 390, 430, 768, 1024, 1440, 1920]) test(`no sideways s
   for (const r of ["", film, "visuals/simpsons-paradox/", "visuals/bayesian-updating/", "stories/three-ways-to-count-a-tonne/", "archive/", "methodology/", "sources/", "series/the-hidden-number/", `research/${research[0].slug}/`]) { await page.goto(r); await page.waitForTimeout(250); expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `${r} at ${w}`).toBeLessThanOrEqual(0); }
 });
 test("phone menu opens, closes with Escape and returns focus", async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 844 }); await page.goto(""); const m = page.getByRole("button", { name: "Menu" }); await expect(page.locator("#nav")).toBeHidden(); await m.click(); await expect(page.locator("#nav")).toBeVisible(); await page.keyboard.press("Escape"); await expect(page.locator("#nav")).toBeHidden(); await expect(m).toBeFocused();
+  await page.setViewportSize({ width: 390, height: 844 }); await page.goto(""); const m = page.getByRole("button", { name: "Open menu" }); await expect(page.locator("#menu")).toBeHidden(); await m.click(); await expect(page.locator("#menu")).toBeVisible(); await page.keyboard.press("Escape"); await expect(page.locator("#menu")).toBeHidden(); await expect(m).toBeFocused();
   await m.click(); await page.getByRole("link", { name: "Research" }).first().click(); await expect(page).toHaveURL(/research\/$/);
 });
 test("skip link and visible focus", async ({ page }) => { await page.goto(""); await page.keyboard.press("Tab"); await expect(page.locator(".skip")).toBeFocused(); await page.keyboard.press("Enter"); await expect(page.locator("#main")).toBeFocused(); });

@@ -17,5 +17,5 @@ const kinds = [...new Set(items.map((i) => i.k))], used = topics.filter((t) => i
   </div>
 </Base>
 <script>import "../../search/archive";</script>
-<style>.af { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 1rem; } .af label { display: block; font-size: var(--t-small); margin-bottom: .35rem; } .af input, .af select { width: 100%; min-height: 3rem; background: var(--raised); border: 1px solid #6b6b6b; border-radius: 2px; padding: .4rem .8rem; } @media (max-width: 60rem) { .af { grid-template-columns: 1fr 1fr; } .q { grid-column: 1 / -1; } } @media (max-width: 26rem) { .af { grid-template-columns: 1fr; } }
+<style>.af { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 1rem; } .af label { display: block; font-size: var(--t-small); margin-bottom: .35rem; } .af input, .af select { width: 100%; min-height: 3rem; background: var(--raised); border: 1px solid #6b6b6b; border-radius:12px; padding: .4rem .8rem; } @media (max-width: 60rem) { .af { grid-template-columns: 1fr 1fr; } .q { grid-column: 1 / -1; } } @media (max-width: 26rem) { .af { grid-template-columns: 1fr; } }
 .al { list-style: none; padding: 0; } .al li { border-top: 1px solid var(--rule); padding-block: 1.4rem; } .al p { margin-top: .35rem; max-width: 70ch; } .hit { color: var(--amber); } .hit[hidden] { display: none; }</style>

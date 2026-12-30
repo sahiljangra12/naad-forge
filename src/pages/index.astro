@@ -14,7 +14,7 @@ const org = { "@type": "Organization", "@id": abs("#org"), name: "NaadForge", ur
     <video class="hv" muted loop playsinline preload="none" poster={url("media/hero/geyser.webp")} data-hero={url("media/hero/geyser.mp4")} aria-hidden="true" tabindex="-1"></video>
     <div class="wrap hc">
       <h1 id="h">The world is more interesting when you understand it.</h1>
-      <p class="lede">Original films, visual stories and scientific discoveries from Sahil Lab.</p>
+      <p class="lede">Original films, visual stories and scientific discoveries from Sahil Labs.</p>
       <div class="btns"><a class="btn" href={url(link(f))}>Watch featured production</a><a class="btn quiet" href={url("archive/")}>Explore the archive</a><button class="btn quiet pause" type="button" hidden>Pause background film</button></div>
     </div>
     <a class="hl wrap" href={url(link(f))}>
@@ -44,7 +44,7 @@ const org = { "@type": "Organization", "@id": abs("#org"), name: "NaadForge", ur
 
   <section class="section wrap two" aria-labelledby="t"><h2 id="t">Explore by subject</h2><ul class="tl">{topics.map((t) => <li><a href={url(`topics/${t.slug}/`)}>{t.name}</a> <span class="mono muted">{count(t.slug)}</span></li>)}</ul></section>
 
-  <section class="section wrap two" aria-labelledby="a"><h2 id="a">About NaadForge</h2><div class="stack lg"><p class="lede" style="max-width:52ch">NaadForge is a scientific media studio and a Sahil Lab Company. We make films and interactive stories that let you see the evidence while you watch.</p><p>We choose our own subjects. Nobody pays for coverage. Every claim is logged with its source, its calculation and its limits, and numbers are recomputed from raw data before release. When we get something wrong, we say so on the page and in the <a href={url("corrections/")}>corrections log</a>.</p><p>{series.length} series are planned. Read <a href={url("methodology/")}>how we check our work</a>.</p></div></section>
+  <section class="section wrap two" aria-labelledby="a"><h2 id="a">About NaadForge</h2><div class="stack lg"><p class="lede" style="max-width:52ch">NaadForge is a scientific media studio and a Sahil Labs company. We make films and interactive stories that let you see the evidence while you watch.</p><p>We choose our own subjects. Nobody pays for coverage. Every claim is logged with its source, its calculation and its limits, and numbers are recomputed from raw data before release. When we get something wrong, we say so on the page and in the <a href={url("corrections/")}>corrections log</a>.</p><p>{series.length} series are planned. Read <a href={url("methodology/")}>how we check our work</a>.</p></div></section>
 
   <section class="section wrap two" aria-labelledby="fo"><h2 id="fo">Follow the journey</h2><div class="stack"><p>New work appears here first and in the feeds. There is no mailing list yet.</p><div class="btns"><a class="btn quiet" href="https://www.instagram.com/research.sahil/" rel="noopener me">Instagram</a><a class="btn quiet" href="https://www.linkedin.com/in/sahil-j-3b5322261/" rel="noopener me">LinkedIn</a><a class="btn quiet" href={url("feed.xml")}>RSS</a><a class="btn quiet" href={url("atom.xml")}>Atom</a></div></div></section>
 </Base>
@@ -61,7 +61,7 @@ const org = { "@type": "Organization", "@id": abs("#org"), name: "NaadForge", ur
   .hv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 66% 50%; } .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, #080808 4%, #080808b8 34%, #08080826 72%); }
   .hc, .hl { position: relative; z-index: 1; } .hc h1 { max-width: 15ch; } .hc { padding-top: 9rem; } .hc .lede { margin: 1.25rem 0 1.75rem; }
   .hl { display: block; height: 7.6rem; margin-top: 2rem; text-decoration: none; } .hl .trace { height: 4rem; } .hl i { position: absolute; top: 1.7rem; width: .65rem; height: .65rem; margin-left: -.3rem; border-radius: 50%; background: var(--orange); } .hl span { display: block; margin-top: .6rem; font-size: var(--t-small); color: #cfcac0; } .hl:hover span { text-decoration: underline; }
-  .hl { padding-inline: 0; width: calc(100% - 2 * var(--gutter)); max-width: calc(100rem - 2 * var(--gutter)); }
+  .hl { padding-inline: 0; width: calc(100% - 2 * var(--gutter)); max-width: var(--L-max); }
   .two { display: grid; grid-template-columns: 1fr 1.75fr; gap: var(--s4) clamp(2rem, 5vw, 5rem); } .two > :last-child { min-width: 0; } @media (max-width: 60rem) { .two { grid-template-columns: 1fr; } }
   .rl { list-style: none; padding: 0; } .rl li { border-top: 1px solid var(--rule); padding-block: 1.5rem; } .rl p { margin-top: .5rem; max-width: 62ch; }
   .tl { list-style: none; padding: 0; columns: 2; column-gap: var(--s4); } .tl li { break-inside: avoid; border-top: 1px solid var(--rule); } .tl a { display: inline-block; padding: .75rem .5rem .75rem 0; font-size: 1.15rem; text-decoration: none; } .tl a:hover { text-decoration: underline; text-decoration-color: var(--accent); } @media (max-width: 34rem) { .tl { columns: 1; } }
