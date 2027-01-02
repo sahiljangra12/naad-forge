@@ -1,0 +1,17 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import { url, REPO } from "../../lib/content";
+
+---
+<Base title="Accessibility" description="How NaadForge works with keyboards, screen readers, captions and reduced motion, and what does not work yet." path="accessibility/" paper>
+  <Phead title="Accessibility" />
+  <div class="wrap section" style="padding-top:0">
+
+    <div class="prose"><p>We aim for WCAG 2.2 level AA. We test with automated tools and by keyboard. We have not yet had the site audited, or tested by people who use screen readers every day.</p>
+      <h2>What you can expect</h2><ul><li>Captions on every film, on by default, and a transcript that describes what is on screen.</li><li>Every control works from a keyboard, with a visible focus ring.</li><li>Every chart has a text summary and a table of its numbers.</li><li>Colour is never the only sign of a difference.</li><li>If your device asks for less motion, the background film stays still and pages do not glide.</li><li>Sound never starts by itself.</li></ul>
+      <h2>Player keys</h2><dl class="facts"><dt class="mono">Space, K</dt><dd>Play or pause</dd><dt class="mono">J, L</dt><dd>Back or forward ten seconds</dd><dt class="mono">Arrows</dt><dd>Back or forward five seconds</dd><dt class="mono">M</dt><dd>Mute</dd><dt class="mono">C</dt><dd>Captions</dd><dt class="mono">F</dt><dd>Full screen</dd><dt class="mono">, and .</dt><dd>Slower or faster</dd></dl>
+      <h2>Known gaps</h2><ul><li>Films do not have an audio description track. The transcript describes the pictures instead.</li><li>Captions are in English only.</li><li>In the regression demonstration, dragging has an equal in the two sliders.</li></ul>
+      <p>Something in your way? <a href={url("contact/")}>Tell us</a> and we will treat it as a fault.</p></div>
+  </div>
+</Base>

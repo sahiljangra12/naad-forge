@@ -1,0 +1,32 @@
+---
+import Base from "../../layouts/Base.astro";
+import Record from "../../components/Record.astro";
+import Claim from "../../components/Claim.astro";
+import { all, abs, url, link, claimsFor, day, REPO } from "../../lib/content";
+import sim from "../../../data/derived/ci-simulation.json";
+const p = all.find((x) => x.slug === "the-seed-came-up-99")!, iv = sim.intervals as number[][], X = (m: number) => 500 + (m - sim.mu) * 62;
+---
+<Base title={p.title} description={p.dek} path={link(p)} paper type="article" schema={[{ "@type": "Article", headline: p.title, description: p.dek, datePublished: p.publishedAt, author: { "@type": "Organization", name: "NaadForge" }, publisher: { "@type": "Organization", name: "NaadForge" }, mainEntityOfPage: abs(link(p)) }]} crumbs={[["Stories", "stories/"], [p.title, link(p)]]}>
+  <article class="wrap" style="padding-block:clamp(3rem,7vw,6rem) var(--s5)">
+    <h1 style="font:400 clamp(3rem,1.8rem + 5.4vw,6.6rem)/.98 var(--serif);letter-spacing:-.02em;max-width:12ch">{p.title}</h1><p class="lede" style="margin-top:1.25rem">{p.dek}</p><p class="muted small" style="margin-top:1rem">NaadForge, {day(p.publishedAt)}</p>
+    <div class="essay prose" style="margin-top:var(--s4)">
+      <p>Our film <a href={url("shorts/confident-in-what/")}>Confident in What?</a> needed a picture of a famous promise. If you compute 95 percent confidence intervals again and again, about 95 in every 100 should contain the true value.</p>
+      <p>So we wrote a simulation of 100 studies. A simulation needs a seed, a number that starts its random generator. We typed 2026, for the year, and wrote it into the code before we ran anything.</p>
+      <p>It came back with 99.</p>
+    </div>
+    <figure style="margin:var(--s4) 0"><svg viewBox="0 0 1000 420" role="img" aria-label="One hundred horizontal intervals around a vertical line marking the true value. Ninety-nine cross the line. One, in orange, stops short of it."><line x1="500" x2="500" y1="0" y2="420" stroke="#6f6a60" stroke-width="1.5" />{iv.map(([, lo, hi], i) => { const ok = lo <= sim.mu && sim.mu <= hi; return <line x1={X(lo)} x2={X(hi)} y1={8 + i * 4.08} y2={8 + i * 4.08} stroke={ok ? "#12110f" : "#b93605"} stroke-width={ok ? 1.4 : 4} />; })}</svg><figcaption class="small muted" style="margin-top:.8rem">Simulated. Each line is one study's interval; the vertical line is the true value. One study, in orange, misses.</figcaption></figure>
+    <div class="essay prose">
+      <h2>The easy fix</h2>
+      <p>Changing 2026 to 2028 would have taken a second. Some seed gives exactly 95, and the film would have looked tidier. Nobody would have known.</p>
+      <p>That is also how a good many wrong results are born. You run something, it looks a little off, and you run it again until it looks right. Each step feels like tidying up. What you end up with is a result chosen because you liked it.</p>
+      <h2>What 99 means</h2>
+      <p>Nothing was broken. When the true rate is 95 percent, a set of 100 studies gives 99 or 100 hits about 3.7 percent of the time. That is roughly one run in 27. We got a lucky one.</p>
+      <p>The promise is about the long run, and the long run is easy to check. A second simulation, with its seed also fixed first, made 10,000 studies. Of those, 9,495 caught the true value.</p>
+      <p>So the film says it plainly: 99 caught it, a lucky run. Then it shows the ten thousand. We think it explains the idea better than a perfect 95 would have.</p>
+      <h2>The rule we kept</h2>
+      <p>Seeds are fixed before results are seen, and both are in <a href={REPO + "/blob/main/research/naad/build_data.py"} rel="noopener">the public code</a>. You can run it and get our 99.</p>
+    </div>
+    <div style="max-width:60rem;margin-top:var(--s4)">{claimsFor(p).map((c) => <Claim claim={c} />)}</div>
+  </article>
+  <Record p={p} />
+</Base>

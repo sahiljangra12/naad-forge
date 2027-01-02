@@ -1,0 +1,11 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import Tall from "../../components/Tall.astro";
+import { ofType } from "../../lib/content";
+---
+<Base title="Short films" description="Science films of about a minute, each on one idea, with sources you can open while you watch." path="shorts/">
+  <Phead title="One idea, about a minute" lede="Short films that work on a phone, with sound or without. Every number opens to its source." />
+  <div class="wrap section" style="padding-top:0"><h2 class="vh">Films</h2><div class="grid">{ofType("short").map((p) => <Tall p={p} />)}</div></div>
+</Base>
+<style>.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: clamp(1.5rem, 3vw, 3rem); max-width: 78rem; }</style>

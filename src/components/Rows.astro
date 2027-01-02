@@ -1,0 +1,8 @@
+---
+import Motif from "./Motif.astro";
+import { url, link, KIND, day, series, type Production } from "../lib/content";
+interface Props { items: Production[]; heading?: "h2" | "h3" }
+const { items, heading: H = "h3" } = Astro.props;
+const motif = (p: Production) => (p.type === "visual" || p.type === "story" ? p.slug : series.find((s) => s.slug === p.series)!.motif);
+---
+<ul class="rows">{items.map((p) => <li class="row"><a href={url(link(p))}><Motif kind={motif(p)} /><div><H>{p.title}</H><p>{p.dek}</p></div><p class="meta">{KIND[p.type]}. {series.find((s) => s.slug === p.series)!.name.replace(/[^?]$/, "$&.")} {day(p.publishedAt)}.</p></a></li>)}</ul>

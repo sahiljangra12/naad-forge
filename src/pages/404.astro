@@ -1,0 +1,5 @@
+---
+import Base from "../layouts/Base.astro";
+import { url } from "../lib/content";
+---
+<Base title="Page not found" description="This page does not exist." path="404/" noindex><div class="wrap" style="padding-block:clamp(5rem,14vw,11rem)"><h1>There is no page at this address</h1><p class="lede muted" style="margin-block:1.5rem 2rem">The link may be old or mistyped. The archive lists everything we have published.</p><div class="btns"><a class="btn" href={url("archive/")}>Open the archive</a><a class="btn quiet" href={url()}>Go to the homepage</a></div></div></Base>

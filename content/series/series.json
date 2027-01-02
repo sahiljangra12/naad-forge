@@ -1,0 +1,249 @@
+[
+ {
+  "number": 1,
+  "slug": "the-world-in-data",
+  "name": "The World in Data",
+  "intro": "Maps, records and rankings, with the choices behind them left visible.",
+  "objective": "Explain one global development with verified data.",
+  "structure": [
+   "One record, shown whole",
+   "What it measures and leaves out",
+   "The change that matters",
+   "How sure we are",
+   "What to take away"
+  ],
+  "motif": "horizon",
+  "equation": "y = a·sin(x) + b·x",
+  "sourceRules": "At least one official dataset or peer-reviewed source per claim; every number recomputed.",
+  "motion": "The data stays still; the frame moves.",
+  "thumbnail": "One line of data over a real place or planet",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/the-world-in-data.json"
+ },
+ {
+  "number": 2,
+  "slug": "60-seconds-of-science",
+  "name": "60 Seconds of Science",
+  "intro": "One concept, one picture, about a minute.",
+  "objective": "Explain one idea so it stays explained.",
+  "structure": [
+   "A question",
+   "The idea, shown",
+   "The catch",
+   "The takeaway"
+  ],
+  "motif": "strings",
+  "equation": "y = sin(nπx), n = 1, 2, 3",
+  "sourceRules": "At least one official dataset or peer-reviewed source per claim; every number recomputed.",
+  "motion": "One physical action per idea: a pluck, a fall, a crossing.",
+  "thumbnail": "The key object alone on black",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/60-seconds-of-science.json"
+ },
+ {
+  "number": 3,
+  "slug": "ai-under-test",
+  "name": "AI Under Test",
+  "intro": "Claims about AI, met with a protocol, a benchmark and a result.",
+  "objective": "Test AI systems with experiments anyone can repeat.",
+  "structure": [
+   "The claim",
+   "The protocol, fixed in advance",
+   "The runs",
+   "Results with uncertainty",
+   "What was not tested"
+  ],
+  "motif": "steps",
+  "equation": "y = ⌊x⌋",
+  "sourceRules": "Model name, version, date, prompts and raw outputs published with every episode. Nothing airs without a completed run.",
+  "motion": "Discrete steps, one per trial.",
+  "thumbnail": "A grid of trials, passes and failures both shown",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/ai-under-test.json"
+ },
+ {
+  "number": 4,
+  "slug": "research-decoded",
+  "name": "Research Decoded",
+  "intro": "What was asked, how, what came back, and what is still open.",
+  "objective": "Explain one published study in plain language.",
+  "structure": [
+   "The question",
+   "The method",
+   "The findings",
+   "The limits",
+   "Open questions"
+  ],
+  "motif": "rays",
+  "equation": "sin θ₁ = n·sin θ₂",
+  "sourceRules": "The original paper, read. If only the abstract was available, the page says so.",
+  "motion": "A page of text resolves into one diagram.",
+  "thumbnail": "The study's central comparison",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/research-decoded.json"
+ },
+ {
+  "number": 5,
+  "slug": "inside-sahil-lab",
+  "name": "Inside Sahil Lab",
+  "intro": "Builds, dead ends and decisions, recorded as they happen.",
+  "objective": "Document how the lab's work is really made.",
+  "structure": [
+   "What we tried",
+   "What broke",
+   "What we changed",
+   "What is still unsolved"
+  ],
+  "motif": "weave",
+  "equation": "y = sin(x) + sin(1.1x)",
+  "sourceRules": "Only work that took place, with commits, logs or files as evidence.",
+  "motion": "Hand-held pace; real screens.",
+  "thumbnail": "The actual object being built",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/inside-sahil-lab.json"
+ },
+ {
+  "number": 6,
+  "slug": "can-we-predict-it",
+  "name": "Can We Predict It?",
+  "intro": "A prediction, its uncertainty, and then what happened.",
+  "objective": "Show what forecasts can and cannot do.",
+  "structure": [
+   "The question",
+   "The forecast, sealed",
+   "The range",
+   "The outcome",
+   "The score"
+  ],
+  "motif": "fan",
+  "equation": "σ(t) = σ₀·√(1 + t)",
+  "sourceRules": "Forecast method and data cut-off stated before the outcome is shown.",
+  "motion": "The range opens before the answer arrives.",
+  "thumbnail": "A widening fan",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/can-we-predict-it.json"
+ },
+ {
+  "number": 7,
+  "slug": "the-hidden-number",
+  "name": "The Hidden Number",
+  "intro": "One number, and what it is standing in front of.",
+  "objective": "Find the context a famous statistic leaves out.",
+  "structure": [
+   "The number",
+   "What people take it to mean",
+   "What it hides",
+   "A better question"
+  ],
+  "motif": "twin",
+  "equation": "f(x) = φ(x−μ₁) + φ(x−μ₂)",
+  "sourceRules": "At least one official dataset or peer-reviewed source per claim; every number recomputed.",
+  "motion": "A single mark breaks into the many it came from.",
+  "thumbnail": "The number, with its distribution behind it",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/the-hidden-number.json"
+ },
+ {
+  "number": 8,
+  "slug": "one-dataset-one-discovery",
+  "name": "One Dataset, One Discovery",
+  "intro": "One file, opened in public, followed to one finding.",
+  "objective": "Investigate one documented dataset properly.",
+  "structure": [
+   "The file and who made it",
+   "The first look",
+   "The finding",
+   "How it could be wrong",
+   "Try it yourself"
+  ],
+  "motif": "lattice",
+  "equation": "z = sin(x)·sin(y)",
+  "sourceRules": "Dataset, licence and code linked. The finding must be reproducible from the raw file.",
+  "motion": "Rows become marks, one to one.",
+  "thumbnail": "The dataset's own shape",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/one-dataset-one-discovery.json"
+ },
+ {
+  "number": 9,
+  "slug": "science-or-hype",
+  "name": "Science or Hype?",
+  "intro": "What the studies support, what they do not, and what would change our minds.",
+  "objective": "Weigh a popular claim against its evidence.",
+  "structure": [
+   "The claim, quoted fairly",
+   "The best evidence for it",
+   "The best evidence against",
+   "Quality of both",
+   "Where that leaves us"
+  ],
+  "motif": "beats",
+  "equation": "y = sin(10x)·sin(x)",
+  "sourceRules": "Systematic reviews first. Health claims need qualified human review before release.",
+  "motion": "Two waves, sometimes in phase.",
+  "thumbnail": "The claim and its evidence at true scale",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/science-or-hype.json"
+ },
+ {
+  "number": 10,
+  "slug": "building-the-future",
+  "name": "Building the Future",
+  "intro": "What works today, what works in the lab, and what is still a drawing.",
+  "objective": "Explain an emerging technology at its real capability.",
+  "structure": [
+   "The promise",
+   "How it works",
+   "What exists now",
+   "What stands in the way"
+  ],
+  "motif": "growth",
+  "equation": "y = L / (1 + e^(−kx))",
+  "sourceRules": "Primary technical sources; company claims labelled as company claims.",
+  "motion": "Drawings assemble; labels say drawing, prototype or product.",
+  "thumbnail": "A cutaway of the working part",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/building-the-future.json"
+ },
+ {
+  "number": 11,
+  "slug": "i-tested-it",
+  "name": "I Tested It",
+  "intro": "First person, because we did it.",
+  "objective": "Report experiments the lab has run itself.",
+  "structure": [
+   "The question",
+   "The set-up",
+   "The runs",
+   "The result",
+   "What to try next"
+  ],
+  "motif": "pulse",
+  "equation": "y = e^(−x)·cos(8x)",
+  "sourceRules": "Only for experiments that were performed, with raw data published.",
+  "motion": "Filmed or logged reality first, graphics second.",
+  "thumbnail": "The apparatus",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/i-tested-it.json"
+ },
+ {
+  "number": 12,
+  "slug": "datawise-originals",
+  "name": "Datawise Originals",
+  "intro": "New films that sit beside the Academy's lessons and leave them unchanged.",
+  "objective": "Make companion films for learners at Datawise Academy.",
+  "structure": [
+   "The question from class",
+   "The picture",
+   "The worked example",
+   "Practise it"
+  ],
+  "motif": "bell",
+  "equation": "f(x) = e^(−x²/2) / √(2π)",
+  "sourceRules": "Consistent with the lesson it accompanies; differences are flagged, not hidden.",
+  "motion": "Slow enough to take notes.",
+  "thumbnail": "The concept drawn as one curve",
+  "typography": "Archivo Expanded for titles, Spline Sans Mono for values",
+  "template": "production/templates/datawise-originals.json"
+ }
+]

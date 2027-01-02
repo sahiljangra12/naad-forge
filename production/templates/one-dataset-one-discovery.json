@@ -1,0 +1,114 @@
+{
+ "series": "one-dataset-one-discovery",
+ "title": "",
+ "question": "",
+ "format": "60 seconds",
+ "language": "en",
+ "scenes": [
+  {
+   "id": "scene-1",
+   "title": "The file and who made it",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Rows become marks, one to one.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "a1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-2",
+   "title": "The first look",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Rows become marks, one to one.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "b1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-3",
+   "title": "The finding",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Rows become marks, one to one.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "c1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-4",
+   "title": "How it could be wrong",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Rows become marks, one to one.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "d1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-5",
+   "title": "Try it yourself",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Rows become marks, one to one.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "e1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  }
+ ]
+}

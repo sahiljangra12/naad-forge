@@ -1,0 +1,23 @@
+---
+import { source, day, type Claim } from "../lib/content";
+interface Props { claim: Claim; at?: number; open?: boolean }
+const { claim: c, at, open } = Astro.props;
+const REPO = "https://github.com/sahiljangra12/naad-forge/blob/main/";
+---
+<details class="claim" id={c.id.toLowerCase()} data-claim={c.id} open={open}>
+  <summary>{c.claim}</summary>
+  <div class="stack small">
+    {at !== undefined && <button type="button" class="jump" data-seek={at}>Play this moment</button>}
+    <p>{c.evidence}</p>
+    <dl class="facts">
+      <dt>Source</dt><dd>{c.source.map((s, i) => <>{i > 0 && <br />}<a href={source(s).url} rel="noopener">{source(s).title}</a>, {source(s).year}</>)}</dd>
+      <dt>Where in it</dt><dd>{c.sourceLocation}</dd>
+      {c.calculation && <><dt>Calculation</dt><dd><a href={REPO + "research/naad/calc.py"} rel="noopener"><span class="mono">{c.calculation}</span></a></dd></>}
+      <dt>Limits</dt><dd>{c.limitations.length ? c.limitations.join(" ") : "None recorded."}</dd>
+      <dt>Last checked</dt><dd>{day(c.reviewedAt)}</dd>
+      <dt>How</dt><dd>{c.reviewMethod}</dd>
+      <dt>Claim ID</dt><dd class="mono">{c.id}</dd>
+    </dl>
+  </div>
+</details>
+<style>.claim summary { line-height: 1.4; } .claim.now { box-shadow: -3px 0 var(--accent); } .claim.now summary { color: var(--accent); } .jump { background: none; border: 0; padding: .4rem 0; text-decoration: underline; text-underline-offset: .2em; color: var(--accent); font-weight: 600; } .claim :global(.facts) { gap: .35rem 1rem; }</style>

@@ -1,0 +1,10 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import { research, source, url, day } from "../../lib/content";
+---
+<Base title="Research" description="Published studies explained in plain language, with methods, limits and open questions." path="research/" paper>
+  <Phead title="Research, decoded" lede="What was asked, how it was tested, what came back and what is still open." />
+  <div class="wrap section" style="padding-top:0"><h2 class="vh">Summaries</h2><ul class="l">{research.map((r) => { const s = source(r.source); return <li><h3><a href={url(`research/${r.slug}/`)}>{r.title}</a></h3><p class="lede" style="max-width:60ch">{r.summary}</p><p class="small muted">{s.authors[0]}{s.authors.length > 1 ? " and colleagues" : ""}, {s.publisher}, {s.year}. {r.evidenceType}. {r.access} Checked {day(r.verifiedAt)}.</p></li>; })}</ul></div>
+</Base>
+<style>.l { list-style: none; padding: 0; } .l li { border-top: 1px solid var(--rule); padding-block: 2rem; } .l p { margin-top: .7rem; }</style>

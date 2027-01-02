@@ -1,0 +1,102 @@
+{
+ "central-limit-theorem": {
+  "idea": [
+   "Take a few numbers at random and average them. Do it thousands of times. The averages pile up into a bell, even when the original numbers look nothing like one.",
+   "The bell also narrows. Its width is the original spread divided by the square root of how many numbers go into each average. Four times the data halves the wobble."
+  ],
+  "try": [
+   "Start with two humps and two numbers per average. Three humps appear: both low, one of each, both high.",
+   "Raise the count slowly and watch the middle win.",
+   "Switch to wild extremes. Even 100 numbers per average do not settle it."
+  ],
+  "limits": [
+   "The theorem needs independent draws from a shape with a finite spread. The 'wild extremes' option (a Cauchy distribution) breaks that condition on purpose.",
+   "It describes averages. It does not say that data themselves are bell-shaped.",
+   "How many numbers are enough depends on the shape. There is no magic 30."
+  ],
+  "method": "Each average uses independent draws from a seeded random generator in your browser. The predicted curve is a normal density with mean μ and standard deviation σ/√n."
+ },
+ "simpsons-paradox": {
+  "idea": [
+   "In 1973, the six largest graduate departments at Berkeley admitted 45 percent of men and 30 percent of women. Look inside the departments and the gap mostly vanishes: women had the higher admission rate in four of the six.",
+   "Both facts are correct. Women had applied more often to departments that turned most people away, and men to departments that admitted most people. The total mixes the two effects."
+  ],
+  "try": [
+   "Turn on the departments and compare the pairs.",
+   "Slide the difference in choices toward zero. The department rates stay fixed, yet the overall gap closes and then reverses."
+  ],
+  "limits": [
+   "The slider shows a what-if, not history.",
+   "Admission counts cannot say why people chose departments, or prove that no one was treated unfairly.",
+   "Splitting data is not always right. Which comparison answers your question depends on how the groups came about."
+  ],
+  "method": "Overall rate = sum over departments of (share of that group applying there × that department's admission rate for the group). The slider moves both groups' shares toward the pooled shares."
+ },
+ "regression-line": {
+  "idea": [
+   "A least squares line makes the squared vertical gaps as small as possible. Squaring means one far-off point can outweigh many near ones.",
+   "A point far to the left or right has the longest lever. That is called leverage."
+  ],
+  "try": [
+   "With 12 eruptions, drag the point to the bottom right corner. The slope can flip.",
+   "Put it at the same height near the middle. It barely turns the line.",
+   "Switch to all 272 eruptions and try again."
+  ],
+  "limits": [
+   "Your point is invented. The other points are the historical record.",
+   "The record has two clusters, so a single line is a simplification.",
+   "A pattern in this record is not proof of cause."
+  ],
+  "method": "Ordinary least squares, computed twice: once on the record alone and once with your point added. You can drag the point or use the two sliders."
+ },
+ "forecast-uncertainty": {
+  "idea": [
+   "A forecast without a range is only half a forecast. The range says how wrong the method expects to be.",
+   "A range is only as good as the assumption under it. If the world changes its habits, a confident range can miss year after year."
+  ],
+  "try": [
+   "Stand in 2000, look back 26 years, assume the trend continues, then reveal. 21 of 25 years land inside.",
+   "Stand in 1960 and do the same.",
+   "Switch to 'nothing changes' and compare the width."
+  ],
+  "limits": [
+   "These are teaching rules, not climate models. Climate projections use physics.",
+   "The straight-line range ignores that warm years tend to follow warm years, so it is somewhat too narrow.",
+   "Temperatures are differences from the 1951 to 1980 average."
+  ],
+  "method": "Straight line: least squares with a 90% prediction interval from Student's t. Nothing changes: last value, with a 90% range that grows with the square root of time, scaled to past yearly changes."
+ },
+ "selection-bias": {
+  "idea": [
+   "Give 1,000 imaginary people two qualities that have nothing to do with each other. Admit only those with a high combined score. Among the people inside, the two qualities now pull in opposite directions.",
+   "Anyone who studies only the people inside will find a real pattern with a false explanation. The door made it."
+  ],
+  "try": [
+   "Turn nobody away. The link disappears.",
+   "Turn 90 percent away and watch the line steepen.",
+   "Admit on talent alone. The range shrinks, but no link appears."
+  ],
+  "limits": [
+   "Everything here is simulated.",
+   "Real selection is rarely one clean cut-off, so real effects are messier.",
+   "A pattern among selected people may be partly genuine. This shows only that it does not have to be."
+  ],
+  "method": "Two independent standard normal scores per person from a seeded generator. Correlation is Pearson's r. The threshold is the chosen quantile of the admission score."
+ },
+ "bayesian-updating": {
+  "idea": [
+   "An alarm that catches 95 percent of fires can still be wrong most times it sounds. If fires are rare, the many quiet nights produce more false alarms than the few fires produce true ones.",
+   "The alarm still tells you a lot. It moves the chance from 1 percent to about 16. A second, independent alarm moves it much further."
+  ],
+  "try": [
+   "Make fires more common and watch the balance tip.",
+   "Cut false alarms from 5 percent to 1.",
+   "Sound a second alarm."
+  ],
+  "limits": [
+   "The rates are invented for teaching. In real life, treat every alarm as real.",
+   "Independence is a strong assumption. Two alarms fooled by the same toast are not two pieces of evidence."
+  ],
+  "method": "Bayes' rule: P(fire | alarms) = p·hᵏ / (p·hᵏ + (1 − p)·fᵏ), where p is the base rate, h the detection rate, f the false alarm rate and k the number of alarms."
+ }
+}

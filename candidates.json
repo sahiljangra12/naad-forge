@@ -1,0 +1,1722 @@
+{
+  "generatedAt": "2027-01-01T18:25:04Z",
+  "note": "Editorial priority only. A high score does not mean a finding is true, and no item here has been reviewed.",
+  "eligible": 120,
+  "items": [
+    {
+      "id": "740a1dc04602dc57",
+      "title": "Adjust, Stratify, or Avoid? Screening as a Collider in Lifestyle-Colorectal Cancer Epidemiology.",
+      "authors": [
+        "Abebe Z",
+        "Melaku YA"
+      ],
+      "date": "2026-12-29",
+      "doi": "10.1016/j.jclinepi.2026.112651",
+      "url": "https://europepmc.org/article/MED/43254283",
+      "publisher": "Journal of clinical epidemiology",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "retracted": false,
+      "score": 87.9,
+      "parts": {
+        "credibility": 20.0,
+        "education": 20,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 10,
+        "evidence": 6.7,
+        "timeliness": 5.0
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions misinterpret, guide, bias",
+        "relevance": "mentions health, population",
+        "visual": "mentions graph, simulation, pattern",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access no",
+        "timeliness": "3 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "646b634d97c6a666",
+      "title": "Artificial intelligence and machine-learning prediction models for angiographic no-reflow after primary percutaneous coronary intervention in ST-segment elevation myocardial infarction: a systematic review.",
+      "authors": [
+        "Mattoso SO",
+        "Ferreira MHL",
+        "Amin A",
+        "Elbana MKAA",
+        "Moustafa M",
+        "New K",
+        "Khan Z"
+      ],
+      "date": "2026-12-11",
+      "doi": "10.3389/fcvm.2026.2008848",
+      "url": "https://europepmc.org/article/MED/43246559",
+      "publisher": "Frontiers in cardiovascular medicine",
+      "evidenceType": "Systematic reviews",
+      "openAccess": true,
+      "retracted": false,
+      "score": 87.2,
+      "parts": {
+        "credibility": 25,
+        "education": 20,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.7
+      },
+      "why": {
+        "credibility": "Systematic reviews",
+        "education": "mentions guide, explain, bias",
+        "relevance": "mentions artificial intelligence",
+        "visual": "mentions graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "21 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "a154857683908b81",
+      "title": "How Uncertainty Visualization Shapes Interpretation of Comparative Results: A Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Banaszek Ł",
+        "Balcer A",
+        "Pastwa K",
+        "Stachura A",
+        "Włodarski P"
+      ],
+      "date": "2026-12-16",
+      "doi": "10.2147/clep.s644996",
+      "url": "https://europepmc.org/article/MED/43219450",
+      "publisher": "Clinical epidemiology",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "retracted": false,
+      "score": 86.4,
+      "parts": {
+        "credibility": 20.0,
+        "education": 20,
+        "relevance": 15,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 6.7,
+        "timeliness": 4.8
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions misinterpret, bias, uncertainty",
+        "relevance": "mentions public, education, policy",
+        "visual": "mentions visuali",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access no",
+        "timeliness": "16 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "4114ea33a546c45f",
+      "title": "Understanding the Inner Workings of Large Language Models in Medicine.",
+      "authors": [
+        "Fuellen G",
+        "Jarchow H",
+        "Põder JC"
+      ],
+      "date": "2026-11-26",
+      "doi": "10.12688/f1000research.178855.4",
+      "url": "https://europepmc.org/article/MED/43021783",
+      "publisher": "F1000Research",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 84.5,
+      "parts": {
+        "credibility": 20.0,
+        "education": 15.0,
+        "relevance": 15,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.5
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions understanding, explain",
+        "relevance": "mentions health, education, language model",
+        "visual": "mentions pattern",
+        "originality": "1 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "36 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "02e488e4390f4fa6",
+      "title": "Do Multimodal LLMs Understand Misleading Visualizations? Evaluating Visualization Literacy and Reasoning Errors in Chart Interpretation",
+      "authors": [
+        "Sadia Nasrin Tisha",
+        "Afrin Unnisa Syed",
+        "Tim Finin",
+        "Rebecca Marie Williams"
+      ],
+      "date": "2026-11-02",
+      "doi": "10.13016/m2jp2d-0gvn",
+      "url": "https://doi.org/10.13016/m2jp2d-0gvn",
+      "publisher": "Digital Repository at the University of Maryland (University of Maryland College Park)",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 84.2,
+      "parts": {
+        "credibility": 20.0,
+        "education": 20,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 7.5,
+        "evidence": 10.0,
+        "timeliness": 4.2
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions understanding, guide, literacy",
+        "relevance": "mentions language model",
+        "visual": "mentions visuali, chart",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "60 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "aa49c555745e582c",
+      "title": "Forecasting ENSO ‐Effect on Extreme Hot Days in Vietnam With Climate‐Uncertainty Quantification",
+      "authors": [
+        "Quyet M. Le",
+        "Ta Huu Chinh",
+        "Phong Nguyen Thanh",
+        "Truong Pham",
+        "Nam Hưng Trần",
+        "Anh Nguyen Quoc",
+        "Van Hieu Bui",
+        "Son T. Mai",
+        "Thanh‐Nhan‐Duc Tran",
+        "Duc-Anh An-Vo",
+        "Duong Tran Anh"
+      ],
+      "date": "2026-11-24",
+      "doi": "10.1002/joc.70680",
+      "url": "https://doi.org/10.1002/joc.70680",
+      "publisher": "International Journal of Climatology",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 82.0,
+      "parts": {
+        "credibility": 20.0,
+        "education": 15.0,
+        "relevance": 15,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 10.0,
+        "timeliness": 4.5
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions explain, uncertainty",
+        "relevance": "mentions climate, trust, artificial intelligence",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "38 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "a7a8ad2f470d149f",
+      "title": "Large language model developments.",
+      "authors": [
+        "Treleaven P",
+        "Sharkey E",
+        "Craciun S"
+      ],
+      "date": "2026-11-04",
+      "doi": "10.1098/rsos.252099",
+      "url": "https://europepmc.org/article/MED/42979381",
+      "publisher": "Royal Society open science",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 81.7,
+      "parts": {
+        "credibility": 20.0,
+        "education": 15.0,
+        "relevance": 15,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 10.0,
+        "timeliness": 4.2
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions understanding, bias",
+        "relevance": "mentions energy, artificial intelligence, language model",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "58 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "4d9a02fe9fba59bb",
+      "title": "VISUALIZING SOLUBILITY: A STUDY ON GIFTED STUDENTS’ GRAPH INTERPRETATION ABILITIES",
+      "authors": [
+        "Fatma Coştu"
+      ],
+      "date": "2026-10-31",
+      "doi": null,
+      "url": "https://openalex.org/W7223711798",
+      "publisher": "International Journal of New Trends in Arts, Sports & Science Education (IJTASE)",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 80.8,
+      "parts": {
+        "credibility": 20.0,
+        "education": 20,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 7.5,
+        "evidence": 6.7,
+        "timeliness": 4.2
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions misconception, understanding, guide",
+        "relevance": "mentions education",
+        "visual": "mentions visuali, graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI no, abstract yes, open access yes",
+        "timeliness": "62 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "8ecd362aa1e845f7",
+      "title": "Beyond automation bias: large language model-specific risks to clinical reasoning in emergency medicine",
+      "authors": [
+        "Sinan Paslı",
+        "Şehriban Ayar"
+      ],
+      "date": "2026-12-29",
+      "doi": "10.1136/emermed-2026-216351",
+      "url": "https://doi.org/10.1136/emermed-2026-216351",
+      "publisher": "Emergency Medicine Journal",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "retracted": false,
+      "score": 80.4,
+      "parts": {
+        "credibility": 20.0,
+        "education": 20,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 6.7,
+        "timeliness": 5.0
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions guide, literacy, bias",
+        "relevance": "mentions artificial intelligence, language model",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access no",
+        "timeliness": "3 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "b6d3d56ba05609c0",
+      "title": "Advanced Data Visualization Strategies for Communicating Complex Marketing Analytics to Executive Stakeholders",
+      "authors": [
+        "Asmita Basnet",
+        "Elebe Oghenemaiga",
+        "Uchechukwu Nkechinyere Anene"
+      ],
+      "date": "2026-09-29",
+      "doi": "10.56201/ijmcs.v10.no1.2026.pg78.116",
+      "url": "https://doi.org/10.56201/ijmcs.v10.no1.2026.pg78.116",
+      "publisher": "INTERNATIONAL JOURNAL OF MARKETING AND COMMUNICATION STUDIES",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 80.0,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 10,
+        "evidence": 10.0,
+        "timeliness": 3.7
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions uncertainty",
+        "relevance": "mentions public, artificial intelligence",
+        "visual": "mentions visuali, graph, map",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "94 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "f3d4a38ea297bd7a",
+      "title": "Research hotspots and trends in machine learning for predicting postoperative outcomes of genitourinary cancers: A visualization analysis based on knowledge graphs",
+      "authors": [
+        "YaoZhen Zhang",
+        "TengFei Zhang",
+        "XiaoMin Wei",
+        "WenJin Zhang"
+      ],
+      "date": "2026-11-26",
+      "doi": "10.1177/09287329261511193",
+      "url": "https://doi.org/10.1177/09287329261511193",
+      "publisher": "Technology and Health Care",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "retracted": false,
+      "score": 79.9,
+      "parts": {
+        "credibility": 20.0,
+        "education": 15.0,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 7.5,
+        "evidence": 6.7,
+        "timeliness": 4.5
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions understanding, guide",
+        "relevance": "mentions public, artificial intelligence",
+        "visual": "mentions visuali, graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access no",
+        "timeliness": "36 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "e6312444b69391aa",
+      "title": "Mapping the Intellectual Landscape of Large Language Model Reasoning: A Bibliometric Analysis (2023–2025)",
+      "authors": [
+        "Arpit Vyas",
+        "Priya Singh"
+      ],
+      "date": "2026-12-01",
+      "doi": "10.68708/jsrm.v1i2.07",
+      "url": "https://doi.org/10.68708/jsrm.v1i2.07",
+      "publisher": "Journal of Scholarly Research and Metrics",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 79.6,
+      "parts": {
+        "credibility": 20.0,
+        "education": 5.0,
+        "relevance": 15,
+        "originality": 15,
+        "visual": 10,
+        "evidence": 10.0,
+        "timeliness": 4.6
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "no listed terms found",
+        "relevance": "mentions public, artificial intelligence, language model",
+        "visual": "mentions graph, map, distribution",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "31 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "467af9e0cb22d373",
+      "title": "Understanding P-v alues: Interpretation and misinterpretation in educational research",
+      "authors": [
+        "Aliyu Abdulkadir Muhammad",
+        "Abbas Muhammad Labbo",
+        "Hauwa Muhammad Aliyu",
+        "Yushau Ibrahim"
+      ],
+      "date": "2026-09-14",
+      "doi": "10.64726/gjf4dx55",
+      "url": "https://doi.org/10.64726/gjf4dx55",
+      "publisher": "Aminu Kano Academic Scholars Association Multidisciplinary Journal",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 78.5,
+      "parts": {
+        "credibility": 20.0,
+        "education": 20,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 10.0,
+        "timeliness": 3.5
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions misinterpret, understanding, literacy",
+        "relevance": "mentions education",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "109 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "d2830dc268cab767",
+      "title": "The prevalence of misreporting and misinterpreting correlation coefficients in biomedical literature",
+      "authors": [
+        "Jiayang Xu",
+        "Xintong Chen",
+        "Yufeng Liu",
+        "Zhenhui Yi",
+        "Xiaoli Guo",
+        "Shanbao Tong"
+      ],
+      "date": "2026-10-22",
+      "doi": "10.1007/s44258-026-00096-4",
+      "url": "https://doi.org/10.1007/s44258-026-00096-4",
+      "publisher": "Med-X",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 77.8,
+      "parts": {
+        "credibility": 20.0,
+        "education": 20,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.0
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions misinterpret, guide, literacy",
+        "relevance": "no listed terms found",
+        "visual": "mentions pattern",
+        "originality": "2 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "71 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "24aa3440f0345d6c",
+      "title": "Simpson's Paradox, Amyloid Paradox, and Racial Differences.",
+      "authors": [
+        "Xiong C",
+        "Luo J",
+        "Lu R",
+        "Hartz S",
+        "Kukull W",
+        "Schindler SE",
+        "Balls-Berry JE",
+        "Hassenstab J",
+        "Wolk DA",
+        "Gleason CE",
+        "Johnson SC",
+        "Sperling R",
+        "Johnson K",
+        "Roberson ED",
+        "Moulder KL",
+        "Gremminger E",
+        "Agboola F",
+        "Grant EA",
+        "Hornbeck R",
+        "Massoumzadeh P",
+        "Keefe S",
+        "Dierker D",
+        "Flores S",
+        "Holtzman DM",
+        "Benzinger T",
+        "Morris JC"
+      ],
+      "date": "2026-10-01",
+      "doi": "10.1001/jamanetworkopen.2026.40868",
+      "url": "https://europepmc.org/article/MED/42944683",
+      "publisher": "JAMA network open",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 76.2,
+      "parts": {
+        "credibility": 20.0,
+        "education": 15.0,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 3.7
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions explain, paradox",
+        "relevance": "mentions education",
+        "visual": "mentions graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "92 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "0942889a1324147f",
+      "title": "Interpretation of non-statistically significant results in randomised controlled clinical trials in rehabilitation: a cross sectional analysis.",
+      "authors": [
+        "Mugnai C",
+        "Falsiroli Maistrello L",
+        "Fiacca G",
+        "Perrucchini M",
+        "Corbetta N",
+        "Amateis F",
+        "Salvioli S"
+      ],
+      "date": "2026-11-16",
+      "doi": "10.1080/10669817.2026.2759635",
+      "url": "https://europepmc.org/article/MED/43036256",
+      "publisher": "The Journal of manual & manipulative therapy",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "retracted": false,
+      "score": 76.0,
+      "parts": {
+        "credibility": 20.0,
+        "education": 20,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 6.7,
+        "timeliness": 4.4
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions misinterpret, guide, literacy",
+        "relevance": "mentions education",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access no",
+        "timeliness": "46 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "0a2301692fedf203",
+      "title": "Visualizing Uncertainty in Dispersion Forecasting: Effects on User Perceptions and Communication.",
+      "authors": [
+        "Miller H",
+        "Leadbetter S",
+        "Jenkins SC"
+      ],
+      "date": "2026-12-01",
+      "doi": "10.1111/risa.70383",
+      "url": "https://europepmc.org/article/MED/43070133",
+      "publisher": "Risk analysis : an official publication of the Society for Risk Analysis",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 75.8,
+      "parts": {
+        "credibility": 20.0,
+        "education": 15.0,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 7.5,
+        "evidence": 10.0,
+        "timeliness": 4.6
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions understanding, uncertainty",
+        "relevance": "no listed terms found",
+        "visual": "mentions visuali, graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "31 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "772c82c791fa7c18",
+      "title": "A hierarchical multimodal transformer fusion network for cyberbullying detection across social media platforms.",
+      "authors": [
+        "Zhidebayeva A",
+        "Toktarova A",
+        "Abdrakhmanov R",
+        "Berkimbayev K",
+        "Bekbolat M",
+        "Tolep A"
+      ],
+      "date": "2026-10-29",
+      "doi": "10.3389/frai.2026.1926150",
+      "url": "https://europepmc.org/article/MED/43023061",
+      "publisher": "Frontiers in artificial intelligence",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 75.4,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.1
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions explain",
+        "relevance": "mentions public, trust",
+        "visual": "mentions graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "64 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "d867b5ec32ff47fe",
+      "title": "Reading P-Values and Confidence Intervals Without Over-Claiming",
+      "authors": [
+        "Pearls Journal Editorial Office"
+      ],
+      "date": "2026-10-04",
+      "doi": "10.84242/pearlsjournal.59586",
+      "url": "https://doi.org/10.84242/pearlsjournal.59586",
+      "publisher": "Pearls Math Journal",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 75.0,
+      "parts": {
+        "credibility": 20.0,
+        "education": 20,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 10.0,
+        "timeliness": 3.8
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions guide, explain, uncertainty",
+        "relevance": "no listed terms found",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "89 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "3a55cb5c77277cb1",
+      "title": "What makes visualization literacy items difficult? A multi-instrument reanalysis",
+      "authors": [
+        "Ignacio Montalvá",
+        "José M. Pavía",
+        "Virgilio Pérez"
+      ],
+      "date": "2026-12-07",
+      "doi": "10.35564/jmbe.2026.0023",
+      "url": "https://doi.org/10.35564/jmbe.2026.0023",
+      "publisher": "Journal of Management and Business Education",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 74.7,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 7.5,
+        "evidence": 10.0,
+        "timeliness": 4.7
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions literacy",
+        "relevance": "mentions education",
+        "visual": "mentions visuali, graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "25 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "f10164dd2e1ff4cf",
+      "title": "Meta-Evaluating Machine Learning Benchmarks: Validity, Bias, and Reproducibility Across Evaluation Protocols",
+      "authors": [
+        "Hadi Prasetyo Utomo",
+        "Erwin Yulianto",
+        "Engelbert Q. Cruz"
+      ],
+      "date": "2026-12-01",
+      "doi": "10.61453/jods.v20260414",
+      "url": "https://doi.org/10.61453/jods.v20260414",
+      "publisher": "Journal of Data Science",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 74.6,
+      "parts": {
+        "credibility": 20.0,
+        "education": 15.0,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 10.0,
+        "timeliness": 4.6
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions bias, uncertainty",
+        "relevance": "mentions public",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "31 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "ec81837c0b1da784",
+      "title": "Evaluation of large language model generated responses to patient queries on temporomandibular joint replacement.",
+      "authors": [
+        "Alagarsamy R",
+        "Singh A",
+        "Chakrika H",
+        "Lal B",
+        "Roychoudhury A",
+        "Barathi A"
+      ],
+      "date": "2026-12-14",
+      "doi": "10.1016/j.jcms.2026.109984",
+      "url": "https://europepmc.org/article/MED/43186508",
+      "publisher": "Journal of cranio-maxillo-facial surgery : official publication of the European Association for Cranio-Maxillo-Facial Surgery",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "retracted": false,
+      "score": 73.9,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 15,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 6.7,
+        "timeliness": 4.8
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions understanding",
+        "relevance": "mentions public, education, trust",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access no",
+        "timeliness": "18 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "79cc49460630b0f9",
+      "title": "Preoperative Prediction of Pelvic Lymph Node Metastasis in Prostate Cancer Using Imaging-Based AI: Systematic Review and Meta-Analysis.",
+      "authors": [
+        "Zhang M",
+        "He K",
+        "Wang Q",
+        "Han J",
+        "Wu J",
+        "Zeng H",
+        "Liu Z",
+        "Shen P"
+      ],
+      "date": "2026-12-04",
+      "doi": "10.2196/102551",
+      "url": "https://europepmc.org/article/MED/43138575",
+      "publisher": "Journal of medical Internet research",
+      "evidenceType": "Meta-analyses",
+      "openAccess": true,
+      "retracted": false,
+      "score": 73.4,
+      "parts": {
+        "credibility": 25,
+        "education": 10.0,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.6
+      },
+      "why": {
+        "credibility": "Meta-analyses",
+        "education": "mentions bias",
+        "relevance": "no listed terms found",
+        "visual": "mentions graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "28 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "6b1ceab43fe36dcd",
+      "title": "Plant- and Microbial-Derived Soil Organic Carbon: Global Patterns and Divergent Climatic Associations.",
+      "authors": [
+        "Wang J",
+        "Xie X",
+        "Lin X",
+        "Pu L",
+        "Zhu L",
+        "Li Y",
+        "Wu T",
+        "Jia Z",
+        "Chen S",
+        "Cambule AH"
+      ],
+      "date": "2026-11-01",
+      "doi": "10.1111/gcb.71174",
+      "url": "https://europepmc.org/article/MED/42972986",
+      "publisher": "Global change biology",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "retracted": false,
+      "score": 73.3,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 10,
+        "evidence": 6.7,
+        "timeliness": 4.2
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions paradox",
+        "relevance": "mentions climate",
+        "visual": "mentions graph, distribution, pattern",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access no",
+        "timeliness": "61 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "ead6268130539f18",
+      "title": "No significant differences between large language model prompting strategies and human experts in summarisation of 'the formal EU-US meniscus rehabilitation consensus: An ESSKA-AOSSM-AASPT Initiative'.",
+      "authors": [
+        "Lindskog J",
+        "Öttl F",
+        "Yu Y",
+        "Paterno MV",
+        "Giordano A",
+        "Rambaud A",
+        "Prill R",
+        "Królikowska A",
+        "Samuelsson K",
+        "Hamrin Senorski E"
+      ],
+      "date": "2026-10-28",
+      "doi": "10.1002/jeo2.70964",
+      "url": "https://europepmc.org/article/MED/42953767",
+      "publisher": "Journal of experimental orthopaedics",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 72.9,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 10.0,
+        "timeliness": 4.1
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions misinterpret",
+        "relevance": "mentions trust, language model",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "65 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "390dd3364706f7b7",
+      "title": "New features of pytransform3d for robotics research: transformation graphs, uncertainty, and 3D visualization in Python",
+      "authors": [
+        "Alexander Fabisch",
+        "Mihaela Popescu"
+      ],
+      "date": "2026-10-16",
+      "doi": "10.3389/frobt.2026.1860457",
+      "url": "https://doi.org/10.3389/frobt.2026.1860457",
+      "publisher": "Frontiers in Robotics and AI",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 72.7,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 10,
+        "evidence": 10.0,
+        "timeliness": 3.9
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions uncertainty",
+        "relevance": "no listed terms found",
+        "visual": "mentions visuali, graph, simulation",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "77 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "1acb322db5e2173d",
+      "title": "Synthetic Data Generation for Machine Learning",
+      "authors": [
+        "Mantasha Najir Jamadar"
+      ],
+      "date": "2026-11-24",
+      "doi": "10.5281/zenodo.24495924",
+      "url": "https://doi.org/10.5281/zenodo.24495924",
+      "publisher": "Zenodo (CERN European Organization for Nuclear Research)",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 72.0,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.5
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions bias",
+        "relevance": "mentions health",
+        "visual": "mentions pattern",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "38 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "dc34c26f8bf54ed9",
+      "title": "Forecast-Informed Wasserstein Distributionally Robust Optimization for Capacity Investment Under Trade Policy Uncertainty",
+      "authors": [
+        "Xiaowei Li",
+        "Juliang Zhang"
+      ],
+      "date": "2026-11-18",
+      "doi": "10.3390/axioms15110863",
+      "url": "https://doi.org/10.3390/axioms15110863",
+      "publisher": "Axioms",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 71.9,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.4
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions uncertainty",
+        "relevance": "mentions policy",
+        "visual": "mentions distribution",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "44 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "8accd5908eba3603",
+      "title": "PCA-PI-PLS-ABS: A new approach for uncovering directional heterogeneity in PLS-SEM.",
+      "authors": [
+        "Mulyanto AD",
+        "Otok BW",
+        "Purnomo JDT"
+      ],
+      "date": "2026-09-25",
+      "doi": "10.1016/j.mex.2026.104177",
+      "url": "https://europepmc.org/article/MED/42866707",
+      "publisher": "MethodsX",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 71.2,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 3.7
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions paradox",
+        "relevance": "mentions population",
+        "visual": "mentions simulation",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "98 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "20456f1e6b40b1a8",
+      "title": "Reasoning, Image Input, and Prompt Language of Open-Weight Vision-Language Models on the Japanese Diagnostic Radiology Board Examination: Comparative Evaluation Study.",
+      "authors": [
+        "Sonoda Y",
+        "Yamagishi Y",
+        "Hirano Y",
+        "Miki S",
+        "Nakao T",
+        "Hanaoka S",
+        "Nomura Y",
+        "Hamada A",
+        "Kanemaru N",
+        "Miyo R",
+        "Takahashi MM",
+        "Hosoi R",
+        "Yoshikawa T",
+        "Abe O"
+      ],
+      "date": "2026-12-22",
+      "doi": "10.2196/107182",
+      "url": "https://europepmc.org/article/MED/43227339",
+      "publisher": "JMIR AI",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 71.1,
+      "parts": {
+        "credibility": 20.0,
+        "education": 5.0,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.9
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "no listed terms found",
+        "relevance": "mentions public, language model",
+        "visual": "mentions graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "10 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "a13e0605a603ed39",
+      "title": "LUCID V2X: Communication Aware, Uncertainty Certified Cooperative Multi Modal Spatiotemporal Learning for Real Time Multi Agent Trajectory Forecasting and Collision Risk under V2X Impairments",
+      "authors": [
+        "Uday Kiran Reddy B",
+        "Giri Babu Kande",
+        "Battula Tirumala Krishna"
+      ],
+      "date": "2026-12-21",
+      "doi": "10.14669/am/226414",
+      "url": "https://doi.org/10.14669/am/226414",
+      "publisher": "The Archives of Automotive Engineering/ Archiwum Motoryzacji",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 71.1,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 7.5,
+        "evidence": 10.0,
+        "timeliness": 4.8
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions uncertainty",
+        "relevance": "no listed terms found",
+        "visual": "mentions distribution, trajectory",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "11 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "6129fc2ca7a910c5",
+      "title": "Evaluation of Large Language Model Performance in China's Stomatology Attending Physician Qualification Examination: Cross-Sectional Comparative Study.",
+      "authors": [
+        "Shen W",
+        "Wang B",
+        "Zhang T",
+        "Guo Y"
+      ],
+      "date": "2026-12-17",
+      "doi": "10.2196/106193",
+      "url": "https://europepmc.org/article/MED/43204779",
+      "publisher": "JMIR formative research",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 71.0,
+      "parts": {
+        "credibility": 20.0,
+        "education": 5.0,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.8
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "no listed terms found",
+        "relevance": "mentions education, language model",
+        "visual": "mentions pattern",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "15 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "0e954c7b06428b2f",
+      "title": "Robust standard errors and confidence intervals for standardized mean difference",
+      "authors": [
+        "Metin Buluş"
+      ],
+      "date": "2026-12-01",
+      "doi": "10.1017/rsm.2026.10130",
+      "url": "https://doi.org/10.1017/rsm.2026.10130",
+      "publisher": "Research Synthesis Methods",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 70.8,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 7.5,
+        "evidence": 10.0,
+        "timeliness": 4.6
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions bias",
+        "relevance": "no listed terms found",
+        "visual": "mentions distribution, simulation",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "31 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "fd66796e8314137f",
+      "title": "MetaPCR-LLM: Universal Proof-Carrying Reasoning Across Heterogeneous Logics for Large Language Model Validation",
+      "authors": [
+        "Boris Galitsky",
+        "Vladimir Solodkin",
+        "Aleksandr Beznosikov"
+      ],
+      "date": "2026-11-10",
+      "doi": "10.3390/ai7110474",
+      "url": "https://doi.org/10.3390/ai7110474",
+      "publisher": "AI",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 70.5,
+      "parts": {
+        "credibility": 20.0,
+        "education": 5.0,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 4.3
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "no listed terms found",
+        "relevance": "mentions trust, language model",
+        "visual": "mentions graph",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "52 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "1a18e9688954e5e0",
+      "title": "Evaluation protocol bias in machine learning-based energy consumption prediction: A multi-dataset comparison of random and time-aware splitting",
+      "authors": [
+        "Hilal Gezgin"
+      ],
+      "date": "2026-12-31",
+      "doi": "10.58559/ijes.2041067",
+      "url": "https://doi.org/10.58559/ijes.2041067",
+      "publisher": "International Journal of Energy Studies",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "retracted": false,
+      "score": 70.4,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 6.7,
+        "timeliness": 5.0
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions bias",
+        "relevance": "mentions public, energy",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access no",
+        "timeliness": "1 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "7b3519d006162454",
+      "title": "Prediction intervals for random-effects meta-analysis based on confidence distributions and Edgington’s method",
+      "authors": [
+        "David Kronthaler",
+        "Leonhard Held"
+      ],
+      "date": "2026-10-07",
+      "doi": "10.1093/biomtc/ujag167",
+      "url": "https://doi.org/10.1093/biomtc/ujag167",
+      "publisher": "Biometrics",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 70.1,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 7.5,
+        "evidence": 10.0,
+        "timeliness": 3.8
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions uncertainty",
+        "relevance": "no listed terms found",
+        "visual": "mentions distribution, simulation",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "86 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "86ba5b090c432f34",
+      "title": "A checklist of scientific rigor for evaluating psychological hypotheses around the world.",
+      "authors": [
+        "Schmitt DP",
+        "Gervais WM"
+      ],
+      "date": "2026-12-07",
+      "doi": "10.1037/rev0000655",
+      "url": "https://europepmc.org/article/MED/43147622",
+      "publisher": "Psychological review",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "retracted": false,
+      "score": 70.1,
+      "parts": {
+        "credibility": 20.0,
+        "education": 15.0,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 6.7,
+        "timeliness": 4.7
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions bias, paradox",
+        "relevance": "no listed terms found",
+        "visual": "mentions pattern",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access no",
+        "timeliness": "25 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "40d68b4701c96609",
+      "title": "When illustrations mislead: cognitive load and the simple view of reading in scientific text learning.",
+      "authors": [
+        "Zhang Q",
+        "Zhang W",
+        "Yang R",
+        "Yuan M",
+        "Wang Y"
+      ],
+      "date": "2026-10-01",
+      "doi": "10.3389/fpsyg.2026.1952263",
+      "url": "https://europepmc.org/article/MED/42889387",
+      "publisher": "Frontiers in psychology",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 70.0,
+      "parts": {
+        "credibility": 20.0,
+        "education": 15.0,
+        "relevance": 3.8,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 10.0,
+        "timeliness": 3.7
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions understanding, explain",
+        "relevance": "no listed terms found",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "92 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "437b8459c7b52282",
+      "title": "The economics of accuracy for medical reasoning with large language models",
+      "authors": [
+        "Kiran D. Bhattacharyya",
+        "Sreeram Kamabattula"
+      ],
+      "date": "2026-09-18",
+      "doi": "10.1371/journal.pdig.0001182",
+      "url": "https://doi.org/10.1371/journal.pdig.0001182",
+      "publisher": "PLOS Digital Health",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 69.8,
+      "parts": {
+        "credibility": 20.0,
+        "education": 5.0,
+        "relevance": 11.2,
+        "originality": 15,
+        "visual": 5.0,
+        "evidence": 10.0,
+        "timeliness": 3.6
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "no listed terms found",
+        "relevance": "mentions health, language model",
+        "visual": "mentions pattern",
+        "originality": "4 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "105 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "60-second film"
+      ],
+      "state": "Screening"
+    },
+    {
+      "id": "ff8a073bca653919",
+      "title": "Assessing Algorithmic Bias in Machine Learning-Based Student Performance Prediction",
+      "authors": [
+        "Mustafa A. Feath"
+      ],
+      "date": "2026-11-26",
+      "doi": "10.30837/pt.2026.2.06",
+      "url": "https://doi.org/10.30837/pt.2026.2.06",
+      "publisher": "Problemi telekomunìkacìj",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "retracted": false,
+      "score": 69.5,
+      "parts": {
+        "credibility": 20.0,
+        "education": 10.0,
+        "relevance": 7.5,
+        "originality": 15,
+        "visual": 2.5,
+        "evidence": 10.0,
+        "timeliness": 4.5
+      },
+      "why": {
+        "credibility": "Peer-reviewed research",
+        "education": "mentions bias",
+        "relevance": "mentions education",
+        "visual": "no listed terms found",
+        "originality": "0 citations: less covered scores higher",
+        "evidence": "DOI yes, abstract yes, open access yes",
+        "timeliness": "36 days old"
+      },
+      "meetsMinimumEvidence": true,
+      "formats": [
+        "Research Decoded story",
+        "Interactive demonstration"
+      ],
+      "state": "Screening"
+    }
+  ]
+}

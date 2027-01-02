@@ -1,0 +1,84 @@
+Three Ways to Be Misled
+NaadForge, descriptive transcript
+
+[00:00] Opening title
+(On screen: One string divides into three. The title appears between them.)
+
+[00:07] A geyser at night
+(On screen: A particle geyser rises against a star field.)
+How long will you wait to see Old Faithful erupt?
+In a classic record of 272 eruptions, the average wait was 71 minutes.
+
+[00:17] Every wait becomes a grain
+(On screen: Each grain lands on a line marked in minutes and stacks up.)
+So, plan for 71?
+Here is every wait in that record. Each grain of light is one eruption.
+
+[00:24] The valley between
+(On screen: Two hills of light with a gap between them. A thin line marks the average, in the gap.)
+They fall into two groups. One near 54 minutes. One near 80.
+And the average lands in the valley between them.
+Only 19 of the 272 waits fell between 69 and 73 minutes.
+
+[00:38] Two rhythms
+(On screen: The same grains lift and separate by eruption length: short on one side, long on the other.)
+The geyser was keeping two rhythms.
+After a short eruption, the next wait averaged 54 minutes. After a long one, 80.
+
+[00:47] Ask for the shape
+(On screen: The grains settle back into two hills. The average line fades.)
+The average was not wrong. It just could not show you the shape.
+So before you trust an average, ask to see what it is averaging.
+
+[00:55] Six false statements
+(On screen: Six strings light up, one per statement. Three and then part of a fourth glow as if accepted.)
+Researchers once showed 120 other researchers six statements about a confidence interval.
+All six were false. On average, people endorsed more than three.
+
+[01:07] One sample, one interval
+(On screen: A vertical beam of light stands for the true value. A horizontal string crosses it.)
+So here is what one really is. Suppose there is a true value. In real life, you never see it.
+Take a sample, and build an interval around its average. This one caught the truth.
+
+[01:19] A hundred studies
+(On screen: A hundred strings stack from top to bottom. Each one that crosses the beam rings. One misses.)
+Do it again, with a new sample. And again. The interval moves. The truth does not.
+In this run of 100 simulated studies, 99 caught it. A lucky run.
+
+[01:30] Ten thousand studies
+(On screen: Ten thousand points of light, 505 of them orange.)
+Run it 10,000 times, and 9,495 catch it. That is the 95 percent.
+
+[01:38] One interval in your hand
+(On screen: The field fades to a single string. The beam is gone.)
+It describes the method, not the single interval in your hand.
+From inside one study, a hit and a miss look the same. And all of it depends on the assumptions behind the method.
+
+[01:50] A planet and a line
+(On screen: NASA's composite view of Earth. A line of light traces the temperature record beneath it.)
+This is NASA's record of global temperature. 146 years, one line.
+Watch it tell you three different stories.
+
+[01:59] Story one
+(On screen: The axis stretches to plus and minus ten degrees and the line goes flat.)
+Story one. Stretch the axis to plus and minus ten degrees, and it looks as if nothing happened.
+
+[02:06] Story two
+(On screen: The frame closes on 2016 to 2022 and a falling trend line appears.)
+Story two. Keep only 2016 to 2022, and the trend points down.
+
+[02:12] Only the frame
+(On screen: The frame itself glows. Seven points sit inside it, the rest wait outside.)
+Not one number was changed. Only the frame around them.
+
+[02:16] The whole record
+(On screen: All 146 years on an axis that fits, with NASA's uncertainty range and the 1975 to 2025 trend.)
+Now the whole record, on an axis that fits it. Since 1975, the trend is about 0.2 °C per decade.
+And that seven-year dip? Its uncertainty runs from falling to rising. Too wide to call a direction.
+
+[02:33] Three checks
+(On screen: Three marks light up on the chart: the axis end, the missing years, the source.)
+So when a graph surprises you, check where the axis ends, which years are missing, and where the data came from.
+
+[02:40] Credits and sources
+(On screen: A list of credits and sources, then the NaadForge symbol.)

@@ -1,0 +1,21 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import { live, research, series, topics, url, link, KIND, media, day } from "../../lib/content";
+const items = [...live.map((p) => ({ t: p.title, d: p.dek, k: KIND[p.type], s: p.series, u: link(p), tp: p.topics, date: p.publishedAt, x: media[p.slug]?.lines.map((l) => l.text).join(" ") ?? "" })), ...research.map((r) => ({ t: r.title, d: r.summary, k: "Research summary", s: "research-decoded", u: `research/${r.slug}/`, tp: r.topics, date: r.publishedAt, x: [r.question, r.method, ...r.findings].join(" ") }))];
+const kinds = [...new Set(items.map((i) => i.k))], used = topics.filter((t) => items.some((i) => i.tp.includes(t.slug))), us = series.filter((s) => items.some((i) => i.s === s.slug));
+---
+<Base title="Archive" description="Search every NaadForge film, visual, story and research summary, transcripts included." path="archive/">
+  <Phead title="Everything so far" lede="Search titles, descriptions and the words spoken in the films." />
+  <div class="wrap section" style="padding-top:0">
+    <form class="af" role="search" data-search><div class="q"><label for="q">Search</label><input id="q" name="q" type="search" autocomplete="off" /></div>
+      <div><label for="k">Kind</label><select id="k" name="k"><option value="">All</option>{kinds.map((k) => <option>{k}</option>)}</select></div><div><label for="s">Series</label><select id="s" name="s"><option value="">All</option>{us.map((s) => <option value={s.slug}>{s.name}</option>)}</select></div><div><label for="t">Subject</label><select id="t" name="t"><option value="">All</option>{used.map((t) => <option value={t.slug}>{t.name}</option>)}</select></div></form>
+    <p role="status" class="muted" data-count style="margin-block:1.25rem">{items.length} pieces</p>
+    <h2 class="vh">Results</h2>
+    <ul class="al">{items.map((i) => <li data-k={i.k} data-s={i.s} data-t={i.tp.join(" ")} data-x={`${i.t} ${i.d} ${i.x}`.toLowerCase()}><h3><a href={url(i.u)}>{i.t}</a></h3><p>{i.d}</p><p class="small muted">{i.k}. {series.find((s) => s.slug === i.s)!.name.replace(/[^?]$/, "$&.")} {day(i.date)}.</p><p class="small hit" hidden></p></li>)}</ul>
+    <div data-none hidden class="empty"><p>Nothing matches. Try a shorter word, or clear the filters.</p><button type="button" class="btn quiet" data-clear style="margin-top:1rem">Clear search</button></div>
+  </div>
+</Base>
+<script>import "../../search/archive";</script>
+<style>.af { display: grid; grid-template-columns: 2fr repeat(3, 1fr); gap: 1rem; } .af label { display: block; font-size: var(--t-small); margin-bottom: .35rem; } .af input, .af select { width: 100%; min-height: 3rem; background: var(--raised); border: 1px solid #6b6b6b; border-radius: 2px; padding: .4rem .8rem; } @media (max-width: 60rem) { .af { grid-template-columns: 1fr 1fr; } .q { grid-column: 1 / -1; } } @media (max-width: 26rem) { .af { grid-template-columns: 1fr; } }
+.al { list-style: none; padding: 0; } .al li { border-top: 1px solid var(--rule); padding-block: 1.4rem; } .al p { margin-top: .35rem; max-width: 70ch; } .hit { color: var(--amber); } .hit[hidden] { display: none; }</style>

@@ -1,0 +1,978 @@
+{
+  "source": "crossref",
+  "fetchedAt": "2027-01-01T18:24:38Z",
+  "since": "2026-09-03",
+  "items": [
+    {
+      "origin": "crossref",
+      "title": "Errors in Confidence Intervals",
+      "authors": [],
+      "date": "2026-10-27",
+      "doi": "10.1001/jama.2026.20187",
+      "url": "https://doi.org/10.1001/jama.2026.20187",
+      "publisher": "JAMA",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:32Z",
+      "id": "6b62938f23f8539e"
+    },
+    {
+      "origin": "crossref",
+      "title": "Confidence intervals",
+      "authors": [
+        ""
+      ],
+      "date": "2026-10-29",
+      "doi": "10.69645/higg6107",
+      "url": "https://doi.org/10.69645/higg6107",
+      "publisher": "The Biomedical & Life Sciences Collection",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:32Z",
+      "id": "1fd111c7fa32adc7"
+    },
+    {
+      "origin": "crossref",
+      "title": "Approximate omitted variable bias-adjusted confidence intervals",
+      "authors": [
+        "Deepankar Basu"
+      ],
+      "date": "2026-10",
+      "doi": "10.1016/j.econlet.2026.113248",
+      "url": "https://doi.org/10.1016/j.econlet.2026.113248",
+      "publisher": "Economics Letters",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:32Z",
+      "id": "eb6c0288eb83df96"
+    },
+    {
+      "origin": "crossref",
+      "title": "Reading P-Values and Confidence Intervals Without Over-Claiming",
+      "authors": [
+        "Pearls Journal Editorial Office"
+      ],
+      "date": "2026-10-04",
+      "doi": "10.84242/pearlsjournal.59586",
+      "url": "https://doi.org/10.84242/pearlsjournal.59586",
+      "publisher": "Pearls Math Journal",
+      "abstract": "Statistical significance is the most used and most misunderstood idea in empirical manuscripts. Authors write that a result \"proves\" a hypothesis because p is below 0.05, or that there is \"no effect\" because it is above. Neither statement follows. This guide explains in plain terms what a p-value and a confidence interval do and do not say, sets out the misreadings that reviewers most often have to correct, and recommends a way of reporting results that puts the size of an effect and its uncertainty ahead of a verdict of significant or not significant. It is written for authors who use statistical tests in their work without being statisticians, and it requires no mathematics beyond what those tests already assume.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:32Z",
+      "id": "d867b5ec32ff47fe"
+    },
+    {
+      "origin": "crossref",
+      "title": "Lognormal distribution - Confidence Intervals for the Mean",
+      "authors": [
+        "Prasanth Sambaraju"
+      ],
+      "date": "2026-10-26",
+      "doi": "10.37119/jpss2026.v24i2.1123",
+      "url": "https://doi.org/10.37119/jpss2026.v24i2.1123",
+      "publisher": "Journal of Probability and Statistical Science",
+      "abstract": "Lognormal distributions are used in modelling continuous random variables which are greater than or equal to zero. A lognormal distribution can be converted into a normal distribution by logarithmic transformation of the random variable. Lognormal distributions are used in medicine to model latent periods of infectious disease, and in environmental sciences to estimate the distribution of particle size. The manuscript describes an approach to compute the confidence intervals for the mean of lognormal distribution using the loglikelihood ratio method. Simulations were used to evaluate the coverage probability for different sample sizes and the results obtained were compared with different reported methods.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:32Z",
+      "id": "d371745a5d9149cf"
+    },
+    {
+      "origin": "crossref",
+      "title": "A Diagnostic Function for the Accuracy of Bootstrap Confidence Intervals",
+      "authors": [
+        "Bradley Efron"
+      ],
+      "date": "2026-11-01",
+      "doi": "10.1214/25-sts1009",
+      "url": "https://doi.org/10.1214/25-sts1009",
+      "publisher": "Statistical Science",
+      "abstract": "The standard intervals, a point estimate plus or minus some multiple of standard error, are mainstays of statistical practice. They are easy to calculate in most situations, while providing first-order asymptotic accuracy, but can be quite inaccurate in realistic applications. The bca system of bootstrap confidence intervals offers second-order accuracy, often a substantial improvement. These intervals are based on an implied transformation to a normal translation family. Is this justified? This paper implements a diagnostic function to answer the question. In any one application it produces a data-based estimate of accuracy for the bca intervals. The method applies to both parametric and nonparametric situations, and is particularly easy to use in the latter, requiring no special programming from the user.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:32Z",
+      "id": "75150911a97588dd"
+    },
+    {
+      "origin": "crossref",
+      "title": "Robust standard errors and confidence intervals for standardized mean difference",
+      "authors": [
+        "Metin Buluş"
+      ],
+      "date": "2026-12-01",
+      "doi": "10.1017/rsm.2026.10130",
+      "url": "https://doi.org/10.1017/rsm.2026.10130",
+      "publisher": "Research Synthesis Methods",
+      "abstract": "Abstract The standardized mean difference (SMD) is a widely used effect size metric for assessing intervention effects in experimental designs and for quantifying disparities in observational studies. Its central role in inference, power, and meta-analysis demands robust standard errors and confidence intervals (CIs) that remain reliable even when group variances differ and outliers are present. To address this, I proposed heteroskedasticity -consistent (HC) standard errors for the SMD and enhanced their robustness using trimmed means and Winsorized variances (HC|TW). In total, seven HC and seven HC|TW estimators were evaluated through extensive Monte Carlo simulations, varying effect size, sample size, variance and sample size ratios, and outcome distribution shape. Additional comparisons included CI construction methods (normal approximation, central t- distribution, lambda-prime distributions) and bootstrap approaches (percentile and bias-corrected accelerated). For single-study inference with normally distributed outcomes, HC0, HC1, and HC2 standard errors, combined with CIs constructed from the central t -distribution, achieved the highest power while providing the most accurate and stable estimates of coverage, Type I error, and power. Under symmetric contamination (mixture-normal outcomes), the HC0|TW standard errors produced better coverage rates. For severely skewed non-normal distributions, the bias-corrected and accelerated nonparametric bootstrap method combined with TW estimators consistently produced the best coverage rates. For meta-analytic inference with normally distributed outcomes, the SMD paired with the HC0 estimator achieved the best balance between bias in the within- and between-study variance estimates while providing the most accurate estimates of I 2 ${I}^2$ upper I squared across conditions. Finally, implications for statistical inference, power, and meta-analysis were discussed.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by/4.0",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:32Z",
+      "id": "0e954c7b06428b2f"
+    },
+    {
+      "origin": "crossref",
+      "title": "Prediction intervals for random-effects meta-analysis based on confidence distributions and Edgington’s method",
+      "authors": [
+        "David Kronthaler",
+        "Leonhard Held"
+      ],
+      "date": "2026-10-07",
+      "doi": "10.1093/biomtc/ujag167",
+      "url": "https://doi.org/10.1093/biomtc/ujag167",
+      "publisher": "Biometrics",
+      "abstract": "ABSTRACT Statistical inference about the average effect in random-effects meta-analysis has been considered insufficient in the presence of substantial between-study heterogeneity. Predictive distributions are well suited for quantifying heterogeneity since they are interpretable on the effect scale and provide clinically relevant information about future events. We construct predictive distributions accounting for uncertainty through confidence distributions from Edgington’s p-value combination method and the generalized heterogeneity statistic. Simulation results suggest that 95% prediction intervals typically achieve nominal coverage when more than three studies are available and effectively reflect skewness of effect estimates in scenarios with 20 or fewer studies. Formulations that ignore uncertainty in heterogeneity estimation typically fail to achieve correct coverage, underscoring the need for this adjustment in random-effects meta-analysis.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:32Z",
+      "id": "7b3519d006162454"
+    },
+    {
+      "origin": "crossref",
+      "title": "A cognitive mathematical modeling method for comparing stacked bar graphs in descriptive visual data science",
+      "authors": [
+        "Ronaldo Vigo",
+        "Abigail Bartlett"
+      ],
+      "date": "2026-11-04",
+      "doi": "10.1177/14738716261496519",
+      "url": "https://doi.org/10.1177/14738716261496519",
+      "publisher": "Information Visualization",
+      "abstract": "A great deal of research in data science has been devoted to data visualization techniques but not to their effectiveness from a perceptual, and more generally, cognitive standpoint. This is important because the way that human observers perceive and judge the graphic representation of numerical data can ultimately determine its interpretation. As proof of concept, we introduce and test a quantitative method for replacing human judges in the comparative assessment of simple stacked bar graphs (SBGs). As suggested, the method involves the application of Shepard’s similarity assessment model, a well-known cognitive mathematical model which determines similarities between exemplars as a function of their distance in psychological space. In addition, the method involves a simple technique for transforming each SBG into an appropriate representation that makes the application of the model possible and a cognitively meaningful method for scaling the representation. Specifically, the method assumes that humans form a psychological distance baseline (computed as a median or a mean across the SBGs) as the basis for scaling the representation. The effectiveness of the method was tested with an experiment on similarity judgments between SBGs. Results indicate that our method effectively predicts people’s similarity judgments with respect to pairs of SBGs ( r 2 = 0.88, p",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://journals.sagepub.com/page/policies/text-and-data-mining-license",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:33Z",
+      "id": "4246abf6ca8fe440"
+    },
+    {
+      "origin": "crossref",
+      "title": "Relationship analysis and visualization of research prompts using AI-based semantic topic modeling and knowledge graphs",
+      "authors": [
+        "Muzeyyen Bulut Ozek",
+        "Bihter Das"
+      ],
+      "date": "2026-12",
+      "doi": "10.1016/j.teler.2026.100382",
+      "url": "https://doi.org/10.1016/j.teler.2026.100382",
+      "publisher": "Telematics and Informatics Reports",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:33Z",
+      "id": "4c0a290d01037c30"
+    },
+    {
+      "origin": "crossref",
+      "title": "New features of pytransform3d for robotics research: transformation graphs, uncertainty, and 3D visualization in Python",
+      "authors": [
+        "Alexander Fabisch",
+        "Mihaela Popescu"
+      ],
+      "date": "2026-10-16",
+      "doi": "10.3389/frobt.2026.1860457",
+      "url": "https://doi.org/10.3389/frobt.2026.1860457",
+      "publisher": "Frontiers in Robotics and AI",
+      "abstract": "Rigid transformations in three dimensions (3D) are fundamental tools in robotics, computer vision and graphics, and physics simulation. However, there are many pitfalls for practitioners: various alternative representations of rigid transformations and uncertainty, each with its own competing conventions, sometimes without clear documentation, ambiguities in representations, singularities, and difficulties in handling many transformations in complex systems. This article presents the new features of pytransform3d , a Python library for working with rigid transformations in 3D that helps tackle these difficulties. Specifically, we show applications of its new batch data processing functions, uncertainty propagation, and 3D visualization. Furthermore, we present applications of its transformation graph TransformManager , a tool inspired by tf of the Robot Operating System (ROS), which has a subclass for loading robot kinematics and a new subclass that handles time-varying transformations. In examples from imitation learning, kinematics, state estimation, and log data processing, we demonstrate these features and show that only a few lines of code are sufficient to solve these complex problems correctly. The explicit terminology of the library makes this code readable and reviewable. The library has 100% test coverage of its core features, has a broader feature set than comparable libraries, and handles batch processing of spatial data in fewer lines of code and faster than its alternatives.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:33Z",
+      "id": "390dd3364706f7b7"
+    },
+    {
+      "origin": "crossref",
+      "title": "CHRONOS: An AI-Powered Kernel Monitoring and Attack Visualization Platform Using eBPF Telemetry and Behavioural Graphs",
+      "authors": [
+        "Asuwath Kumaresh V, Jesvin Bruce J, P. Sai Mounisha"
+      ],
+      "date": "2026-10-28",
+      "doi": "10.48175/ijarsct-40338",
+      "url": "https://doi.org/10.48175/ijarsct-40338",
+      "publisher": "International Journal of Advanced Research in Science Communication and Technology",
+      "abstract": "Security tools generate many endpoint alerts that analysts must correlate manually to understand an intrusion. This paper presents CHRONOS, an AI-assisted kernel-monitoring and attack-visualization platform that links low-level Linux telemetry to interpretable behavioural context. The design combines eBPF event collection, schema normalization, optional Kafka streaming, PostgreSQL/TimescaleDB storage, a time-aware NetworkX behavioural graph, rule- and model-assisted threat analysis, evidence-linked MITRE ATT&CK mapping, template-based narration and a React dashboard. A policy-gated response design keeps human approval before disruptive action. We describe the architecture, graph model, workflow, prototype components and a layered verification plan. CHRONOS is a research prototype; no accuracy, latency or overhead figures are claimed because reproducible measurements have not yet been collected. Its contribution is a traceability-first design in which every finding and narrative statement links to source events",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:33Z",
+      "id": "af4c286b54dbefa1"
+    },
+    {
+      "origin": "crossref",
+      "title": "VISUALIZATION OF DIFFERENCES BETWEEN PROGRAM CODE REPOSITORIES AS GRAPHS: PRACTICAL APPLICATION EXPERIENCE",
+      "authors": [
+        "Anton P. Chupinin",
+        "Oleg A. Sychev"
+      ],
+      "date": "2026-09-29",
+      "doi": "10.35211/2500-2635-2026-3-67-75-85",
+      "url": "https://doi.org/10.35211/2500-2635-2026-3-67-75-85",
+      "publisher": "PRIMO ASPECTU",
+      "abstract": "When teaching version control systems, it is necessary to compare student repositories (storage of all software code changes) with reference problem solutions. Due to the non-linear commit (fixed software code change) history, visual comparison of repositories requires significant time and high concentration. This article presents the results of testing two approaches for comparing two repositories: displaying two graphs on a single screen and displaying an integrated graph (a unified graph with change highlighting). The analysis of quantitative and qualitative metrics of user experience will help improve the interface of an online tutor for learning operating version control systems.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:33Z",
+      "id": "f47917eb176429c7"
+    },
+    {
+      "origin": "crossref",
+      "title": "An integrated augmented reality (AR) and embedded electronics-based toolkit for improved visualization and understanding of network graphs",
+      "authors": [
+        "Julian Kim",
+        "Clayton Colson",
+        "Alex Fatemi",
+        "Patrick Dudas",
+        "Guha Manogharan",
+        "Jessica Menold",
+        "Yogasudha Veturi"
+      ],
+      "date": "2026-09-22",
+      "doi": "10.1038/s41598-026-69228-5",
+      "url": "https://doi.org/10.1038/s41598-026-69228-5",
+      "publisher": "Scientific Reports",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by-nc-nd/4.0",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:33Z",
+      "id": "b7a68c7e8c97bcec"
+    },
+    {
+      "origin": "crossref",
+      "title": "Research hotspots and trends in machine learning for predicting postoperative outcomes of genitourinary cancers: A visualization analysis based on knowledge graphs",
+      "authors": [
+        "YaoZhen Zhang",
+        "TengFei Zhang",
+        "XiaoMin Wei",
+        "WenJin Zhang"
+      ],
+      "date": "2026-11-26",
+      "doi": "10.1177/09287329261511193",
+      "url": "https://doi.org/10.1177/09287329261511193",
+      "publisher": "Technology and Health Care",
+      "abstract": "Abstract. Background Machine learning has been increasingly applied to predicting postoperative outcomes in genitourinary cancers. However, a comprehensive understanding of the research landscape, major hotspots, and emerging trends in this field remains limited. Objective To analyse the research status, hotspots and future trends of machine learning in predicting postoperative outcomes of genitourinary cancers. Methods English-language studies published up to 30 May 2026 were retrieved from the Web of Science Core Collection. Annual publication trends were analysed using Excel, and VOSviewer and CiteSpace were used to visualise authors, countries, institutions, co-cited references and keywords. Results A total of 296 publications were included. Annual publication output showed an overall upward trend from 2021 to 2025, with a marked increase in 2025. China and the United States were the leading contributors, followed by England and Italy. The University of Texas System, Sun Yat-sen University, and the University of California System were among the most productive institutions. Co-citation analysis identified an interdisciplinary knowledge base encompassing cancer epidemiology, clinical guidelines, prognostic risk assessment, radiomics, and artificial intelligence. Keyword analyses highlighted machine learning, prostate cancer, deep learning, prognosis, and survival prediction as prominent research themes, with increasing attention to model evaluation, survival outcomes, and treatment planning. Conclusion The bibliometric findings suggest increasing research attention to multimodal data integration, external validation, and clinical translation. However, further prospective studies are needed to establish whether these developments translate into meaningful improvements in clinical decision-making and patient outcomes.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://journals.sagepub.com/page/policies/text-and-data-mining-license",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:33Z",
+      "id": "f3d4a38ea297bd7a"
+    },
+    {
+      "origin": "crossref",
+      "title": "Exclusive: Sham scientific societies are misleading star researchers",
+      "authors": [
+        "Max Kozlov"
+      ],
+      "date": "2026-09-25",
+      "doi": "10.1038/d41586-026-02980-w",
+      "url": "https://doi.org/10.1038/d41586-026-02980-w",
+      "publisher": "Nature",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:33Z",
+      "id": "45319f79462a1042"
+    },
+    {
+      "origin": "crossref",
+      "title": "Meta-Evaluating Machine Learning Benchmarks: Validity, Bias, and Reproducibility Across Evaluation Protocols",
+      "authors": [
+        "Hadi Prasetyo Utomo",
+        "Erwin Yulianto",
+        "Engelbert Q. Cruz"
+      ],
+      "date": "2026-12-01",
+      "doi": "10.61453/jods.v20260414",
+      "url": "https://doi.org/10.61453/jods.v20260414",
+      "publisher": "Journal of Data Science",
+      "abstract": "Machine learning benchmarks are widely used to compare algorithms and support claims of methodological progress, although their validity, bias, and reproducibility are rarely assessed within a unified framework. This study developed a meta-evaluation framework covering four dimensions: construct validity, dataset and sampling bias, protocol sensitivity, and reporting reproducibility. The framework was applied to four public tabular classification benchmarks—Census Income, Bank Marketing, Dry Bean, and Covertype—using logistic regression, histogram-based gradient boosting, and multilayer perceptron models. Each model was evaluated across 10 random seeds, 3 data-partition configurations, and 3 preprocessing variants, yielding 1,080 final test evaluations. Performance was assessed using macro-averaged F1 score, confidence intervals, coefficients of variation, effect sizes, and Kendall’s rank correlation. Reporting reproducibility achieved the strongest audit scores, ranging from 81% to 91%, while dataset and sampling bias represented the most substantial limitations. Gradient boosting achieved the highest mean macro-F1 score across all benchmarks, although the top-ranked model changed in 11.1% to 35.6% of protocol configurations. Rank stability was highest for Dry Bean and lowest for Bank Marketing. These findings demonstrate that benchmark conclusions are influenced by dataset characteristics and evaluation decisions in addition to algorithmic capability. Reliable model comparison therefore requires repeated evaluation, uncertainty reporting, rank-stability analysis, and complete documentation of datasets, preprocessing procedures, and experimental configurations",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:35Z",
+      "id": "f10164dd2e1ff4cf"
+    },
+    {
+      "origin": "crossref",
+      "title": "HYBRID FEATURE SELECTION AND MACHINE LEARNING-BASED HYBRID FEATURE SELECTION AND MACHINE LEARNING-BASED COMPARATIVE ANALYSIS FOR CERVICAL CANCER PREDICTION",
+      "authors": [
+        "MITHUN BISWAS",
+        "AVIJIT KUMAR CHAUDHURI",
+        "SUSHMITA CHAUDHARI"
+      ],
+      "date": "2026-10-14",
+      "doi": "10.36094/sc.v92.2026.hybrid_feature_selection_and_machine_learning.biswas.638",
+      "url": "https://doi.org/10.36094/sc.v92.2026.hybrid_feature_selection_and_machine_learning.biswas.638",
+      "publisher": "Science and Culture",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:35Z",
+      "id": "2e56f71cffb69526"
+    },
+    {
+      "origin": "crossref",
+      "title": "Evaluation protocol bias in machine learning-based energy consumption prediction: A multi-dataset comparison of random and time-aware splitting",
+      "authors": [
+        "Hilal Gezgin"
+      ],
+      "date": "2026-12-31",
+      "doi": "10.58559/ijes.2041067",
+      "url": "https://doi.org/10.58559/ijes.2041067",
+      "publisher": "International Journal of Energy Studies",
+      "abstract": "Machine learning models are increasingly used for energy consumption prediction, but their reported performance is sensitive to both modeling choices and evaluation design. In temporally ordered data, the train-test splitting strategy is particularly consequential because random splitting may yield overly optimistic estimates of performance on future, unseen periods. This study systematically investigates evaluation protocol bias by comparing matched random and time- aware data splitting across two publicly available energy consumption datasets, four prediction tasks, and four machine learning models: Ridge Regression, Random Forest, XGBoost, and LightGBM. A five-fold expanding window evaluation was used for the time-aware protocol, while matched random evaluations preserved the same observation horizon and train-test sizes and were repeated using five random seeds per fold. Model performance was assessed using the coefficient of determination (R²), mean absolute error (MAE), and root mean squared error (RMSE). Across all 80 examined fold-level model task comparisons, the random-split R² estimate exceeded the corresponding time-aware estimate. The mean R² gap varied substantially across prediction tasks, ranging from 0.285 for Tetouan Zone 1 to 1.755 for Tetouan Zone 3, indicating that the magnitude of evaluation optimism is strongly task-dependent. Tree-based ensemble models achieved high apparent performance under random splitting but exhibited substantially larger degradation under time-aware evaluation than Ridge Regression in several tasks. Diagnostic analyses identified substantial temporal shifts and systematic prediction bias in periods characterized by severe deterioration in time-aware predictive performance. These findings demonstrate that random train-test evaluation can substantially overstate the temporal generalization performance of energy-consumption prediction models and highlight the importance of chronologically ordered evaluation protocols for obtaining more realistic estimates of future predictive performance.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:35Z",
+      "id": "1a18e9688954e5e0"
+    },
+    {
+      "origin": "crossref",
+      "title": "Breast cancer classification using blood biomarkers: a feature selection-driven machine learning evaluation",
+      "authors": [
+        "Anurag Jagetiya",
+        "Pankaj Dadheech",
+        "Ashish Jakhetiya"
+      ],
+      "date": "2027",
+      "doi": "10.53388/bmec2027018",
+      "url": "https://doi.org/10.53388/bmec2027018",
+      "publisher": "Biomedical Engineering Communications",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:35Z",
+      "id": "a34fc92a02a95922"
+    },
+    {
+      "origin": "crossref",
+      "title": "Machine learning for precision blood donor recruitment: Mitigating selection bias and recruitment fatigue",
+      "authors": [
+        "Jiayi Sun",
+        "Jun Xu",
+        "Yu Zhang",
+        "Xiuwen Ni",
+        "Yujun Ge",
+        "Qingwei Zhang",
+        "Xingxing Chen"
+      ],
+      "date": "2026-12-09",
+      "doi": "10.1111/vox.70439",
+      "url": "https://doi.org/10.1111/vox.70439",
+      "publisher": "Vox Sanguinis",
+      "abstract": "Abstract Background and Objectives Blood donor recruitment using electronic health records (EHRs) frequently faces challenges from extreme data sparsity and missing‐not‐at‐random (MNAR) sample selection bias. This study aimed to develop a causal machine learning approach that corrects this bias to robustly predict donor response willingness and potential donation volume. Materials and Methods This retrospective study analyzed 737,873 real‐world, longitudinal short messaging service (SMS) intervention instances collected from a regional blood center between January 2023 and August 2025. We proposed a causal machine learning framework, the joint deep Heckman ordinal network (JDHON), designed to automatically correct for selection bias without relying on explicit instrumental variables (IVs). The model's predictive performance and clinical utility were evaluated using both observational clinical data and a semi‐synthetic dataset. Results JDHON successfully mitigated multi‐task negative transfer in sparse data environments. The model significantly enhanced the identification of high‐potential donors, achieving a Lift@Top1% of 26.9 and a return on intervention (ROI) of 171.1 mL of whole blood collected per Renminbi (RMB) of intervention expenditure (equivalent to 85.55 L across ~237 donations per 1000 SMS). Furthermore, causal analysis quantified a hidden negative selection bias: donor response rates dropped sharply after exceeding six cumulative interventions, providing empirical evidence consistent with the “recruitment fatigue” hypothesis among high‐capacity core donors. Conclusion By effectively mitigating selection bias without explicit IVs, this machine learning approach accurately identifies high‐return donors. Quantifying the critical threshold for recruitment fatigue provides actionable support for blood centers to implement personalized rest periods, thereby protecting donor retention and optimizing precision marketing strategies.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "http://onlinelibrary.wiley.com/termsAndConditions#vor",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:35Z",
+      "id": "fe97b8034b3cb27a"
+    },
+    {
+      "origin": "crossref",
+      "title": "Predicting the dataset-level utility of feature-selection portfolio search",
+      "authors": [
+        "Itamar Elmakias",
+        "Dan Vilenchik"
+      ],
+      "date": "2026-12",
+      "doi": "10.1016/j.mlwa.2026.101053",
+      "url": "https://doi.org/10.1016/j.mlwa.2026.101053",
+      "publisher": "Machine Learning with Applications",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:35Z",
+      "id": "98d50f7a4bdc4ef5"
+    },
+    {
+      "origin": "crossref",
+      "title": "Machine learning with meta-heuristic feature selection for actinide formation energy and band gap prediction: Quantifying evaluation bias in two-stage materials-property models",
+      "authors": [
+        "Frendy Jaya Kusuma",
+        "Saifuddin Aziz",
+        "Bidhari Pidhatika",
+        "I Wayan Ngarayana",
+        "Anhar Riza Antariksawan"
+      ],
+      "date": "2027-01",
+      "doi": "10.1016/j.physb.2026.419585",
+      "url": "https://doi.org/10.1016/j.physb.2026.419585",
+      "publisher": "Physica B: Condensed Matter",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:35Z",
+      "id": "b71ca26382a0b7b4"
+    },
+    {
+      "origin": "crossref",
+      "title": "Assessing Algorithmic Bias in Machine Learning-Based Student Performance Prediction",
+      "authors": [
+        "Mustafa A. Feath"
+      ],
+      "date": "2026-11-26",
+      "doi": "10.30837/pt.2026.2.06",
+      "url": "https://doi.org/10.30837/pt.2026.2.06",
+      "publisher": "Problemi telekomunìkacìj",
+      "abstract": "Increasingly, machine learning algorithms are being used as a tool for predicting student academic outcomes and identifying high-risk students prior to failure. In this paper, the extent to which such models are affected by algorithmic bias is analyzed using data obtained from experiments on the UCI Student Performance dataset. The experiments revealed that Random Forest was the best performing model overall, with an accuracy of 0.920 (ROC-AUC: 0.956), Logistic Regression as the runner-up, with an accuracy of 0.914 (ROC-AUC: 0.942), and XGBoost the lowest performer, with an accuracy of 0.883 (ROC-AUC: 0.928). While all of the tested models exhibit measurable disparities at the group level, the degree of bias between groups is lower for Random Forest and Logistic Regression than for XGBoost across several sensitive attributes; gender-based bias was measured at 0.113, residence-based bias at 0.156, and the highest levels of bias were observed with respect to parental education (mother’s education: 0.237; father’s education: 0.216). The analysis demonstrates that achieving higher predictive accuracy does not necessarily imply that a model exhibits unbiased behavior.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "http://creativecommons.org/licenses/by-nc-sa/4.0",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:35Z",
+      "id": "ff8a073bca653919"
+    },
+    {
+      "origin": "crossref",
+      "title": "Climate Forecast Uncertainty and Patient Capital Allocation",
+      "authors": [
+        "Penghu Zhu",
+        "Xiaoxiao Ma",
+        "Ning Zhang"
+      ],
+      "date": "2026-11-01",
+      "doi": "10.3724/j.issn.2097-4981.jecc-2026-0497",
+      "url": "https://doi.org/10.3724/j.issn.2097-4981.jecc-2026-0497",
+      "publisher": "Journal of Energy and Climate Change",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:36Z",
+      "id": "fb6ec422efe33b9a"
+    },
+    {
+      "origin": "crossref",
+      "title": "From wind forecast uncertainty to decision value: Probabilistic time-series foundation models for stochastic microgrid scheduling",
+      "authors": [
+        "Carlos Marino"
+      ],
+      "date": "2026-12",
+      "doi": "10.1016/j.egyai.2026.100989",
+      "url": "https://doi.org/10.1016/j.egyai.2026.100989",
+      "publisher": "Energy and AI",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:36Z",
+      "id": "2f4dbd9581a566e6"
+    },
+    {
+      "origin": "crossref",
+      "title": "How Model Choice Obscures Forecast Uncertainty: The Rashomon Effect and the 2026 Senate",
+      "authors": [
+        "Jack T. Rametta",
+        "Christopher Hare"
+      ],
+      "date": "2026-10-15",
+      "doi": "10.1017/s1049096526103059",
+      "url": "https://doi.org/10.1017/s1049096526103059",
+      "publisher": "PS: Political Science & Politics",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://www.cambridge.org/core/terms",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:36Z",
+      "id": "02d70d87ccb34e39"
+    },
+    {
+      "origin": "crossref",
+      "title": "Forecast-Driven Trading Optimization for Electricity Retailers Under Demand Response Uncertainty and Asymmetric Imbalance Settlement",
+      "authors": [
+        "Shasha Zhao",
+        "Yakui Zhu"
+      ],
+      "date": "2026-11-20",
+      "doi": "10.68304/as/76524",
+      "url": "https://doi.org/10.68304/as/76524",
+      "publisher": "Archives des sciences: a multidisciplinary journal",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:36Z",
+      "id": "2747c5b1adf415f9"
+    },
+    {
+      "origin": "crossref",
+      "title": "Forecast-Informed Wasserstein Distributionally Robust Optimization for Capacity Investment Under Trade Policy Uncertainty",
+      "authors": [
+        "Xiaowei Li",
+        "Juliang Zhang"
+      ],
+      "date": "2026-11-18",
+      "doi": "10.3390/axioms15110863",
+      "url": "https://doi.org/10.3390/axioms15110863",
+      "publisher": "Axioms",
+      "abstract": "Long-term capacity investment under trade-policy uncertainty requires decisions before future tariffs and market conditions can be reliably characterized. This study develops a forecast-informed two-stage Wasserstein distributionally robust optimization model linking predictive information to capacity-mode and capacity-level decisions. Rolling market-state forecasts and synchronized market-state residuals are combined with an event-based tariff distribution to construct period-specific conditional reference distributions, while a shared multi-period Wasserstein budget represents distributional ambiguity around these reference distributions. The model compares rigid export, destination localization, and source-region flexible capacity, with operating decisions adjusted after uncertainty is realized. Under standard compactness and continuity conditions, the model admits a Wasserstein dual reformulation and an optimal capacity solution. The ambiguity specification is calibrated using historical decision performance and further examined through robustness diagnostics. In the battery-electric-vehicle application, rigid export, destination localization, and flexible capacity are selected for 38, 10, and 5 of 53 origin–destination pairs, respectively. The five highest-ranked tariff-risk pairs all select localization, whereas flexible-capacity value depends jointly on destination-market uncertainty, origin-market absorption, cross-market dependence, and flexibility costs. A chronological 2024 out-of-sample evaluation shows that replacing the rolling-mean origin-market forecast with histogram-based gradient boosting increases mean realized net value by USD 4.587 million per decision, with exploratory block-bootstrap intervals remaining above zero across alternative block lengths. The framework links conditional uncertainty construction, predictive information, and robust capacity investment in a unified prescriptive model.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:36Z",
+      "id": "dc34c26f8bf54ed9"
+    },
+    {
+      "origin": "crossref",
+      "title": "Configuration-aware selection of PV-battery home energy management strategies under day-ahead demand forecast uncertainty",
+      "authors": [
+        "Khaled Taouil",
+        "Abdelkarim Masmoudi",
+        "Achraf Abdelkafi"
+      ],
+      "date": "2026-12",
+      "doi": "10.1016/j.enbuild.2026.118358",
+      "url": "https://doi.org/10.1016/j.enbuild.2026.118358",
+      "publisher": "Energy and Buildings",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "citations": 2,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:36Z",
+      "id": "7cb77fb5a54fd3f8"
+    },
+    {
+      "origin": "crossref",
+      "title": "Forecast-performance-calibrated robust scheduling of combined heat and power-centered microgrids under coupled electric–thermal load uncertainty",
+      "authors": [
+        "Syed Mahboob Ul Hassan"
+      ],
+      "date": "2027-03",
+      "doi": "10.1016/j.ref.2026.100963",
+      "url": "https://doi.org/10.1016/j.ref.2026.100963",
+      "publisher": "Renewable Energy Focus",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:36Z",
+      "id": "7efca16f744e6a7e"
+    },
+    {
+      "origin": "crossref",
+      "title": "Uncertainty appraisal and risk information management",
+      "authors": [
+        "Janet Z. Yang",
+        "Yi Yin Leong",
+        "Kyle Heneveld"
+      ],
+      "date": "2026-12-03",
+      "doi": "10.1080/01463373.2026.2773324",
+      "url": "https://doi.org/10.1080/01463373.2026.2773324",
+      "publisher": "Communication Quarterly",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://doi.org/10.1080/policies-text-data-mining",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:36Z",
+      "id": "92017919c76e469d"
+    },
+    {
+      "origin": "crossref",
+      "title": "Syntactic Complexity Profiles of Large Language Model Reasoning Texts: A Dependency-Based Comparison of DeepSeek and Qwen",
+      "authors": [
+        "Xinghan Xu",
+        "Daohuan Liu"
+      ],
+      "date": "2026-10-01",
+      "doi": "10.3724/2096-7004.di.2026.0748",
+      "url": "https://doi.org/10.3724/2096-7004.di.2026.0748",
+      "publisher": "Data Intelligence",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:37Z",
+      "id": "449537e5846bed21"
+    },
+    {
+      "origin": "crossref",
+      "title": "Mapping the Intellectual Landscape of Large Language Model Reasoning: A Bibliometric Analysis (2023–2025)",
+      "authors": [
+        "Arpit Vyas",
+        "Priya Singh"
+      ],
+      "date": "2026-12-01",
+      "doi": "10.68708/jsrm.v1i2.07",
+      "url": "https://doi.org/10.68708/jsrm.v1i2.07",
+      "publisher": "Journal of Scholarly Research and Metrics",
+      "abstract": "Context: Large language model (LLM) reasoning has become an important area of artificial intelligence research, with growing interest in methods that support multi-step inference, problemsolving and structured reasoning. A focused bibliometric overview can clarify its publication patterns, influential contributions and citation characteristics. Aim: This study maps the bibliometric landscape of LLM reasoning research published between 2023 and 2025, focusing on publication output, influential sources and contributors, citation patterns, and geographical distribution. Approach: A quantitative bibliometric analysis was conducted using Scopus-indexed publications retrieved through a search strategy targeting explicitly named LLM reasoning techniques. After applying predefined inclusion and exclusion criteria, 3,193 publications were retained. Performance indicators were analysed in Bibliometrix. Key Findings: Conference papers constituted the largest document category, accounting for 2,701 publications. China contributed the highest number of publications (1,177; 36.9%), followed by the United States (279; 8.7%) and South Korea (69; 2.2%). Publications from 2023 had higher average citations than those from 2024 and 2025, partly reflecting unequal citation windows. Conference proceedings were important publication venues. Interpretation: The findings describe publication activity, citation patterns, source productivity and author, institutional and geographical contributions within the selected Scopus dataset. They should be interpreted in light of the search strategy, database coverage, possible metadata ambiguities and differences in publication age. Contribution: This study provides a focused bibliometric overview of publications on explicitly named LLM reasoning techniques during 2023–2025. It establishes a descriptive baseline for further research using broader search strategies, additional bibliographic databases and complementary qualitative analysis.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:37Z",
+      "id": "e6312444b69391aa"
+    },
+    {
+      "origin": "crossref",
+      "title": "Evaluating the Accuracy and Reasoning of Large Language Models (LLM) in Selecting Statistical Methodologies for Nephrology Clinical Trials",
+      "authors": [
+        "Harshil Fichadiya",
+        "Wisit Cheungpasitporn"
+      ],
+      "date": "2026-10",
+      "doi": "10.1681/asn.2026zstz67a4",
+      "url": "https://doi.org/10.1681/asn.2026zstz67a4",
+      "publisher": "Journal of the American Society of Nephrology",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:37Z",
+      "id": "02d7d2d3a3223848"
+    },
+    {
+      "origin": "crossref",
+      "title": "Mitigating Think-Answer Mismatch in large language model reasoning through noise-aware advantage reweighting",
+      "authors": [
+        "Danhao Zhu",
+        "Peijun Shen",
+        "Si Shen"
+      ],
+      "date": "2026-10-22",
+      "doi": "10.1007/s12293-026-00532-3",
+      "url": "https://doi.org/10.1007/s12293-026-00532-3",
+      "publisher": "Memetic Computing",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://www.springernature.com/gp/researchers/text-and-data-mining",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:37Z",
+      "id": "ac4cc085ad1e95c7"
+    },
+    {
+      "origin": "crossref",
+      "title": "Reasoning-aware fake review detection via contextual integration of large language model generated rationales",
+      "authors": [
+        "Shuo Li",
+        "Xuejing Fu",
+        "Zhen Chen",
+        "Li Pan"
+      ],
+      "date": "2027-03",
+      "doi": "10.1016/j.ins.2026.124308",
+      "url": "https://doi.org/10.1016/j.ins.2026.124308",
+      "publisher": "Information Sciences",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:37Z",
+      "id": "73c3974c0bfecd88"
+    },
+    {
+      "origin": "crossref",
+      "title": "MetaPCR-LLM: Universal Proof-Carrying Reasoning Across Heterogeneous Logics for Large Language Model Validation",
+      "authors": [
+        "Boris Galitsky",
+        "Vladimir Solodkin",
+        "Aleksandr Beznosikov"
+      ],
+      "date": "2026-11-10",
+      "doi": "10.3390/ai7110474",
+      "url": "https://doi.org/10.3390/ai7110474",
+      "publisher": "AI",
+      "abstract": "Large language models can combine inference steps governed by different logical semantics, so locally valid steps may still form an invalid reasoning chain. MetaPCR-LLM represents such chains as typed, labeled proof graphs and checks transfers between native validators. Across four constructed or transformed hallucination datasets, it improves pooled hallucination F1 from 0.77 to 0.83 relative to ValidLLP-style validation, while also improving step-validity and chain-certification decisions. On independently annotated ProcessBench, RAGTruth, and ProofWriter samples, it improves error detection, contextual hallucination detection, and query accuracy, respectively, over the matched ValidLLP-style comparator. In mixed-logic cases, disabling bridge checks reduces performance, indicating that locally accepted steps require explicit composition checks. Error analysis identifies decomposition, routing, and formalization as continuing sources of failure; specialist methods also retain advantages on some tasks. Validation incurs a modest latency increase. These findings support cross-logic composition checks in the evaluated settings, while formal guarantees remain conditional on encoded premises, supported fragments, and trusted checking procedures.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by/4.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:37Z",
+      "id": "fd66796e8314137f"
+    },
+    {
+      "origin": "crossref",
+      "title": "Lightweight open-source reasoning large language model for evidence synthesis screening",
+      "authors": [
+        "David M Dávila-García",
+        "Amanda Gilbert",
+        "Adam B Wilcox"
+      ],
+      "date": "2026-09-09",
+      "doi": "10.1093/jamiaopen/ooag210",
+      "url": "https://doi.org/10.1093/jamiaopen/ooag210",
+      "publisher": "JAMIA Open",
+      "abstract": "Abstract Objectives To evaluate performance and efficiency of a lightweight open-source reasoning large language model (LLM) against an expert-derived reference standard for screening scientific publication databases. Materials and Methods Two expert reviewers screened subsets of database records across 3 stages: (1) base eligibility (n = 200), (2) obesity focus (n = 200), and (3) women of reproductive age focus (n = 150). The LLM (gpt-oss-20b) screened all records (n = 20 118). Performance (F1-score and sensitivity [recall]) and efficiency (average screening rate) were assessed. Results Interreader agreement was near-perfect (κ: 0.99-1.00; all P < .001). LLM performance was high: F1-score, 0.83-0.94; sensitivity, 90%-95%; specificity, 86%-99%; accuracy, 89%-94%; precision, 77%-99%; and negative predictive value (NPV), 89%-96%. LLM screening was faster than reviewers (19.4 vs ∼1.0 records/min). Discussion The LLM achieved high performance and efficiency relative to an expert-derived reference standard for screening. Conclusion The use of lightweight open-source reasoning LLMs shows promise to support screening in evidence synthesis workflows.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "https://creativecommons.org/licenses/by-nc/4.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:37Z",
+      "id": "46bda5e108653671"
+    },
+    {
+      "origin": "crossref",
+      "title": "Beyond automation bias: large language model-specific risks to clinical reasoning in emergency medicine",
+      "authors": [
+        "Sinan Paslı",
+        "Şehriban Ayar"
+      ],
+      "date": "2026-12-29",
+      "doi": "10.1136/emermed-2026-216351",
+      "url": "https://doi.org/10.1136/emermed-2026-216351",
+      "publisher": "Emergency Medicine Journal",
+      "abstract": "Large language models (LLMs) are being considered for use in emergency departments, but no adequate conceptual frameworks exist to guide their safe implementation. Most warnings about artificial intelligence (AI)-induced deskilling and dehumanisation in medicine derive from classical machine-learning systems and are framed primarily as automation bias, with mitigation often defaulting to generic human-in-the-loop oversight. We argue that LLMs pose distinct risks because fluent narrative output can separate linguistic confidence from epistemic accuracy. We propose three candidate mechanisms, each an LLM-specific manifestation of an established automation-related risk: verification atrophy, pseudo-empathy displacement and prompt-anchored reasoning. We then stratify common emergency-medicine LLM use cases along two axes, deskilling risk and dehumanisation risk and link each tier to proportionate governance. Finally, we outline a prospectively evaluable safeguard, an independent-then-compare protocol, that modifies the cognitive sequence of LLM-assisted reasoning rather than relying only on individual vigilance or AI-literacy training.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:37Z",
+      "id": "8ecd362aa1e845f7"
+    },
+    {
+      "origin": "crossref",
+      "title": "Income Inequality in Hong Kong S.A.R.: An Analysis Using the Gini Coefficient, Lorenz Curve, and Simpson's Paradox",
+      "authors": [
+        "Yanzhao Wang"
+      ],
+      "date": "2026-11-03",
+      "doi": "10.54254/2754-1169/2026.38565",
+      "url": "https://doi.org/10.54254/2754-1169/2026.38565",
+      "publisher": "Advances in Economics, Management and Political Sciences",
+      "abstract": "This research aims to investigate the income inequality problem in Hong Kong. Apart from practical solutions, basic theories are also included. Simpson's Paradox, the Lorenz Curve, and the Gini Coefficient are the three main tools for investigating the degree of change in income inequality and adjusting for errors caused by insufficient data analysis. These researchers would use a combination of theory and real-life data to conduct an overall investigation and analysis of the income inequality problem in Hong Kong, China. The solutions suggested by the government and the other possible methods and policies could both be stated in the final part of the research. Investigating income inequality is very important since it could help scholars to develop a more mature and well-developed understanding of economic phenomena and the effective use of different economic models and theories. At the end of the research, a conclusion could be reached: Although income inequality and the Gini Coefficient are still fluctuating, noticeable improvement could still be recognised. Governments could impose policies such as progressive taxation or social welfare to improve the situation.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:38Z",
+      "id": "74daaff2d2eadd18"
+    },
+    {
+      "origin": "crossref",
+      "title": "The obesity paradox is a BMI paradox",
+      "authors": [
+        "Amier Haidar"
+      ],
+      "date": "2026-11",
+      "doi": "10.1016/j.amjmed.2026.11.035",
+      "url": "https://doi.org/10.1016/j.amjmed.2026.11.035",
+      "publisher": "The American Journal of Medicine",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://www.elsevier.com/tdm/userlicense/1.0/",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:38Z",
+      "id": "aa2aec9afceeb63c"
+    },
+    {
+      "origin": "crossref",
+      "title": "Comparative Analysis of Trapezoidal and Simpson's Rule for Determining the Ellipsoid from its Polarization Tensor",
+      "authors": [
+        "N. Mohamad Yunos",
+        "T. K. Ahmad Khairuddin",
+        "N. M. Mohd Ali",
+        "S. Ahmed Sukri"
+      ],
+      "date": "2026-09-18",
+      "doi": "10.47836/mjms.20.3.03",
+      "url": "https://doi.org/10.47836/mjms.20.3.03",
+      "publisher": "Malaysian Journal of Mathematical Sciences",
+      "abstract": "The polarization tensor is essential for identifying and characterizing conducting objects, as it carries details about the object's size, material, and orientation. An ellipsoid may share the same first order polarization tensor as the actual object. Thus, investigating the first order polarization tensor for an ellipsoid can be beneficial in object characterization. Given the ellipsoidal first order polarization tensor, it is possible to determine the size of the ellipsoid, where the size of the ellipsoid is represented by its semi axes. Hence, this study proposes a comprehensive algorithm to determine an ellipsoid's semi axes from its first order polarization tensor. The methodology involves constructing a system of nonlinear equations using two numerical integration methods, the trapezoidal rule and Simpson's rule, followed by solving the system with Newton's method. Numerical examples are provided to validate the algorithm's reliability. The results indicate that, after reaching convergence, the error of the first order polarization tensor computed from the semi axes obtained using Simpson's rule is smaller than that of the trapezoidal rule. In addition, reducing the step size improves accuracy for both methods but increases computation time. Therefore, to achieve better accuracy while optimizing computation time, Simpson's rule is the preferred approach.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:38Z",
+      "id": "cfb224fe09528d96"
+    },
+    {
+      "origin": "crossref",
+      "title": "It’s About the Priors: Why the Blue Bus Paradox Is Not a Paradox About Statistics",
+      "authors": [
+        "Christian Ennsgraber"
+      ],
+      "date": "2026-12-18",
+      "doi": "10.1515/krt-2026-0030",
+      "url": "https://doi.org/10.1515/krt-2026-0030",
+      "publisher": "KRITERION – Journal of Philosophy",
+      "abstract": "Abstract The Blue Bus paradox is widely taken to threaten formal-probabilistic models of legal fact-finding: a Bayesian who reads the civil standard of proof as P (liability | evidence) > 0.5 and admits market-share statistics as evidence appears committed to imposing liability where most lawyers’ intuitions deny it. The diagnoses on offer, from rejecting Bayesianism outright to reformulating the standard of proof in comparative terms, are best read not as rival frameworks but as variants of a single underlying disagreement about which probabilities the law may admit. So framed, the Blue Bus paradox is not a paradox about statistics but a paradox about admissible priors. I defend a constrained Bayesianism on which the frequencies the law admits, as priors or as likelihoods, must be counterfactualizable in Cohen’s sense, i.e. anchored in stable causal dispositions of the agent or system whose conduct is at issue rather than in accidental distributions.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "http://creativecommons.org/licenses/by/4.0",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:38Z",
+      "id": "30b28045212f0317"
+    },
+    {
+      "origin": "crossref",
+      "title": "From Paradox to Practice: Applying Organizational Paradox Theory and Paradoxical Leadership Behaviors in Sport Management",
+      "authors": [
+        "John Cairney",
+        "John Cairney"
+      ],
+      "date": "2026-11-28",
+      "doi": "10.7290/jasm.5086",
+      "url": "https://doi.org/10.7290/jasm.5086",
+      "publisher": "Journal of Applied Sport Management",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:38Z",
+      "id": "e65f4e99f2b74b00"
+    },
+    {
+      "origin": "crossref",
+      "title": "The paradox of post-orogenic mountain longevity",
+      "authors": [
+        "Daniel Peifer",
+        "Pedro Val",
+        "Marcilene dos Santos",
+        "Tiago Novo"
+      ],
+      "date": "2026-09-30",
+      "doi": "10.20502/rbg.v27i3.2775",
+      "url": "https://doi.org/10.20502/rbg.v27i3.2775",
+      "publisher": "Revista Brasileira de Geomorfologia",
+      "abstract": "A evolução da topografia após o término dos processos orogênicos responsáveis pela formação de cadeias montanhosas tem intrigado as geociências há mais de um século. Paisagens intraplaca com relevos expressivos, picos acima de 2000 m e elevações médias superiores a 1000 m persistem mesmo onde o espessamento crustal tectônico cessou há dezenas ou centenas de milhões de anos. A longevidade do relevo nesses orógenos antigos permanece enigmática, e é notável que, em alguns cinturões orogênicos Brasilianos, sua história pré-cambriana seja mais bem compreendida do que sua evolução pósorogênica. Esta revisão sintetiza o conhecimento atual sobre o paradoxo da longevidade das montanhas pós-orogênicas. Examinamos: i) sua distribuição global; ii) abordagens para estimar a escala temporal do decaimento topográfico; iii) hipóteses sobre a evolução das paisagens pós-orogênicas; e iv) um exemplo numérico simples que ilustra o papel central da resposta isostática-flexural na redução do relevo. Argumentamos que a evolução das montanhas pós-orogênicas se distribui ao longo de um contínuo entre dois cenários extremos, “rejuvenescimento topográfico” e “sobrevivência prolongada do relevo”, cuja importância relativa varia entre paisagens de acordo com suas histórias geodinâmicas e climáticas. Esperamos estimular novas pesquisas sobre a evolução das paisagens pós-orogênicas, utilizando cenários brasileiros como laboratórios naturais.",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": true,
+      "license": "http://creativecommons.org/licenses/by-nc/4.0",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:38Z",
+      "id": "2abd1957ea6ccf01"
+    },
+    {
+      "origin": "crossref",
+      "title": "Atoms and Geography: The Paradox of North Korea’s Security",
+      "authors": [
+        "Baruna Kumar Behera",
+        "Shri Ritesh Kumar Pradhan"
+      ],
+      "date": "2026-10-07",
+      "doi": "10.53989/jcp.v5i3.26.32",
+      "url": "https://doi.org/10.53989/jcp.v5i3.26.32",
+      "publisher": "Journal of Contemporary Politics",
+      "abstract": "The relationship between geography and nuclear weapons remains insufficiently explored within contemporary security studies. While technological advancements have transformed the nature of warfare, geography continues to shape states' perceptions of vulnerability, strategic options and security behaviour. This article examines the nexus between geographical constraints and nuclear deterrence through the case of North Korea. Drawing upon geopolitical thought, realist and neo-realist theories of international relations and contemporary scholarship on nuclear deterrence, the study develops the concept of the \"Geo-Deterrence Paradox.\" The concept posits that geography indirectly influences nuclearization by generating perceptions of strategic vulnerability, which encourage states to pursue nuclear weapons as instruments of survival. However, while nuclear capabilities may enhance security for individual states, their proliferation contributes to broader systemic instability. Using qualitative analysis and a case study approach, the article argues that North Korea's nuclear programme is best understood not as an irrational expression of ideological aggression but as a strategic response to a challenging geopolitical environment characterized by limited strategic depth, powerful neighbouring states and persistent external threats. The findings suggest that geographically constrained states are more likely to view nuclear deterrence as a rational security strategy. The study contributes to contemporary debates on nuclear proliferation by demonstrating that geography remains a critical variable in understanding state behaviour in the nuclear age and continues to shape the balance between deterrence and insecurity in global politics. Keywords: Nuclear Deterrence, Geopolitics, North Korea, Security Dilemma, Geo-Deterrence Paradox, Strategic Vulnerability",
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": null,
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:38Z",
+      "id": "33c6753c1a6ec505"
+    },
+    {
+      "origin": "crossref",
+      "title": "A Paradox That Still Puzzles Physicists",
+      "authors": [
+        "Michael Schirber"
+      ],
+      "date": "2026-11-23",
+      "doi": "10.1103/physics.19.162",
+      "url": "https://doi.org/10.1103/physics.19.162",
+      "publisher": "Physics",
+      "abstract": null,
+      "evidenceType": "Peer-reviewed research",
+      "openAccess": false,
+      "license": "https://link.aps.org/licenses/aps-default-license",
+      "citations": 0,
+      "retracted": false,
+      "retrievedAt": "2027-01-01T18:24:38Z",
+      "id": "93a95c5f0afa2ca3"
+    }
+  ]
+}

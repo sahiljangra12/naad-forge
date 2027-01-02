@@ -1,0 +1,68 @@
+---
+import Base from "../layouts/Base.astro";
+import Rows from "../components/Rows.astro";
+import Tall from "../components/Tall.astro";
+import { tracePath } from "../lib/trace";
+import { url, abs, link, ofType, media, live, topics, research, source, day, spoken, series, claimsFor } from "../lib/content";
+const f = ofType("original")[0], m = media[f.slug], shorts = ofType("short"), claims = claimsFor(f);
+const inside = live.find((p) => p.series === "inside-sahil-lab")!;
+const count = (t: string) => live.filter((p) => p.topics.includes(t)).length + research.filter((r) => r.topics.includes(t)).length;
+const org = { "@type": "Organization", "@id": abs("#org"), name: "NaadForge", url: abs(), logo: abs("brand/social-icon.png"), slogan: "Engineering the art of storytelling.", parentOrganization: { "@type": "Organization", name: "Sahil Lab" }, publishingPrinciples: abs("methodology/"), correctionsPolicy: abs("corrections/"), sameAs: ["https://www.instagram.com/research.sahil/"] };
+---
+<Base title="NaadForge" description="Original films, visual stories and scientific discoveries from Sahil Lab, with the evidence behind every claim." over image={m.poster.replace(".webp", ".jpg")} schema={[org, { "@type": "WebSite", name: "NaadForge", url: abs(), publisher: { "@id": abs("#org") } }]}>
+  <section class="hero" aria-labelledby="h">
+    <video class="hv" muted loop playsinline preload="none" poster={url("media/hero/geyser.webp")} data-hero={url("media/hero/geyser.mp4")} aria-hidden="true" tabindex="-1"></video>
+    <div class="wrap hc">
+      <h1 id="h">The world is more interesting when you understand it.</h1>
+      <p class="lede">Original films, visual stories and scientific discoveries from Sahil Lab.</p>
+      <div class="btns"><a class="btn" href={url(link(f))}>Watch featured production</a><a class="btn quiet" href={url("archive/")}>Explore the archive</a><button class="btn quiet pause" type="button" hidden>Pause background film</button></div>
+    </div>
+    <a class="hl wrap" href={url(link(f))}>
+      <svg class="trace" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><path class="wave" d={tracePath(m.lines, m.duration)} /></svg>
+      {claims.map((c) => { const l = m.lines.find((x) => x.claims.includes(c.id)); return l && <i style={`left:${(l.start / m.duration) * 100}%`}></i>; })}
+      <span>{f.title}. Each mark on this line is a claim you can check.</span>
+    </a>
+  </section>
+
+  <section class="section wrap" aria-labelledby="o"><div class="head"><h2 id="o">Featured original</h2></div>
+    <article class="wide"><a href={url(link(f))} tabindex="-1" aria-hidden="true"><img src={url(m.posters.landscape)} alt="" width="1600" height="900" loading="lazy" /></a>
+      <div class="stack"><h3><a href={url(link(f))} style="text-decoration:none">{f.title}</a></h3><p class="lede">{f.dek}</p>
+        <dl class="facts small"><dt>Subject</dt><dd>{f.topics.map((t) => topics.find((x) => x.slug === t)!.name).join(", ")}</dd><dt>Length</dt><dd>{spoken(m.duration)}</dd><dt>Published</dt><dd>{day(f.publishedAt)}</dd><dt>Sources</dt><dd>{f.sources.length} sources, {claims.length} checked claims</dd><dt>Access</dt><dd>{f.accessibility}</dd></dl>
+        <a class="btn" href={url(link(f))}>Watch the film</a></div></article></section>
+
+  <section class="section wrap" aria-labelledby="s"><div class="head"><h2 id="s">Science in 60 seconds</h2><p>One idea at a time, made tall for a phone. <a href={url("shorts/")}>All short films</a></p></div><div class="reel" tabindex="0" role="region" aria-label="Short films">{shorts.map((p) => <Tall p={p} />)}</div></section>
+
+  <section class="paper section" aria-labelledby="v"><div class="wrap"><div class="head"><h2 id="v">Interactive visual stories</h2><p>Move something and see what changes. This one runs on the real Old Faithful record.</p></div>
+    <div data-demo="regression-line" data-compact id="home-demo" class="demo" style="min-height:44rem"></div>
+    <p style="margin:1.5rem 0 3rem"><a href={url("visuals/regression-line/")}>Open the full version with its method and sources</a></p>
+    <Rows items={[...ofType("story").filter((p) => p !== inside), ...ofType("visual").filter((p) => p.slug !== "regression-line")]} /></div></section>
+
+  <section class="section wrap two" aria-labelledby="i" style="padding-top:var(--s6)"><div><h2 id="i">Inside Sahil Lab</h2></div><div class="stack"><h3><a href={url(link(inside))}>{inside.title}</a></h3><p class="lede">{inside.dek}</p></div></section>
+
+  <section class="section wrap two" aria-labelledby="l"><div class="stack"><h2 id="l">Latest discoveries</h2><p class="muted">Published studies, explained with their limits. Each page says how much of the paper we read.</p><p><a href={url("research/")}>All research summaries</a></p></div>
+    <ul class="rl">{research.map((r) => <li><a href={url(`research/${r.slug}/`)}><h3>{r.title}</h3></a><p>{r.summary}</p><p class="small muted">{source(r.source).publisher}, {source(r.source).year}. {r.evidenceType}. {r.access}</p></li>)}</ul></section>
+
+  <section class="section wrap two" aria-labelledby="t"><h2 id="t">Explore by subject</h2><ul class="tl">{topics.map((t) => <li><a href={url(`topics/${t.slug}/`)}>{t.name}</a> <span class="mono muted">{count(t.slug)}</span></li>)}</ul></section>
+
+  <section class="section wrap two" aria-labelledby="a"><h2 id="a">About NaadForge</h2><div class="stack lg"><p class="lede" style="max-width:52ch">NaadForge is a scientific media studio and a Sahil Lab Company. We make films and interactive stories that let you see the evidence while you watch.</p><p>We choose our own subjects. Nobody pays for coverage. Every claim is logged with its source, its calculation and its limits, and numbers are recomputed from raw data before release. When we get something wrong, we say so on the page and in the <a href={url("corrections/")}>corrections log</a>.</p><p>{series.length} series are planned. Read <a href={url("methodology/")}>how we check our work</a>.</p></div></section>
+
+  <section class="section wrap two" aria-labelledby="fo"><h2 id="fo">Follow the journey</h2><div class="stack"><p>New work appears here first and in the feeds. There is no mailing list yet.</p><div class="btns"><a class="btn quiet" href="https://www.instagram.com/research.sahil/" rel="noopener me">Instagram</a><a class="btn quiet" href="https://www.linkedin.com/in/sahil-j-3b5322261/" rel="noopener me">LinkedIn</a><a class="btn quiet" href={url("feed.xml")}>RSS</a><a class="btn quiet" href={url("atom.xml")}>Atom</a></div></div></section>
+</Base>
+<script>
+  import "../visualizations/demos";
+  const v = document.querySelector<HTMLVideoElement>("[data-hero]")!, b = document.querySelector<HTMLButtonElement>(".pause")!;
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches, thrifty = (navigator as any).connection?.saveData;
+  const play = () => { if (!v.src) v.src = v.dataset.hero!; v.play().then(() => { b.hidden = false; b.textContent = "Pause background film"; }).catch(() => {}); };
+  b.addEventListener("click", () => { if (v.paused) play(); else { v.pause(); b.textContent = "Play background film"; } });
+  if (!calm && !thrifty) { if (document.readyState === "complete") setTimeout(play, 600); else addEventListener("load", () => setTimeout(play, 600)); }
+</script>
+<style>
+  .hero { position: relative; min-height: min(100svh, 62rem); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; background: #080808; }
+  .hv { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 66% 50%; } .hero::after { content: ""; position: absolute; inset: 0; background: linear-gradient(to top, #080808 4%, #080808b8 34%, #08080826 72%); }
+  .hc, .hl { position: relative; z-index: 1; } .hc h1 { max-width: 15ch; } .hc { padding-top: 9rem; } .hc .lede { margin: 1.25rem 0 1.75rem; }
+  .hl { display: block; height: 7.6rem; margin-top: 2rem; text-decoration: none; } .hl .trace { height: 4rem; } .hl i { position: absolute; top: 1.7rem; width: .65rem; height: .65rem; margin-left: -.3rem; border-radius: 50%; background: var(--orange); } .hl span { display: block; margin-top: .6rem; font-size: var(--t-small); color: #cfcac0; } .hl:hover span { text-decoration: underline; }
+  .hl { padding-inline: 0; width: calc(100% - 2 * var(--gutter)); max-width: calc(100rem - 2 * var(--gutter)); }
+  .two { display: grid; grid-template-columns: 1fr 1.75fr; gap: var(--s4) clamp(2rem, 5vw, 5rem); } .two > :last-child { min-width: 0; } @media (max-width: 60rem) { .two { grid-template-columns: 1fr; } }
+  .rl { list-style: none; padding: 0; } .rl li { border-top: 1px solid var(--rule); padding-block: 1.5rem; } .rl p { margin-top: .5rem; max-width: 62ch; }
+  .tl { list-style: none; padding: 0; columns: 2; column-gap: var(--s4); } .tl li { break-inside: avoid; border-top: 1px solid var(--rule); } .tl a { display: inline-block; padding: .75rem .5rem .75rem 0; font-size: 1.15rem; text-decoration: none; } .tl a:hover { text-decoration: underline; text-decoration-color: var(--accent); } @media (max-width: 34rem) { .tl { columns: 1; } }
+</style>

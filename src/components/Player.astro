@@ -1,0 +1,82 @@
+---
+import Claim from "./Claim.astro";
+import { tracePath } from "../lib/trace";
+import { url, mmss, claimsFor, type Production, type Media } from "../lib/content";
+interface Props { p: Production; m: Media }
+const { p, m } = Astro.props;
+const claims = claimsFor(p), d = m.duration, path = tracePath(m.lines, d);
+const first = (id: string) => m.lines.find((l) => l.claims.includes(id))?.start;
+const ordered = claims.filter((c) => first(c.id) !== undefined).sort((a, b) => first(a.id)! - first(b.id)!);
+const config = { id: p.id, duration: d, lines: m.lines, chapters: m.chapters, files: m.files.map((f) => ({ ...f, path: url(f.path) })), posters: { landscape: url(m.posters.landscape), vertical: m.posters.vertical ? url(m.posters.vertical) : undefined } };
+const ld = m.files.filter((f) => f.format === "landscape");
+// claims spoken close together share one mark, so every mark is large enough to press
+const marks: { cs: typeof ordered; x: number }[] = [];
+for (const c of ordered) { const x = 100 * Number(first(c.id)) / d, last = marks.at(-1); if (last && x - last.x < 2.8) last.cs.push(c); else marks.push({ cs: [c], x }); }
+---
+<section class="nf" data-player={JSON.stringify(config)} aria-label={`Film: ${p.title}`}>
+  <div class="nf-stage">
+    <video playsinline preload="none" poster={url(m.posters.landscape)} controls>
+      <track kind="captions" src={url(m.captions)} srclang="en" label="English" default />
+    </video>
+    <noscript><p class="nf-nojs"><a href={url(ld.at(-1)!.path)}>Play the film as a file</a> ({Math.round(ld.at(-1)!.bytes / 1e6)} MB). The transcript is below.</p></noscript>
+    <button class="nf-big" type="button" data-act="play" hidden><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M7 4.5v15l12-7.5z" fill="currentColor" /></svg><span>Play film, {mmss(d)}</span></button>
+    <p class="nf-msg" role="alert" hidden></p>
+  </div>
+  <div class="nf-ui" hidden>
+    <div class="nf-line">
+      <svg class="trace" viewBox="0 0 1000 64" preserveAspectRatio="none" aria-hidden="true"><path class="wave" d={path} /><g class="clip"><path class="wave played" d={path} /></g></svg>
+      <input type="range" min="0" max={Math.floor(d)} step="1" value="0" aria-label="Position in film" />
+      <div class="marks">{marks.map(({ cs, x }) => <button type="button" style={`left:${x}%`} data-open={cs[0].id} data-ids={cs.map((c) => c.id).join(" ")} data-seek={first(cs[0].id)} title={cs.map((c) => c.claim).join(" ")}><span class="vh">Evidence at {mmss(first(cs[0].id)!)}: {cs.map((c) => c.claim).join(" ")}</span></button>)}</div>
+    </div>
+    <div class="nf-bar">
+      <button type="button" data-act="play" class="nf-play">Play</button>
+      <span class="mono nf-time"><span data-now>0:00</span> / {mmss(d)}</span>
+      <span class="nf-vol"><button type="button" data-act="mute" aria-pressed="false">Mute</button><input type="range" min="0" max="1" step="0.05" value="1" aria-label="Volume" data-vol /></span>
+      <button type="button" data-act="cc" aria-pressed="true">Captions</button>
+      <label>Speed <select data-speed>{[0.5, 0.75, 1, 1.25, 1.5, 2].map((s) => <option value={s} selected={s === 1}>{s}×</option>)}</select></label>
+      <label>Quality <select data-quality>{ld.map((f) => <option value={f.label}>{f.label}</option>)}</select></label>
+      {m.posters.vertical && <label>Shape <select data-shape><option value="landscape">Wide</option><option value="vertical">Tall</option></select></label>}
+      <button type="button" data-act="pip" hidden>Picture in picture</button>
+      <button type="button" data-act="share">Copy timed link</button>
+      <button type="button" data-act="full">Full screen</button>
+    </div>
+    <p class="vh" role="status" data-status></p>
+  </div>
+  <div class="nf-panels">
+    <div class="nf-ev"><h2>Evidence</h2><p class="muted small">Each mark on the line is a claim. Open one to see the source, the calculation and the limits.</p>
+      <div class="nf-claims">{ordered.map((c) => <Claim claim={c} at={first(c.id)} />)}</div></div>
+    <div class="nf-tr">
+      <h2>Transcript</h2>
+      <div class="nf-find"><label for="tsearch">Search the transcript</label><input id="tsearch" type="search" autocomplete="off" /><span role="status" class="small muted" data-found></span></div>
+      <div class="nf-lines">
+        {m.scenes.map((s, i) => <section><h3><button type="button" data-seek={s.start} class="chap"><span class="mono">{mmss(s.start)}</span> {s.title}</button></h3><p class="muted small">On screen: {s.visual}</p>
+          {m.lines.filter((l) => l.start >= s.start - 0.01 && l.start < (m.scenes[i + 1]?.start ?? 1e9) - 0.01).map((l) => <p class="ln" data-start={l.start} data-end={l.end}><button type="button" data-seek={l.start} aria-label={`Play from ${mmss(l.start)}`} class="mono">{mmss(l.start)}</button><span>{l.text}</span></p>)}</section>)}
+      </div>
+      <p class="small">Download: <a href={url(m.transcript)} download>transcript</a>, <a href={url(m.srt)} download>captions (SRT)</a>, <a href={url(m.captions)} download>captions (VTT)</a>, <a href={url(ld[0].path)} download>film ({Math.round(ld[0].bytes / 1e6)} MB)</a></p>
+      <p class="small muted">Keys: space or K to play, J and L to move ten seconds, arrows for five, M to mute, C for captions, F for full screen, comma and period for speed.</p>
+    </div>
+  </div>
+</section>
+<script>import "../player/player";</script>
+<style>
+  .nf-stage { position: relative; background: #000; margin-inline: calc(var(--gutter) * -1); }
+  video { width: 100%; aspect-ratio: 16/9; max-height: 82vh; background: #000; }
+  .nf[data-now-shape="vertical"] video { aspect-ratio: 9/16; }
+  video::cue { font: 500 .7em "Archivo Variable", sans-serif; background: #080808cc; color: #f4f1ea; }
+  .nf-big { position: absolute; left: var(--gutter); bottom: var(--gutter); display: inline-flex; align-items: center; gap: .8rem; background: var(--orange); color: #080808; border: 0; border-radius: 2px; padding: .9rem 1.5rem .9rem 1.1rem; font-weight: 640; font-size: 1.1rem; } .nf-big[hidden], .nf-ui[hidden] { display: none; }
+  .nf-nojs { padding: 1rem var(--gutter); }
+  .nf-msg { position: absolute; inset: auto 0 0; background: var(--orange); color: #080808; padding: .8rem var(--gutter); } .nf-msg[hidden] { display: none; }
+  .nf-line { position: relative; height: 5.25rem; margin-top: .5rem; }
+  .trace { position: absolute; inset: .3rem 0 auto; height: 3.4rem; } .clip { clip-path: inset(0 calc(100% - var(--p, 0%)) 0 0); }
+  .nf-line input { position: absolute; inset: 0 0 auto; width: 100%; height: 3.9rem; margin: 0; appearance: none; background: none; cursor: pointer; }
+  .nf-line input::-webkit-slider-thumb { appearance: none; width: 3px; height: 3.9rem; background: var(--orange); border: 0; border-radius: 0; } .nf-line input::-moz-range-thumb { width: 3px; height: 3.9rem; background: var(--orange); border: 0; border-radius: 0; }
+  .marks button { position: absolute; bottom: -.1rem; width: 1.75rem; height: 1.75rem; margin-left: -.875rem; padding: 0; background: none; border: 0; } .marks button::before { content: ""; display: block; width: .8rem; height: .8rem; margin: auto; border-radius: 50%; background: var(--ground); border: 2px solid var(--amber); } .marks button:hover::before, .marks button.now::before { background: var(--orange); border-color: var(--orange); }
+  .nf-bar { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .7rem; padding-block: .8rem 0; font-size: var(--t-small); } .nf-bar button, .nf-bar select { min-height: 2.75rem; background: transparent; border: 1px solid var(--rule); border-radius: 2px; padding: .3rem .9rem; } .nf-bar select { background: var(--ground); padding-inline: .5rem; } .nf-bar button:hover, .nf-bar select:hover { border-color: var(--ink); } .nf-bar .nf-play { min-width: 5.5rem; background: var(--ivory); color: #080808; font-weight: 640; } .nf-bar [aria-pressed="true"] { border-color: var(--amber); color: var(--amber); }
+  .nf-vol { display: inline-flex; align-items: center; gap: .5rem; } .nf-vol input { width: 5.5rem; accent-color: var(--orange); min-height: 1.75rem; } .nf-bar [data-act="pip"][hidden] { display: none; }
+  .nf-panels { display: grid; grid-template-columns: 1fr 1.15fr; gap: clamp(2rem, 5vw, 5rem); margin-top: var(--s5); } .nf-panels h2 { font-size: var(--t-h3); margin-bottom: .6rem; } .nf-claims { margin-top: var(--s2); }
+  .nf-find { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .8rem; margin-bottom: var(--s2); } .nf-find input { background: var(--raised); border: 1px solid #6b6b6b; border-radius: 2px; min-height: 2.75rem; padding: .3rem .8rem; width: min(100%, 17rem); }
+  .nf-lines { border-block: 1px solid var(--rule); max-height: 34rem; overflow-y: auto; padding-block: var(--s2); margin-bottom: var(--s2); } .nf-lines section + section { margin-top: var(--s3); } .chap { background: none; border: 0; padding: .3rem 0; font: 620 1.0625rem/1.3 var(--sans); text-align: left; } .chap .mono { color: var(--amber); margin-right: .5rem; } .chap:hover { text-decoration: underline; }
+  .ln { display: grid; grid-template-columns: 3.2rem 1fr; margin-top: .5rem; } .ln button { background: none; border: 0; padding: 0; min-height: 1.6rem; color: var(--muted); text-align: left; align-self: start; } .ln.now span { box-shadow: inset 0 -2px var(--orange); } .ln :global(mark) { background: var(--amber); color: #080808; } .ln[hidden] { display: none; }
+  @media (max-width: 48rem) { .marks { pointer-events: none; } }
+  @media (max-width: 60rem) { .nf-panels { grid-template-columns: 1fr; } }
+</style>

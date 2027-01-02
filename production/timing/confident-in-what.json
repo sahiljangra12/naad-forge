@@ -1,0 +1,88 @@
+{
+ "slug": "confident-in-what",
+ "duration": 58.634,
+ "body": 55.034,
+ "scenes": [
+  {
+   "id": "quiz",
+   "start": 0.0,
+   "end": 12.046
+  },
+  {
+   "id": "truth",
+   "start": 12.046,
+   "end": 23.841
+  },
+  {
+   "id": "hundred",
+   "start": 23.841,
+   "end": 34.867
+  },
+  {
+   "id": "long-run",
+   "start": 34.867,
+   "end": 42.942
+  },
+  {
+   "id": "takeaway",
+   "start": 42.942,
+   "end": 55.034
+  }
+ ],
+ "lines": [
+  {
+   "id": "a1",
+   "scene": "quiz",
+   "start": 1.1,
+   "end": 7.439
+  },
+  {
+   "id": "a2",
+   "scene": "quiz",
+   "start": 7.859,
+   "end": 11.621
+  },
+  {
+   "id": "b1",
+   "scene": "truth",
+   "start": 12.471,
+   "end": 18.303
+  },
+  {
+   "id": "b2",
+   "scene": "truth",
+   "start": 18.723,
+   "end": 23.416
+  },
+  {
+   "id": "c1",
+   "scene": "hundred",
+   "start": 24.266,
+   "end": 28.998
+  },
+  {
+   "id": "c2",
+   "scene": "hundred",
+   "start": 29.418,
+   "end": 34.442
+  },
+  {
+   "id": "d1",
+   "scene": "long-run",
+   "start": 35.292,
+   "end": 42.517
+  },
+  {
+   "id": "e1",
+   "scene": "takeaway",
+   "start": 43.367,
+   "end": 46.702
+  },
+  {
+   "id": "e2",
+   "scene": "takeaway",
+   "start": 47.122,
+   "end": 54.134
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.astro/
+.cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+test-results/
+playwright-report/
+# Private: drafts, queues, analytics imports, unreleased scripts. Never commit.
+workspace/
+*.local.json
+.env*
+.DS_Store

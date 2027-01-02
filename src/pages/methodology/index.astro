@@ -1,0 +1,30 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import { url, REPO } from "../../lib/content";
+import { claims } from "../../lib/content";
+import w from "../../../content/editorial-weights.json";
+const names: Record<string, string> = { credibility: "Scientific credibility", education: "Educational value", relevance: "Public relevance", originality: "Originality", visual: "Visual storytelling potential", evidence: "Evidence availability", timeliness: "Timeliness" };
+---
+<Base title="Methodology" description="How NaadForge chooses subjects, verifies claims, scores candidates and corrects mistakes." path="methodology/" paper>
+  <Phead title="How we check our work" />
+  <div class="wrap section" style="padding-top:0">
+
+    <div class="prose">
+      <p>A claim is any statement in our work that could be wrong. Before a piece is released, each one needs an entry in a public ledger with a source, a location in that source, the evidence, a calculation where there is a number, and its known limits. There are {claims.length} entries today.</p>
+      <h2>Two separate checks</h2>
+      <h3>Evidence</h3><p>Does the source exist? Does its identifier resolve? Is it peer reviewed, a preprint or something else? Has it been corrected or retracted? Does it say what we say it says? We record how much of a paper we read. If it was only the abstract, the page says so.</p>
+      <h3>Computation and presentation</h3><p>Every number is computed twice, by two programs that share no code. One prepares the figures you see. The other starts again from the raw file. The build stops if they disagree, if a spoken number has no claim behind it, or if captions do not match the script.</p>
+      <p>Asking an AI the same question twice is not verification, and we do not count it.</p>
+      <h2>What this does not give you</h2><p>Certainty. Automated checks catch wrong arithmetic and missing sources. They cannot judge whether we asked the right question or missed an important study. That needs people who know the field, and no outside expert has reviewed the launch collection yet. Claims with serious consequences, such as health advice, cannot be released here without a qualified reviewer.</p>
+      <h2>Kinds of evidence</h2><p>We label sources as peer-reviewed research, preprint, systematic review, meta-analysis, government statistics, institutional report, expert commentary, news, opinion or unverified claim. A preprint has not been through peer review, and we never blur the two.</p>
+      <h2>How we choose what to look at</h2><p>Software searches public research indexes and ranks what it finds. The ranking is an editorial to-do list. It measures how well a study suits us, not whether it is true.</p>
+    </div>
+    <div class="tw" style="max-width:40rem;margin-block:1.5rem" tabindex="0" role="region" aria-label="Editorial weights"><table><caption>Editorial weights, which add to 100</caption><thead><tr><th scope="col">Criterion</th><th scope="col" class="n">Weight</th></tr></thead><tbody>{Object.entries(w.weights).map(([k, v]) => <tr><th scope="row">{names[k]}</th><td class="n">{v}</td></tr>)}</tbody></table></div>
+    <div class="prose">
+      <h2>From idea to release</h2><ol>{["Discovered","Screening","Researching","Verified","Drafting","Storyboarding","Rendering","Awaiting review","Approved","Published"].map((s) => <li>{s}</li>)}</ol><p>No step can be skipped, and every move is logged. Software cannot approve anything. Approval needs a named person.</p>
+      <h2>Charts</h2><p>Axes are labelled and scales are honest, except where a film distorts one on purpose to show how the trick works, and says so. Simulated data are labelled on screen. Uncertainty is shown where we can estimate it.</p>
+      <h2>Read the machinery</h2><p>The <a href={REPO + "/blob/main/content/evidence/claims.json"} rel="noopener">claim ledger</a>, the <a href={REPO + "/blob/main/research/naad/calc.py"} rel="noopener">recalculation code</a> and the <a href={REPO + "/blob/main/research/naad/gates.py"} rel="noopener">release checks</a> are public.</p>
+    </div>
+  </div>
+</Base>

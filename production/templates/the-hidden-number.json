@@ -1,0 +1,93 @@
+{
+ "series": "the-hidden-number",
+ "title": "",
+ "question": "",
+ "format": "60 seconds",
+ "language": "en",
+ "scenes": [
+  {
+   "id": "scene-1",
+   "title": "The number",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "A single mark breaks into the many it came from.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "a1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-2",
+   "title": "What people take it to mean",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "A single mark breaks into the many it came from.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "b1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-3",
+   "title": "What it hides",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "A single mark breaks into the many it came from.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "c1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-4",
+   "title": "A better question",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "A single mark breaks into the many it came from.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "d1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  }
+ ]
+}

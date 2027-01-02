@@ -1,0 +1,24 @@
+---
+import Base from "../../layouts/Base.astro";
+import Record from "../../components/Record.astro";
+import Claim from "../../components/Claim.astro";
+import { all, abs, link, claimsFor, REPO, type Production } from "../../lib/content";
+import V from "../../../content/visuals.json";
+export function getStaticPaths() { return all.filter((p) => p.type === "visual").map((p) => ({ params: { slug: p.slug }, props: { p } })); }
+const { p } = Astro.props as { p: Production }, v = (V as any)[p.slug], claims = claimsFor(p);
+---
+<Base title={p.title} description={p.dek} path={link(p)} paper type="article" schema={[{ "@type": "LearningResource", name: p.title, description: p.dek, url: abs(link(p)), datePublished: p.publishedAt, learningResourceType: "Interactive demonstration", inLanguage: "en", publisher: { "@type": "Organization", name: "NaadForge" } }]} crumbs={[["Visuals", "visuals/"], [p.title, link(p)]]}>
+  <div class="wrap">
+    <header style="padding-block:clamp(2.5rem,5vw,4.5rem) var(--s3)"><h1 style="max-width:20ch;font-size:clamp(2rem,1.3rem + 3vw,4rem)">{p.title}</h1><p class="lede muted" style="margin-top:1rem;max-width:56ch">{p.dek}</p><p style="margin-top:1rem;font-weight:600">{p.simulated ? "Simulated data" : "Real data"}</p></header>
+    <div data-demo={p.slug} id="d" class="demo" style="min-height:46rem"><noscript><p class="empty">This demonstration needs JavaScript. The explanation below covers the same idea.</p></noscript></div>
+    <div class="cols section" style="padding-block:var(--s5)">
+      <section><h2>The idea</h2><div class="essay stack">{v.idea.map((t: string) => <p>{t}</p>)}</div></section>
+      <section><h2>Try this</h2><ul class="stack">{v.try.map((t: string) => <li>{t}</li>)}</ul></section>
+      <section><h2>Where it stops</h2><ul class="stack">{v.limits.map((t: string) => <li>{t}</li>)}</ul></section>
+      <section><h2>Method</h2><p>{v.method}</p><p style="margin-top:.8rem"><a href={REPO + "/blob/main/src/lib/stats.ts"} rel="noopener">Read the code that does the calculations</a></p>{claims.length > 0 && <div style="margin-top:1.5rem">{claims.map((c) => <Claim claim={c} />)}</div>}</section>
+    </div>
+  </div>
+  <Record p={p} />
+</Base>
+<script>import "../../visualizations/demos";</script>
+<style>.cols { display: grid; grid-template-columns: 1fr 1fr; gap: var(--s4) clamp(2rem, 6vw, 6rem); } .cols h2 { font-size: var(--t-h3); margin-bottom: .8rem; } .cols ul { padding-left: 1.2rem; } @media (max-width: 52rem) { .cols { grid-template-columns: 1fr; } }</style>

@@ -1,0 +1,114 @@
+{
+ "series": "i-tested-it",
+ "title": "",
+ "question": "",
+ "format": "60 seconds",
+ "language": "en",
+ "scenes": [
+  {
+   "id": "scene-1",
+   "title": "The question",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Filmed or logged reality first, graphics second.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "a1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-2",
+   "title": "The set-up",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Filmed or logged reality first, graphics second.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "b1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-3",
+   "title": "The runs",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Filmed or logged reality first, graphics second.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "c1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-4",
+   "title": "The result",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Filmed or logged reality first, graphics second.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "d1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  },
+  {
+   "id": "scene-5",
+   "title": "What to try next",
+   "visual": "",
+   "camera": "Locked off",
+   "animation": "Filmed or logged reality first, graphics second.",
+   "transition": "Continuous",
+   "audio": "",
+   "accessibility": "",
+   "assets": [],
+   "label": null,
+   "onScreenLimit": null,
+   "lines": [
+    {
+     "id": "e1",
+     "text": "",
+     "caption": "",
+     "claims": []
+    }
+   ]
+  }
+ ]
+}

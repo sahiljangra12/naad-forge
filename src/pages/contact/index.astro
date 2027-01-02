@@ -1,0 +1,15 @@
+---
+import Base from "../../layouts/Base.astro";
+import Phead from "../../components/Phead.astro";
+import { url, REPO } from "../../lib/content";
+
+---
+<Base title="Contact" description="How to reach NaadForge." path="contact/" paper>
+  <Phead title="Contact" />
+  <div class="wrap section" style="padding-top:0">
+
+    <div class="prose"><h2 style="margin-top:0">Found a mistake?</h2><p><a href={REPO + "/issues/new?title=Correction%3A%20"} rel="noopener">Report it on GitHub</a>. Reports are public so that others can see what was raised and what we did. Please leave out personal information.</p>
+      <h2>Ideas, research and conversations</h2><p>Message us on <a href="https://www.instagram.com/research.sahil/" rel="noopener">Instagram</a> or <a href="https://www.linkedin.com/in/sahil-j-3b5322261/" rel="noopener">LinkedIn</a>.</p>
+      <h2>Reusing our work</h2><p>Our films, words, charts and scores are free to use with credit under <a href="https://creativecommons.org/licenses/by/4.0/" rel="noopener">CC BY 4.0</a>. The name and logo are not included. Third-party material keeps its own licence, listed on the <a href={url("sources/")}>sources page</a>.</p></div>
+  </div>
+</Base>
